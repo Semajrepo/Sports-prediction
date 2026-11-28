@@ -1,4 +1,123 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+V-2026-11-28-Guarulhos-Volei-Renata|0,V-2026-11-28-Guarulhos-Volei-Renata,2026-11-28,Brazil Superliga,Guarulhos,Volei Renata,,Best,Sets,Set Handicap,Home +2.5 sets (wins a set),0.726,pending,Live
+V-2026-11-28-Guarulhos-Volei-Renata|1,V-2026-11-28-Guarulhos-Volei-Renata,2026-11-28,Brazil Superliga,Guarulhos,Volei Renata,,Pick 1,Result,Winner,Away,0.671,pending,Live
+V-2026-11-28-Guarulhos-Volei-Renata|2,V-2026-11-28-Guarulhos-Volei-Renata,2026-11-28,Brazil Superliga,Guarulhos,Volei Renata,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.639,pending,Live
+V-2026-11-28-Montes-Claros-Monte-Carmelo|1,V-2026-11-28-Montes-Claros-Monte-Carmelo,2026-11-28,Brazil Superliga,Montes Claros,Monte Carmelo,,Pick 1,Result,Winner,Home,0.634,pending,Live
+V-2026-11-28-Montes-Claros-Monte-Carmelo|2,V-2026-11-28-Montes-Claros-Monte-Carmelo,2026-11-28,Brazil Superliga,Montes Claros,Monte Carmelo,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.652,pending,Live
+V-2026-11-28-Sada-Cruzeiro-Minas|0,V-2026-11-28-Sada-Cruzeiro-Minas,2026-11-28,Brazil Superliga,Sada Cruzeiro,Minas,,Best,Sets,Set Handicap,Away +2.5 sets (wins a set),0.724,pending,Live
+V-2026-11-28-Sada-Cruzeiro-Minas|1,V-2026-11-28-Sada-Cruzeiro-Minas,2026-11-28,Brazil Superliga,Sada Cruzeiro,Minas,,Pick 1,Result,Winner,Home,0.675,pending,Live
+V-2026-11-28-Sada-Cruzeiro-Minas|2,V-2026-11-28-Sada-Cruzeiro-Minas,2026-11-28,Brazil Superliga,Sada Cruzeiro,Minas,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.638,pending,Live
+V-2026-11-28-Praia-Clube-W-Osasco-W|0,V-2026-11-28-Praia-Clube-W-Osasco-W,2026-11-28,Brazil Superliga Women,Praia Clube W,Osasco W,,Best,Sets,Set Handicap,Away +2.5 sets (wins a set),0.769,pending,Live
+V-2026-11-28-Praia-Clube-W-Osasco-W|1,V-2026-11-28-Praia-Clube-W-Osasco-W,2026-11-28,Brazil Superliga Women,Praia Clube W,Osasco W,,Pick 1,Result,Winner,Home,0.612,pending,Live
+V-2026-11-28-Praia-Clube-W-Osasco-W|2,V-2026-11-28-Praia-Clube-W-Osasco-W,2026-11-28,Brazil Superliga Women,Praia Clube W,Osasco W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.658,pending,Live
+V-2026-11-28-Chaumont-Cannes|0,V-2026-11-28-Chaumont-Cannes,2026-11-28,France Ligue A,Chaumont,Cannes,,Best,Sets,Total Sets,Under 4.5 sets,0.73,pending,Live
+V-2026-11-28-Chaumont-Cannes|1,V-2026-11-28-Chaumont-Cannes,2026-11-28,France Ligue A,Chaumont,Cannes,,Pick 1,Result,Winner,Home,0.71,pending,Live
+V-2026-11-28-Chaumont-Cannes|2,V-2026-11-28-Chaumont-Cannes,2026-11-28,France Ligue A,Chaumont,Cannes,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.622,pending,Live
+V-2026-11-28-Plessis-Robinson-St-Nazaire|0,V-2026-11-28-Plessis-Robinson-St-Nazaire,2026-11-28,France Ligue A,Plessis Robinson,St. Nazaire,,Best,Sets,Set Handicap,Home +2.5 sets (wins a set),0.722,pending,Live
+V-2026-11-28-Plessis-Robinson-St-Nazaire|1,V-2026-11-28-Plessis-Robinson-St-Nazaire,2026-11-28,France Ligue A,Plessis Robinson,St. Nazaire,,Pick 1,Result,Winner,Away,0.677,pending,Live
+V-2026-11-28-Plessis-Robinson-St-Nazaire|2,V-2026-11-28-Plessis-Robinson-St-Nazaire,2026-11-28,France Ligue A,Plessis Robinson,St. Nazaire,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.637,pending,Live
+V-2026-11-28-Royan-Nice|1,V-2026-11-28-Royan-Nice,2026-11-28,France Ligue A,Royan,Nice,,Pick 1,Result,Winner,Home,0.599,pending,Live
+V-2026-11-28-Royan-Nice|2,V-2026-11-28-Royan-Nice,2026-11-28,France Ligue A,Royan,Nice,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.661,pending,Live
+V-2026-11-28-Sete-Narbonne|0,V-2026-11-28-Sete-Narbonne,2026-11-28,France Ligue A,Sete,Narbonne,,Best,Sets,Total Sets,Under 4.5 sets,0.724,pending,Live
+V-2026-11-28-Sete-Narbonne|1,V-2026-11-28-Sete-Narbonne,2026-11-28,France Ligue A,Sete,Narbonne,,Pick 1,Result,Winner,Home,0.691,pending,Live
+V-2026-11-28-Sete-Narbonne|2,V-2026-11-28-Sete-Narbonne,2026-11-28,France Ligue A,Sete,Narbonne,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.631,pending,Live
+V-2026-11-28-Toulouse-Paris|0,V-2026-11-28-Toulouse-Paris,2026-11-28,France Ligue A,Toulouse,Paris,,Best,Sets,Total Sets,Under 4.5 sets,0.743,pending,Live
+V-2026-11-28-Toulouse-Paris|1,V-2026-11-28-Toulouse-Paris,2026-11-28,France Ligue A,Toulouse,Paris,,Pick 1,Result,Winner,Home,0.741,pending,Live
+V-2026-11-28-Toulouse-Paris|2,V-2026-11-28-Toulouse-Paris,2026-11-28,France Ligue A,Toulouse,Paris,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.605,pending,Live
+V-2026-11-28-Tourcoing-Poitiers|0,V-2026-11-28-Tourcoing-Poitiers,2026-11-28,France Ligue A,Tourcoing,Poitiers,,Best,Sets,Set Handicap,Away +2.5 sets (wins a set),0.728,pending,Live
+V-2026-11-28-Tourcoing-Poitiers|1,V-2026-11-28-Tourcoing-Poitiers,2026-11-28,France Ligue A,Tourcoing,Poitiers,,Pick 1,Result,Winner,Home,0.669,pending,Live
+V-2026-11-28-Tourcoing-Poitiers|2,V-2026-11-28-Tourcoing-Poitiers,2026-11-28,France Ligue A,Tourcoing,Poitiers,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.64,pending,Live
+V-2026-11-28-Duren-Giesen|0,V-2026-11-28-Duren-Giesen,2026-11-28,Germany Bundesliga,Duren,Giesen,,Best,Sets,Total Sets,Under 4.5 sets,0.693,pending,Live
+V-2026-11-28-Duren-Giesen|1,V-2026-11-28-Duren-Giesen,2026-11-28,Germany Bundesliga,Duren,Giesen,,Pick 1,Result,Winner,Home,0.502,pending,Live
+V-2026-11-28-Duren-Giesen|2,V-2026-11-28-Duren-Giesen,2026-11-28,Germany Bundesliga,Duren,Giesen,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.672,pending,Live
+V-2026-11-28-Friedrichshafen-Mitteldeutschland|1,V-2026-11-28-Friedrichshafen-Mitteldeutschland,2026-11-28,Germany Bundesliga,Friedrichshafen,Mitteldeutschland,,Pick 1,Result,Winner,Home,0.827,pending,Live
+V-2026-11-28-Friedrichshafen-Mitteldeutschland|2,V-2026-11-28-Friedrichshafen-Mitteldeutschland,2026-11-28,Germany Bundesliga,Friedrichshafen,Mitteldeutschland,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.539,pending,Live
+V-2026-11-28-Haching-Munchen-Netzhoppers|0,V-2026-11-28-Haching-Munchen-Netzhoppers,2026-11-28,Germany Bundesliga,Haching Munchen,Netzhoppers,,Best,Sets,Total Sets,Under 4.5 sets,0.767,pending,Live
+V-2026-11-28-Haching-Munchen-Netzhoppers|1,V-2026-11-28-Haching-Munchen-Netzhoppers,2026-11-28,Germany Bundesliga,Haching Munchen,Netzhoppers,,Pick 1,Result,Winner,Away,0.79,pending,Live
+V-2026-11-28-Haching-Munchen-Netzhoppers|2,V-2026-11-28-Haching-Munchen-Netzhoppers,2026-11-28,Germany Bundesliga,Haching Munchen,Netzhoppers,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.571,pending,Live
+V-2026-11-28-Karlsruhe-Warnemunde|1,V-2026-11-28-Karlsruhe-Warnemunde,2026-11-28,Germany Bundesliga,Karlsruhe,Warnemunde,,Pick 1,Result,Winner,Home,0.713,pending,Live
+V-2026-11-28-Karlsruhe-Warnemunde|2,V-2026-11-28-Karlsruhe-Warnemunde,2026-11-28,Germany Bundesliga,Karlsruhe,Warnemunde,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.621,pending,Live
+V-2026-11-28-Ludwigsburg-Freiburg|1,V-2026-11-28-Ludwigsburg-Freiburg,2026-11-28,Germany Bundesliga,Ludwigsburg,Freiburg,,Pick 1,Sets,Total Sets,Over 3.5 sets,0.597,pending,Live
+V-2026-11-28-Rottenburg-BR-Volleys|1,V-2026-11-28-Rottenburg-BR-Volleys,2026-11-28,Germany Bundesliga,Rottenburg,BR Volleys,,Pick 1,Result,Winner,Away,0.997,pending,Live
+V-2026-11-28-Rottenburg-BR-Volleys|2,V-2026-11-28-Rottenburg-BR-Volleys,2026-11-28,Germany Bundesliga,Rottenburg,BR Volleys,,Pick 2,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.894,pending,Live
+V-2026-11-28-Cuneo-W-Scandicci-W|0,V-2026-11-28-Cuneo-W-Scandicci-W,2026-11-28,Italy Serie A1 Women,Cuneo W,Scandicci W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.58,pending,Live
+V-2026-11-28-Cuneo-W-Scandicci-W|1,V-2026-11-28-Cuneo-W-Scandicci-W,2026-11-28,Italy Serie A1 Women,Cuneo W,Scandicci W,,Pick 1,Result,Winner,Away,0.916,pending,Live
+V-2026-11-28-Talmassons-W-Vero-Volley-W|0,V-2026-11-28-Talmassons-W-Vero-Volley-W,2026-11-28,Italy Serie A1 Women,Talmassons W,Vero Volley W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.644,pending,Live
+V-2026-11-28-Talmassons-W-Vero-Volley-W|1,V-2026-11-28-Talmassons-W-Vero-Volley-W,2026-11-28,Italy Serie A1 Women,Talmassons W,Vero Volley W,,Pick 1,Result,Winner,Away,0.946,pending,Live
+V-2026-11-28-JTEKT-Hokkaido-Yellow-Stars|1,V-2026-11-28-JTEKT-Hokkaido-Yellow-Stars,2026-11-28,Japan SV.League,JTEKT,Hokkaido Yellow Stars,,Pick 1,Result,Winner,Away,0.649,pending,Live
+V-2026-11-28-JTEKT-Hokkaido-Yellow-Stars|2,V-2026-11-28-JTEKT-Hokkaido-Yellow-Stars,2026-11-28,Japan SV.League,JTEKT,Hokkaido Yellow Stars,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.648,pending,Live
+V-2026-11-28-Shinshu-Matsumoto-Tridents-Fragolad-Kagoshima|1,V-2026-11-28-Shinshu-Matsumoto-Tridents-Fragolad-Kagoshima,2026-11-28,Japan SV.League,Shinshu Matsumoto Tridents,Fragolad Kagoshima,,Pick 1,Result,Winner,Home,0.639,pending,Live
+V-2026-11-28-Shinshu-Matsumoto-Tridents-Fragolad-Kagoshima|2,V-2026-11-28-Shinshu-Matsumoto-Tridents-Fragolad-Kagoshima,2026-11-28,Japan SV.League,Shinshu Matsumoto Tridents,Fragolad Kagoshima,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.651,pending,Live
+V-2026-11-28-Suntory-Sunbirds-Nagoya|0,V-2026-11-28-Suntory-Sunbirds-Nagoya,2026-11-28,Japan SV.League,Suntory Sunbirds,Nagoya,,Best,Sets,Set Handicap,Home +1.5 sets,0.697,pending,Live
+V-2026-11-28-Suntory-Sunbirds-Nagoya|1,V-2026-11-28-Suntory-Sunbirds-Nagoya,2026-11-28,Japan SV.League,Suntory Sunbirds,Nagoya,,Pick 1,Result,Winner,Home,0.551,pending,Live
+V-2026-11-28-Suntory-Sunbirds-Nagoya|2,V-2026-11-28-Suntory-Sunbirds-Nagoya,2026-11-28,Japan SV.League,Suntory Sunbirds,Nagoya,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.669,pending,Live
+V-2026-11-28-Toray-Arrows-Hiroshima-Thunders|1,V-2026-11-28-Toray-Arrows-Hiroshima-Thunders,2026-11-28,Japan SV.League,Toray Arrows,Hiroshima Thunders,,Pick 1,Result,Winner,Away,0.684,pending,Live
+V-2026-11-28-Toray-Arrows-Hiroshima-Thunders|2,V-2026-11-28-Toray-Arrows-Hiroshima-Thunders,2026-11-28,Japan SV.League,Toray Arrows,Hiroshima Thunders,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.634,pending,Live
+V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon|0,V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon,2026-11-28,Japan SV.League,Voreas Hokkaido,Osaka Bluteon,,Best,Result,1st Set Winner,Away wins 1st set,0.778,pending,Live
+V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon|1,V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon,2026-11-28,Japan SV.League,Voreas Hokkaido,Osaka Bluteon,,Pick 1,Result,Winner,Away,0.881,pending,Live
+V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon|2,V-2026-11-28-Voreas-Hokkaido-Osaka-Bluteon,2026-11-28,Japan SV.League,Voreas Hokkaido,Osaka Bluteon,,Pick 2,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.525,pending,Live
+V-2026-11-28-Ageo-W-Gunma-Greenwings-W|1,V-2026-11-28-Ageo-W-Gunma-Greenwings-W,2026-11-28,Japan SV.League Women,Ageo W,Gunma Greenwings W,,Pick 1,Result,Winner,Home,0.675,pending,Live
+V-2026-11-28-Ageo-W-Gunma-Greenwings-W|2,V-2026-11-28-Ageo-W-Gunma-Greenwings-W,2026-11-28,Japan SV.League Women,Ageo W,Gunma Greenwings W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.638,pending,Live
+V-2026-11-28-Aleeza-Aichi-W-Himeji-Victorina-W|1,V-2026-11-28-Aleeza-Aichi-W-Himeji-Victorina-W,2026-11-28,Japan SV.League Women,Aleeza Aichi W,Himeji Victorina W,,Pick 1,Result,Winner,Away,0.61,pending,Live
+V-2026-11-28-Aleeza-Aichi-W-Himeji-Victorina-W|2,V-2026-11-28-Aleeza-Aichi-W-Himeji-Victorina-W,2026-11-28,Japan SV.League Women,Aleeza Aichi W,Himeji Victorina W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.659,pending,Live
+V-2026-11-28-Aranmare-Akita-Shonai-W-Denso-Airybees-W|1,V-2026-11-28-Aranmare-Akita-Shonai-W-Denso-Airybees-W,2026-11-28,Japan SV.League Women,Aranmare Akita Shonai W,Denso Airybees W,,Pick 1,Result,Winner,Away,0.622,pending,Live
+V-2026-11-28-Aranmare-Akita-Shonai-W-Denso-Airybees-W|2,V-2026-11-28-Aranmare-Akita-Shonai-W-Denso-Airybees-W,2026-11-28,Japan SV.League Women,Aranmare Akita Shonai W,Denso Airybees W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.656,pending,Live
+V-2026-11-28-Kurobe-Aqua-Fairies-W-Astemo-Rivale-Ibaraki-W|1,V-2026-11-28-Kurobe-Aqua-Fairies-W-Astemo-Rivale-Ibaraki-W,2026-11-28,Japan SV.League Women,Kurobe Aqua Fairies W,Astemo Rivale Ibaraki W,,Pick 1,Result,Winner,Away,0.53,pending,Live
+V-2026-11-28-Kurobe-Aqua-Fairies-W-Astemo-Rivale-Ibaraki-W|2,V-2026-11-28-Kurobe-Aqua-Fairies-W-Astemo-Rivale-Ibaraki-W,2026-11-28,Japan SV.League Women,Kurobe Aqua Fairies W,Astemo Rivale Ibaraki W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.671,pending,Live
+V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W|0,V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W,2026-11-28,Japan SV.League Women,NEC Red Rockets W,PFU Blue Cats W,,Best,Sets,Total Sets,Under 4.5 sets,0.789,pending,Live
+V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W|1,V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W,2026-11-28,Japan SV.League Women,NEC Red Rockets W,PFU Blue Cats W,,Pick 1,Result,Winner,Home,0.827,pending,Live
+V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W|2,V-2026-11-28-NEC-Red-Rockets-W-PFU-Blue-Cats-W,2026-11-28,Japan SV.League Women,NEC Red Rockets W,PFU Blue Cats W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.538,pending,Live
+V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W|0,V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W,2026-11-28,Japan SV.League Women,Okayama Seagulls W,Hisamitsu Springs W,,Best,Sets,Total Sets,Under 4.5 sets,0.782,pending,Live
+V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W|1,V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W,2026-11-28,Japan SV.League Women,Okayama Seagulls W,Hisamitsu Springs W,,Pick 1,Result,Winner,Away,0.815,pending,Live
+V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W|2,V-2026-11-28-Okayama-Seagulls-W-Hisamitsu-Springs-W,2026-11-28,Japan SV.League Women,Okayama Seagulls W,Hisamitsu Springs W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.55,pending,Live
+V-2026-11-28-Osaka-Marvelous-W-Toray-Arrows-W|0,V-2026-11-28-Osaka-Marvelous-W-Toray-Arrows-W,2026-11-28,Japan SV.League Women,Osaka Marvelous W,Toray Arrows W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.556,pending,Live
+V-2026-11-28-Osaka-Marvelous-W-Toray-Arrows-W|1,V-2026-11-28-Osaka-Marvelous-W-Toray-Arrows-W,2026-11-28,Japan SV.League Women,Osaka Marvelous W,Toray Arrows W,,Pick 1,Result,Winner,Home,0.902,pending,Live
+V-2026-11-28-Barkom-Lublin|0,V-2026-11-28-Barkom-Lublin,2026-11-28,Poland PlusLiga,Barkom,Lublin,,Best,Result,1st Set Winner,Away wins 1st set,0.736,pending,Live
+V-2026-11-28-Barkom-Lublin|1,V-2026-11-28-Barkom-Lublin,2026-11-28,Poland PlusLiga,Barkom,Lublin,,Pick 1,Result,Winner,Away,0.835,pending,Live
+V-2026-11-28-Barkom-Lublin|2,V-2026-11-28-Barkom-Lublin,2026-11-28,Poland PlusLiga,Barkom,Lublin,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.53,pending,Live
+V-2026-11-28-Norwid-Czestochowa-Kedzierzyn-Kozle|0,V-2026-11-28-Norwid-Czestochowa-Kedzierzyn-Kozle,2026-11-28,Poland PlusLiga,Norwid Czestochowa,Kedzierzyn-Kozle,,Best,Result,Winner,Away,0.786,pending,Live
+V-2026-11-28-Norwid-Czestochowa-Kedzierzyn-Kozle|1,V-2026-11-28-Norwid-Czestochowa-Kedzierzyn-Kozle,2026-11-28,Poland PlusLiga,Norwid Czestochowa,Kedzierzyn-Kozle,,Pick 1,Sets,Total Sets,Over 3.5 sets,0.574,pending,Live
+V-2026-11-28-Slepsk-Suwalki-Belchatow|0,V-2026-11-28-Slepsk-Suwalki-Belchatow,2026-11-28,Poland PlusLiga,Slepsk Suwalki,Belchatow,,Best,Sets,Set Handicap,Away +2.5 sets (wins a set),0.787,pending,Live
+V-2026-11-28-Slepsk-Suwalki-Belchatow|1,V-2026-11-28-Slepsk-Suwalki-Belchatow,2026-11-28,Poland PlusLiga,Slepsk Suwalki,Belchatow,,Pick 1,Result,Winner,Home,0.585,pending,Live
+V-2026-11-28-Slepsk-Suwalki-Belchatow|2,V-2026-11-28-Slepsk-Suwalki-Belchatow,2026-11-28,Poland PlusLiga,Slepsk Suwalki,Belchatow,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.664,pending,Live
+V-2026-11-28-Stilon-Gorzow-Olsztyn|0,V-2026-11-28-Stilon-Gorzow-Olsztyn,2026-11-28,Poland PlusLiga,Stilon Gorzow,Olsztyn,,Best,Sets,Total Sets,Under 4.5 sets,0.694,pending,Live
+V-2026-11-28-Stilon-Gorzow-Olsztyn|1,V-2026-11-28-Stilon-Gorzow-Olsztyn,2026-11-28,Poland PlusLiga,Stilon Gorzow,Olsztyn,,Pick 1,Result,Winner,Away,0.518,pending,Live
+V-2026-11-28-Stilon-Gorzow-Olsztyn|2,V-2026-11-28-Stilon-Gorzow-Olsztyn,2026-11-28,Poland PlusLiga,Stilon Gorzow,Olsztyn,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.671,pending,Live
+V-2026-11-28-Mogilno-W-Budowlani-Lodz-W|0,V-2026-11-28-Mogilno-W-Budowlani-Lodz-W,2026-11-28,Poland Tauron Liga Women,Mogilno W,Budowlani Lodz W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.707,pending,Live
+V-2026-11-28-Mogilno-W-Budowlani-Lodz-W|1,V-2026-11-28-Mogilno-W-Budowlani-Lodz-W,2026-11-28,Poland Tauron Liga Women,Mogilno W,Budowlani Lodz W,,Pick 1,Result,Winner,Away,0.967,pending,Live
+V-2026-11-28-Kemerovo-Gorky-N-Novgorod|1,V-2026-11-28-Kemerovo-Gorky-N-Novgorod,2026-11-28,Russia Superleague,Kemerovo,Gorky N. Novgorod,,Pick 1,Result,Winner,Home,0.619,pending,Live
+V-2026-11-28-Kemerovo-Gorky-N-Novgorod|2,V-2026-11-28-Kemerovo-Gorky-N-Novgorod,2026-11-28,Russia Superleague,Kemerovo,Gorky N. Novgorod,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.656,pending,Live
+V-2026-11-28-Novokuybyshevsk-Orenburg|0,V-2026-11-28-Novokuybyshevsk-Orenburg,2026-11-28,Russia Superleague,Novokuybyshevsk,Orenburg,,Best,Sets,Set Handicap,Home +1.5 sets,0.704,pending,Live
+V-2026-11-28-Novokuybyshevsk-Orenburg|1,V-2026-11-28-Novokuybyshevsk-Orenburg,2026-11-28,Russia Superleague,Novokuybyshevsk,Orenburg,,Pick 1,Result,Winner,Home,0.558,pending,Live
+V-2026-11-28-Novokuybyshevsk-Orenburg|2,V-2026-11-28-Novokuybyshevsk-Orenburg,2026-11-28,Russia Superleague,Novokuybyshevsk,Orenburg,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.668,pending,Live
+V-2026-11-28-Dynamo-Kazan-W-Saratov-W|0,V-2026-11-28-Dynamo-Kazan-W-Saratov-W,2026-11-28,Russia Superleague Women,Dynamo Kazan W,Saratov W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.72,pending,Live
+V-2026-11-28-Dynamo-Kazan-W-Saratov-W|1,V-2026-11-28-Dynamo-Kazan-W-Saratov-W,2026-11-28,Russia Superleague Women,Dynamo Kazan W,Saratov W,,Pick 1,Result,Winner,Home,0.971,pending,Live
+V-2026-11-28-Leningradka-W-Odintsovo-W|0,V-2026-11-28-Leningradka-W-Odintsovo-W,2026-11-28,Russia Superleague Women,Leningradka W,Odintsovo W,,Best,Result,Winner,Home,0.751,pending,Live
+V-2026-11-28-Leningradka-W-Odintsovo-W|1,V-2026-11-28-Leningradka-W-Odintsovo-W,2026-11-28,Russia Superleague Women,Leningradka W,Odintsovo W,,Pick 1,Sets,Total Sets,Over 3.5 sets,0.599,pending,Live
+V-2026-11-28-Omsk-W-Dynamo-Moscow-W|0,V-2026-11-28-Omsk-W-Dynamo-Moscow-W,2026-11-28,Russia Superleague Women,Omsk W,Dynamo Moscow W,,Best,Sets,Total Sets,Under 4.5 sets,0.774,pending,Live
+V-2026-11-28-Omsk-W-Dynamo-Moscow-W|1,V-2026-11-28-Omsk-W-Dynamo-Moscow-W,2026-11-28,Russia Superleague Women,Omsk W,Dynamo Moscow W,,Pick 1,Result,Winner,Away,0.803,pending,Live
+V-2026-11-28-Omsk-W-Dynamo-Moscow-W|2,V-2026-11-28-Omsk-W-Dynamo-Moscow-W,2026-11-28,Russia Superleague Women,Omsk W,Dynamo Moscow W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.561,pending,Live
+V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W|0,V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W,2026-11-28,Russia Superleague Women,Uralochka-NTMK W,Metar Chelyabinsk W,,Best,Sets,Set Handicap,Away +2.5 sets (wins a set),0.774,pending,Live
+V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W|1,V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W,2026-11-28,Russia Superleague Women,Uralochka-NTMK W,Metar Chelyabinsk W,,Pick 1,Result,Winner,Home,0.604,pending,Live
+V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W|2,V-2026-11-28-Uralochka-NTMK-W-Metar-Chelyabinsk-W,2026-11-28,Russia Superleague Women,Uralochka-NTMK W,Metar Chelyabinsk W,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.66,pending,Live
+V-2026-11-28-Yenisey-W-Kaliningrad-W|0,V-2026-11-28-Yenisey-W-Kaliningrad-W,2026-11-28,Russia Superleague Women,Yenisey W,Kaliningrad W,,Best,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.577,pending,Live
+V-2026-11-28-Yenisey-W-Kaliningrad-W|1,V-2026-11-28-Yenisey-W-Kaliningrad-W,2026-11-28,Russia Superleague Women,Yenisey W,Kaliningrad W,,Pick 1,Result,Winner,Away,0.914,pending,Live
+V-2026-11-28-Galatasaray-Gaziantep-Genclik|1,V-2026-11-28-Galatasaray-Gaziantep-Genclik,2026-11-28,Turkey Efeler Ligi,Galatasaray,Gaziantep Genclik,,Pick 1,Result,Winner,Home,0.856,pending,Live
+V-2026-11-28-Galatasaray-Gaziantep-Genclik|2,V-2026-11-28-Galatasaray-Gaziantep-Genclik,2026-11-28,Turkey Efeler Ligi,Galatasaray,Gaziantep Genclik,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.508,pending,Live
+V-2026-11-28-Gebze-Alanya-Bld|1,V-2026-11-28-Gebze-Alanya-Bld,2026-11-28,Turkey Efeler Ligi,Gebze,Alanya Bld,,Pick 1,Result,Winner,Home,0.68,pending,Live
+V-2026-11-28-Gebze-Alanya-Bld|2,V-2026-11-28-Gebze-Alanya-Bld,2026-11-28,Turkey Efeler Ligi,Gebze,Alanya Bld,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.636,pending,Live
+V-2026-11-28-Halkbank-Fenerbahce|0,V-2026-11-28-Halkbank-Fenerbahce,2026-11-28,Turkey Efeler Ligi,Halkbank,Fenerbahce,,Best,Sets,Set Handicap,Home +1.5 sets,0.783,pending,Live
+V-2026-11-28-Halkbank-Fenerbahce|1,V-2026-11-28-Halkbank-Fenerbahce,2026-11-28,Turkey Efeler Ligi,Halkbank,Fenerbahce,,Pick 1,Result,Winner,Home,0.656,pending,Live
+V-2026-11-28-Halkbank-Fenerbahce|2,V-2026-11-28-Halkbank-Fenerbahce,2026-11-28,Turkey Efeler Ligi,Halkbank,Fenerbahce,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.645,pending,Live
+V-2026-11-28-Istanbul-BB-Altekma|1,V-2026-11-28-Istanbul-BB-Altekma,2026-11-28,Turkey Efeler Ligi,Istanbul BB,Altekma,,Pick 1,Result,Winner,Away,0.565,pending,Live
+V-2026-11-28-Istanbul-BB-Altekma|2,V-2026-11-28-Istanbul-BB-Altekma,2026-11-28,Turkey Efeler Ligi,Istanbul BB,Altekma,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.667,pending,Live
+V-2026-11-28-Spor-Toto-Ziraat-Bankasi|0,V-2026-11-28-Spor-Toto-Ziraat-Bankasi,2026-11-28,Turkey Efeler Ligi,Spor Toto,Ziraat Bankasi,,Best,Result,Winner,Away,0.759,pending,Live
+V-2026-11-28-Spor-Toto-Ziraat-Bankasi|1,V-2026-11-28-Spor-Toto-Ziraat-Bankasi,2026-11-28,Turkey Efeler Ligi,Spor Toto,Ziraat Bankasi,,Pick 1,Sets,Total Sets,Over 3.5 sets,0.594,pending,Live
+V-2026-11-28-Sungurlu-Sultanbeyli|1,V-2026-11-28-Sungurlu-Sultanbeyli,2026-11-28,Turkey Efeler Ligi,Sungurlu,Sultanbeyli,,Pick 1,Result,Winner,Home,0.838,pending,Live
+V-2026-11-28-Sungurlu-Sultanbeyli|2,V-2026-11-28-Sungurlu-Sultanbeyli,2026-11-28,Turkey Efeler Ligi,Sungurlu,Sultanbeyli,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.527,pending,Live
+V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W|0,V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W,2026-11-28,Turkey Sultanlar Ligi Women,Kuzey Boru Genclik W,Vakifbank W,,Best,Result,1st Set Winner,Away wins 1st set,0.763,pending,Live
+V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W|1,V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W,2026-11-28,Turkey Sultanlar Ligi Women,Kuzey Boru Genclik W,Vakifbank W,,Pick 1,Result,Winner,Away,0.865,pending,Live
+V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W|2,V-2026-11-28-Kuzey-Boru-Genclik-W-Vakifbank-W,2026-11-28,Turkey Sultanlar Ligi Women,Kuzey Boru Genclik W,Vakifbank W,,Pick 2,Sets,Total Sets,Under 3.5 sets (3-0 or 0-3),0.504,pending,Live
 V-2026-11-27-Norde-Volei-Goias|1,V-2026-11-27-Norde-Volei-Goias,2026-11-27,Brazil Superliga,Norde Volei,Goias,,Pick 1,Result,Winner,Away,0.596,pending,Live
 V-2026-11-27-Norde-Volei-Goias|2,V-2026-11-27-Norde-Volei-Goias,2026-11-27,Brazil Superliga,Norde Volei,Goias,,Pick 2,Sets,Total Sets,Over 3.5 sets,0.662,pending,Live
 V-2026-11-27-Sesi-Sao-Jose-dos-Campos|0,V-2026-11-27-Sesi-Sao-Jose-dos-Campos,2026-11-27,Brazil Superliga,Sesi,Sao Jose dos Campos,,Best,Sets,Total Sets,Under 4.5 sets,0.776,pending,Live
