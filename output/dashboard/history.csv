@@ -1,4 +1,32 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-11-30-Cagliari-Milan|0,2026-11-30-Cagliari-Milan,2026-11-30,Italy Serie A,Cagliari,Milan,,Best,Corners,Home Team Corners,Home Corners Under 6.5,0.789,pending,Live
+2026-11-30-Cagliari-Milan|1,2026-11-30-Cagliari-Milan,2026-11-30,Italy Serie A,Cagliari,Milan,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.802,pending,Live
+2026-11-30-Cagliari-Milan|2,2026-11-30-Cagliari-Milan,2026-11-30,Italy Serie A,Cagliari,Milan,,Pick 2,Cards,Away Team Cards,Away Cards Over 0.5,0.846,pending,Live
+2026-11-30-Cagliari-Milan|3,2026-11-30-Cagliari-Milan,2026-11-30,Italy Serie A,Cagliari,Milan,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.83,pending,Live
+2026-11-30-Lecce-Atalanta|0,2026-11-30-Lecce-Atalanta,2026-11-30,Italy Serie A,Lecce,Atalanta,,Best,Goals,Multigoals,Multigoals 2-6,0.778,pending,Live
+2026-11-30-Lecce-Atalanta|1,2026-11-30-Lecce-Atalanta,2026-11-30,Italy Serie A,Lecce,Atalanta,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.754,pending,Live
+2026-11-30-Lecce-Atalanta|2,2026-11-30-Lecce-Atalanta,2026-11-30,Italy Serie A,Lecce,Atalanta,,Pick 2,Corners,Home Team Corners,Home Corners Over 2.5,0.843,pending,Live
+2026-11-30-Lecce-Atalanta|3,2026-11-30-Lecce-Atalanta,2026-11-30,Italy Serie A,Lecce,Atalanta,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.84,pending,Live
+2026-11-30-Benfica-Famalicao|0,2026-11-30-Benfica-Famalicao,2026-11-30,Portugal Primeira Liga,Benfica,Famalicao,,Best,Result,1X2 / Double Chance,Home,0.788,pending,Live
+2026-11-30-Benfica-Famalicao|1,2026-11-30-Benfica-Famalicao,2026-11-30,Portugal Primeira Liga,Benfica,Famalicao,,Pick 1,Result,1X2 / Double Chance,Home,0.788,pending,Live
+2026-11-30-Benfica-Famalicao|2,2026-11-30-Benfica-Famalicao,2026-11-30,Portugal Primeira Liga,Benfica,Famalicao,,Pick 2,Goals,Away Team Over/Under,Away Under 1.5,0.841,pending,Live
+2026-11-30-Benfica-Famalicao|3,2026-11-30-Benfica-Famalicao,2026-11-30,Portugal Primeira Liga,Benfica,Famalicao,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.833,pending,Live
+2026-11-30-Casa-Pia-Sp-Braga|0,2026-11-30-Casa-Pia-Sp-Braga,2026-11-30,Portugal Primeira Liga,Casa Pia,Sp Braga,,Best,Result,1X2 / Double Chance,Home/Away,0.771,pending,Live
+2026-11-30-Casa-Pia-Sp-Braga|1,2026-11-30-Casa-Pia-Sp-Braga,2026-11-30,Portugal Primeira Liga,Casa Pia,Sp Braga,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.863,pending,Live
+2026-11-30-Casa-Pia-Sp-Braga|2,2026-11-30-Casa-Pia-Sp-Braga,2026-11-30,Portugal Primeira Liga,Casa Pia,Sp Braga,,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.846,pending,Live
+2026-11-30-Casa-Pia-Sp-Braga|3,2026-11-30-Casa-Pia-Sp-Braga,2026-11-30,Portugal Primeira Liga,Casa Pia,Sp Braga,,Pick 3,Goals,Home Team Over/Under,Home Under 1.5,0.827,pending,Live
+2026-11-30-Espanol-Getafe|0,2026-11-30-Espanol-Getafe,2026-11-30,Spain La Liga,Espanol,Getafe,,Best,Cards,Total Cards,Cards Over 3.5,0.782,pending,Live
+2026-11-30-Espanol-Getafe|1,2026-11-30-Espanol-Getafe,2026-11-30,Spain La Liga,Espanol,Getafe,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.752,pending,Live
+2026-11-30-Espanol-Getafe|2,2026-11-30-Espanol-Getafe,2026-11-30,Spain La Liga,Espanol,Getafe,,Pick 2,Corners,Home Team Corners,Home Corners Under 7.5,0.847,pending,Live
+2026-11-30-Espanol-Getafe|3,2026-11-30-Espanol-Getafe,2026-11-30,Spain La Liga,Espanol,Getafe,,Pick 3,Goals,Over/Under,Under 3.5,0.811,pending,Live
+2026-11-30-Besiktas-Galatasaray|0,2026-11-30-Besiktas-Galatasaray,2026-11-30,Turkey Super Lig,Besiktas,Galatasaray,,Best,Goals,Over/Under,Under 4.5,0.77,pending,Live
+2026-11-30-Besiktas-Galatasaray|1,2026-11-30-Besiktas-Galatasaray,2026-11-30,Turkey Super Lig,Besiktas,Galatasaray,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.704,pending,Live
+2026-11-30-Besiktas-Galatasaray|2,2026-11-30-Besiktas-Galatasaray,2026-11-30,Turkey Super Lig,Besiktas,Galatasaray,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.843,pending,Live
+2026-11-30-Besiktas-Galatasaray|3,2026-11-30-Besiktas-Galatasaray,2026-11-30,Turkey Super Lig,Besiktas,Galatasaray,,Pick 3,Goals,Over/Under,Over 1.5,0.842,pending,Live
+2026-11-30-Goztep-Trabzonspor|0,2026-11-30-Goztep-Trabzonspor,2026-11-30,Turkey Super Lig,Goztep,Trabzonspor,,Best,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2026-11-30-Goztep-Trabzonspor|1,2026-11-30-Goztep-Trabzonspor,2026-11-30,Turkey Super Lig,Goztep,Trabzonspor,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.711,pending,Live
+2026-11-30-Goztep-Trabzonspor|2,2026-11-30-Goztep-Trabzonspor,2026-11-30,Turkey Super Lig,Goztep,Trabzonspor,,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.823,pending,Live
+2026-11-30-Goztep-Trabzonspor|3,2026-11-30-Goztep-Trabzonspor,2026-11-30,Turkey Super Lig,Goztep,Trabzonspor,,Pick 3,Goals,Over/Under,Over 1.5,0.816,pending,Live
 2026-11-29-Antwerp-Anderlecht|0,2026-11-29-Antwerp-Anderlecht,2026-11-29,Belgium Pro League,Antwerp,Anderlecht,0-1,Best,Goals,Multigoals,Multigoals 2-6,0.776,lost,Live
 2026-11-29-Antwerp-Anderlecht|1,2026-11-29-Antwerp-Anderlecht,2026-11-29,Belgium Pro League,Antwerp,Anderlecht,0-1,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.728,won,Live
 2026-11-29-Antwerp-Anderlecht|2,2026-11-29-Antwerp-Anderlecht,2026-11-29,Belgium Pro League,Antwerp,Anderlecht,0-1,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.826,won,Live
