@@ -1,8 +1,8 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
-2026-12-03-Tottenham-Fulham|0,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,,Best,Goals,Over/Under,Over 1.5,0.782,pending,Live
-2026-12-03-Tottenham-Fulham|1,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.793,pending,Live
-2026-12-03-Tottenham-Fulham|2,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
-2026-12-03-Tottenham-Fulham|3,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,,Pick 3,Corners,Home Team Corners,Home Corners Over 3.5,0.839,pending,Live
+2026-12-03-Tottenham-Fulham|0,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Best,Goals,Over/Under,Over 1.5,0.782,won,Live
+2026-12-03-Tottenham-Fulham|1,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.793,won,Live
+2026-12-03-Tottenham-Fulham|2,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Pick 2,Goals,Over/Under,Under 4.5,0.841,won,Live
+2026-12-03-Tottenham-Fulham|3,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Pick 3,Corners,Home Team Corners,Home Corners Over 3.5,0.839,won,Live
 2026-12-02-Aston-Villa-Everton|0,2026-12-02-Aston-Villa-Everton,2026-12-02,England Premier League,Aston Villa,Everton,2-1,Best,Corners,Total Corners,Corners Under 12.5,0.773,lost,Live
 2026-12-02-Aston-Villa-Everton|1,2026-12-02-Aston-Villa-Everton,2026-12-02,England Premier League,Aston Villa,Everton,2-1,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.736,won,Live
 2026-12-02-Aston-Villa-Everton|2,2026-12-02-Aston-Villa-Everton,2026-12-02,England Premier League,Aston Villa,Everton,2-1,Pick 2,Corners,Away Team Corners,Away Corners Under 6.5,0.838,won,Live
