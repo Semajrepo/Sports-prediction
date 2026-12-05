@@ -1,4 +1,36 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-04-Sheffield-United-West-Ham|0,2026-12-04-Sheffield-United-West-Ham,2026-12-04,England Championship,Sheffield United,West Ham,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.756,pending,Live
+2026-12-04-Sheffield-United-West-Ham|1,2026-12-04-Sheffield-United-West-Ham,2026-12-04,England Championship,Sheffield United,West Ham,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.674,pending,Live
+2026-12-04-Sheffield-United-West-Ham|2,2026-12-04-Sheffield-United-West-Ham,2026-12-04,England Championship,Sheffield United,West Ham,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.831,pending,Live
+2026-12-04-Sheffield-United-West-Ham|3,2026-12-04-Sheffield-United-West-Ham,2026-12-04,England Championship,Sheffield United,West Ham,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.791,pending,Live
+2026-12-04-Toulouse-Paris-SG|0,2026-12-04-Toulouse-Paris-SG,2026-12-04,France Ligue 1,Toulouse,Paris SG,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.786,pending,Live
+2026-12-04-Toulouse-Paris-SG|1,2026-12-04-Toulouse-Paris-SG,2026-12-04,France Ligue 1,Toulouse,Paris SG,,Pick 1,Result,1X2 / Double Chance,Away,0.669,pending,Live
+2026-12-04-Toulouse-Paris-SG|2,2026-12-04-Toulouse-Paris-SG,2026-12-04,France Ligue 1,Toulouse,Paris SG,,Pick 2,Corners,Total Corners,Corners Under 12.5,0.847,pending,Live
+2026-12-04-Toulouse-Paris-SG|3,2026-12-04-Toulouse-Paris-SG,2026-12-04,France Ligue 1,Toulouse,Paris SG,,Pick 3,Cards,Total Cards,Cards Over 1.5,0.828,pending,Live
+2026-12-04-Bayern-Munich-Paderborn|0,2026-12-04-Bayern-Munich-Paderborn,2026-12-04,Germany Bundesliga,Bayern Munich,Paderborn,,Best,Corners,Away Team Corners,Away Corners Over 1.5,0.788,pending,Live
+2026-12-04-Bayern-Munich-Paderborn|1,2026-12-04-Bayern-Munich-Paderborn,2026-12-04,Germany Bundesliga,Bayern Munich,Paderborn,,Pick 1,Result,1X2 / Double Chance,Home,0.817,pending,Live
+2026-12-04-Bayern-Munich-Paderborn|2,2026-12-04-Bayern-Munich-Paderborn,2026-12-04,Germany Bundesliga,Bayern Munich,Paderborn,,Pick 2,Goals,Home Team Over/Under,Home Over 1.5,0.845,pending,Live
+2026-12-04-Bayern-Munich-Paderborn|3,2026-12-04-Bayern-Munich-Paderborn,2026-12-04,Germany Bundesliga,Bayern Munich,Paderborn,,Pick 3,Goals,Multigoals,Multigoals 1-6,0.84,pending,Live
+2026-12-04-Bologna-Roma|0,2026-12-04-Bologna-Roma,2026-12-04,Italy Serie A,Bologna,Roma,,Best,Result,1X2 / Double Chance,Away/Draw,0.79,pending,Live
+2026-12-04-Bologna-Roma|1,2026-12-04-Bologna-Roma,2026-12-04,Italy Serie A,Bologna,Roma,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.79,pending,Live
+2026-12-04-Bologna-Roma|2,2026-12-04-Bologna-Roma,2026-12-04,Italy Serie A,Bologna,Roma,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.847,pending,Live
+2026-12-04-Bologna-Roma|3,2026-12-04-Bologna-Roma,2026-12-04,Italy Serie A,Bologna,Roma,,Pick 3,Corners,Home Team Corners,Home Corners Under 6.5,0.842,pending,Live
+2026-12-04-Telstar-Groningen|0,2026-12-04-Telstar-Groningen,2026-12-04,Netherlands Eredivisie,Telstar,Groningen,,Best,Goals,Over/Under,Under 4.5,0.788,pending,Live
+2026-12-04-Telstar-Groningen|1,2026-12-04-Telstar-Groningen,2026-12-04,Netherlands Eredivisie,Telstar,Groningen,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.687,pending,Live
+2026-12-04-Telstar-Groningen|2,2026-12-04-Telstar-Groningen,2026-12-04,Netherlands Eredivisie,Telstar,Groningen,,Pick 2,Goals,Over/Under,Over 1.5,0.83,pending,Live
+2026-12-04-Telstar-Groningen|3,2026-12-04-Telstar-Groningen,2026-12-04,Netherlands Eredivisie,Telstar,Groningen,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2026-12-04-Sp-Lisbon-Maritimo|0,2026-12-04-Sp-Lisbon-Maritimo,2026-12-04,Portugal Primeira Liga,Sp Lisbon,Maritimo,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.77,pending,Live
+2026-12-04-Sp-Lisbon-Maritimo|1,2026-12-04-Sp-Lisbon-Maritimo,2026-12-04,Portugal Primeira Liga,Sp Lisbon,Maritimo,,Pick 1,Result,1X2 / Double Chance,Home,0.808,pending,Live
+2026-12-04-Sp-Lisbon-Maritimo|2,2026-12-04-Sp-Lisbon-Maritimo,2026-12-04,Portugal Primeira Liga,Sp Lisbon,Maritimo,,Pick 2,Goals,Over/Under,Over 1.5,0.845,pending,Live
+2026-12-04-Sp-Lisbon-Maritimo|3,2026-12-04-Sp-Lisbon-Maritimo,2026-12-04,Portugal Primeira Liga,Sp Lisbon,Maritimo,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.842,pending,Live
+2026-12-04-Alaves-Espanol|0,2026-12-04-Alaves-Espanol,2026-12-04,Spain La Liga,Alaves,Espanol,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.775,pending,Live
+2026-12-04-Alaves-Espanol|1,2026-12-04-Alaves-Espanol,2026-12-04,Spain La Liga,Alaves,Espanol,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.767,pending,Live
+2026-12-04-Alaves-Espanol|2,2026-12-04-Alaves-Espanol,2026-12-04,Spain La Liga,Alaves,Espanol,,Pick 2,Corners,Away Team Corners,Away Corners Over 1.5,0.842,pending,Live
+2026-12-04-Alaves-Espanol|3,2026-12-04-Alaves-Espanol,2026-12-04,Spain La Liga,Alaves,Espanol,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.811,pending,Live
+2026-12-04-Galatasaray-Rizespor|0,2026-12-04-Galatasaray-Rizespor,2026-12-04,Turkey Super Lig,Galatasaray,Rizespor,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
+2026-12-04-Galatasaray-Rizespor|1,2026-12-04-Galatasaray-Rizespor,2026-12-04,Turkey Super Lig,Galatasaray,Rizespor,,Pick 1,Result,1X2 / Double Chance,Home,0.652,pending,Live
+2026-12-04-Galatasaray-Rizespor|2,2026-12-04-Galatasaray-Rizespor,2026-12-04,Turkey Super Lig,Galatasaray,Rizespor,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.823,pending,Live
+2026-12-04-Galatasaray-Rizespor|3,2026-12-04-Galatasaray-Rizespor,2026-12-04,Turkey Super Lig,Galatasaray,Rizespor,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
 2026-12-03-Tottenham-Fulham|0,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Best,Goals,Over/Under,Over 1.5,0.782,won,Live
 2026-12-03-Tottenham-Fulham|1,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.793,won,Live
 2026-12-03-Tottenham-Fulham|2,2026-12-03-Tottenham-Fulham,2026-12-03,England Premier League,Tottenham,Fulham,1-1,Pick 2,Goals,Over/Under,Under 4.5,0.841,won,Live
