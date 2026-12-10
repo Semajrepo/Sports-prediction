@@ -1,4 +1,8 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-10-Leicester-Sheffield-Weds|0,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Best,Result,1X2 / Double Chance,Home/Draw,0.78,pending,Live
+2026-12-10-Leicester-Sheffield-Weds|1,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.78,pending,Live
+2026-12-10-Leicester-Sheffield-Weds|2,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.847,pending,Live
+2026-12-10-Leicester-Sheffield-Weds|3,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Pick 3,Goals,Over/Under,Over 1.5,0.837,pending,Live
 2026-12-09-Derby-Bristol-City|0,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Best,Goals,Over/Under,Over 1.5,0.744,won,Live
 2026-12-09-Derby-Bristol-City|1,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.657,won,Live
 2026-12-09-Derby-Bristol-City|2,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.845,lost,Live
