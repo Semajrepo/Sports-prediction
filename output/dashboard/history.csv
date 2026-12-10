@@ -1,36 +1,52 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
-2026-12-08-Birmingham-Watford|0,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,,Best,Goals,Away Team Over/Under,Away Under 1.5,0.783,pending,Live
-2026-12-08-Birmingham-Watford|1,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,,Pick 1,Result,1X2 / Double Chance,Home,0.654,pending,Live
-2026-12-08-Birmingham-Watford|2,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,,Pick 2,Goals,Over/Under,Under 4.5,0.819,pending,Live
-2026-12-08-Birmingham-Watford|3,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.783,pending,Live
-2026-12-08-Blackburn-Norwich|0,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,,Best,Goals,Multigoals,Multigoals 2-6,0.772,pending,Live
-2026-12-08-Blackburn-Norwich|1,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.714,pending,Live
-2026-12-08-Blackburn-Norwich|2,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,,Pick 2,Goals,Over/Under,Under 4.5,0.819,pending,Live
-2026-12-08-Blackburn-Norwich|3,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.815,pending,Live
-2026-12-08-Millwall-Sheffield-United|0,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,,Best,Goals,Over/Under,Over 1.5,0.748,pending,Live
-2026-12-08-Millwall-Sheffield-United|1,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.661,pending,Live
-2026-12-08-Millwall-Sheffield-United|2,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.841,pending,Live
-2026-12-08-Millwall-Sheffield-United|3,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.793,pending,Live
-2026-12-08-QPR-Wolves|0,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,pending,Live
-2026-12-08-QPR-Wolves|1,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.705,pending,Live
-2026-12-08-QPR-Wolves|2,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.796,pending,Live
-2026-12-08-QPR-Wolves|3,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.782,pending,Live
-2026-12-08-Swansea-Bolton|0,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,,Best,Goals,Multigoals,Multigoals 2-6,0.773,pending,Live
-2026-12-08-Swansea-Bolton|1,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.813,pending,Live
-2026-12-08-Swansea-Bolton|2,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,,Pick 2,Goals,Over/Under,Under 4.5,0.815,pending,Live
-2026-12-08-Swansea-Bolton|3,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.773,pending,Live
-2026-12-08-West-Brom-Cardiff|0,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,,Best,Result,1X2 / Double Chance,Home/Away,0.783,pending,Live
-2026-12-08-West-Brom-Cardiff|1,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.805,pending,Live
-2026-12-08-West-Brom-Cardiff|2,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.844,pending,Live
-2026-12-08-West-Brom-Cardiff|3,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,,Pick 3,Goals,Over/Under,Over 1.5,0.842,pending,Live
-2026-12-08-West-Ham-Middlesbrough|0,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.786,pending,Live
-2026-12-08-West-Ham-Middlesbrough|1,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.682,pending,Live
-2026-12-08-West-Ham-Middlesbrough|2,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
-2026-12-08-West-Ham-Middlesbrough|3,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,,Pick 3,Goals,Over/Under,Under 4.5,0.825,pending,Live
-2026-12-08-Wrexham-Charlton|0,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.77,pending,Live
-2026-12-08-Wrexham-Charlton|1,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.8,pending,Live
-2026-12-08-Wrexham-Charlton|2,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.808,pending,Live
-2026-12-08-Wrexham-Charlton|3,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.799,pending,Live
+2026-12-09-Derby-Bristol-City|0,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Best,Goals,Over/Under,Over 1.5,0.744,won,Live
+2026-12-09-Derby-Bristol-City|1,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.657,won,Live
+2026-12-09-Derby-Bristol-City|2,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.845,lost,Live
+2026-12-09-Derby-Bristol-City|3,2026-12-09-Derby-Bristol-City,2026-12-09,England Championship,Derby,Bristol City,3-0,Pick 3,Goals,Multigoals,Multigoals 1-4,0.794,won,Live
+2026-12-09-Lincoln-Stoke|0,2026-12-09-Lincoln-Stoke,2026-12-09,England Championship,Lincoln,Stoke,2-0,Best,Goals,Over/Under,Under 3.5,0.762,won,Live
+2026-12-09-Lincoln-Stoke|1,2026-12-09-Lincoln-Stoke,2026-12-09,England Championship,Lincoln,Stoke,2-0,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.695,lost,Live
+2026-12-09-Lincoln-Stoke|2,2026-12-09-Lincoln-Stoke,2026-12-09,England Championship,Lincoln,Stoke,2-0,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,won,Live
+2026-12-09-Lincoln-Stoke|3,2026-12-09-Lincoln-Stoke,2026-12-09,England Championship,Lincoln,Stoke,2-0,Pick 3,Goals,Multigoals,Multigoals 1-4,0.802,won,Live
+2026-12-09-Preston-Portsmouth|0,2026-12-09-Preston-Portsmouth,2026-12-09,England Championship,Preston,Portsmouth,0-1,Best,Goals,Over/Under,Under 3.5,0.762,won,Live
+2026-12-09-Preston-Portsmouth|1,2026-12-09-Preston-Portsmouth,2026-12-09,England Championship,Preston,Portsmouth,0-1,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.676,won,Live
+2026-12-09-Preston-Portsmouth|2,2026-12-09-Preston-Portsmouth,2026-12-09,England Championship,Preston,Portsmouth,0-1,Pick 2,Goals,Multigoals,Multigoals 1-4,0.802,won,Live
+2026-12-09-Preston-Portsmouth|3,2026-12-09-Preston-Portsmouth,2026-12-09,England Championship,Preston,Portsmouth,0-1,Pick 3,Goals,Over/Under,Under 3.5,0.762,won,Live
+2026-12-09-Southampton-Burnley|0,2026-12-09-Southampton-Burnley,2026-12-09,England Championship,Southampton,Burnley,1-1,Best,Result,1X2 / Double Chance,Home/Away,0.777,lost,Live
+2026-12-09-Southampton-Burnley|1,2026-12-09-Southampton-Burnley,2026-12-09,England Championship,Southampton,Burnley,1-1,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.793,won,Live
+2026-12-09-Southampton-Burnley|2,2026-12-09-Southampton-Burnley,2026-12-09,England Championship,Southampton,Burnley,1-1,Pick 2,Goals,Multigoals,Multigoals 1-5,0.847,won,Live
+2026-12-09-Southampton-Burnley|3,2026-12-09-Southampton-Burnley,2026-12-09,England Championship,Southampton,Burnley,1-1,Pick 3,Goals,Over/Under,Over 1.5,0.837,won,Live
+2026-12-08-Birmingham-Watford|0,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,3-3,Best,Goals,Away Team Over/Under,Away Under 1.5,0.783,lost,Live
+2026-12-08-Birmingham-Watford|1,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,3-3,Pick 1,Result,1X2 / Double Chance,Home,0.654,lost,Live
+2026-12-08-Birmingham-Watford|2,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,3-3,Pick 2,Goals,Over/Under,Under 4.5,0.819,lost,Live
+2026-12-08-Birmingham-Watford|3,2026-12-08-Birmingham-Watford,2026-12-08,England Championship,Birmingham,Watford,3-3,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.783,lost,Live
+2026-12-08-Blackburn-Norwich|0,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,2-2,Best,Goals,Multigoals,Multigoals 2-6,0.772,won,Live
+2026-12-08-Blackburn-Norwich|1,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,2-2,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.714,won,Live
+2026-12-08-Blackburn-Norwich|2,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,2-2,Pick 2,Goals,Over/Under,Under 4.5,0.819,won,Live
+2026-12-08-Blackburn-Norwich|3,2026-12-08-Blackburn-Norwich,2026-12-08,England Championship,Blackburn,Norwich,2-2,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.815,won,Live
+2026-12-08-Millwall-Sheffield-United|0,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,2-2,Best,Goals,Over/Under,Over 1.5,0.748,won,Live
+2026-12-08-Millwall-Sheffield-United|1,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,2-2,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.661,won,Live
+2026-12-08-Millwall-Sheffield-United|2,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,2-2,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.841,won,Live
+2026-12-08-Millwall-Sheffield-United|3,2026-12-08-Millwall-Sheffield-United,2026-12-08,England Championship,Millwall,Sheffield United,2-2,Pick 3,Goals,Multigoals,Multigoals 1-4,0.793,won,Live
+2026-12-08-QPR-Wolves|0,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,0-1,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,won,Live
+2026-12-08-QPR-Wolves|1,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,0-1,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.705,won,Live
+2026-12-08-QPR-Wolves|2,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,0-1,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.796,won,Live
+2026-12-08-QPR-Wolves|3,2026-12-08-QPR-Wolves,2026-12-08,England Championship,QPR,Wolves,0-1,Pick 3,Goals,Multigoals,Multigoals 1-4,0.782,won,Live
+2026-12-08-Swansea-Bolton|0,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,1-2,Best,Goals,Multigoals,Multigoals 2-6,0.773,won,Live
+2026-12-08-Swansea-Bolton|1,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,1-2,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.813,lost,Live
+2026-12-08-Swansea-Bolton|2,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,1-2,Pick 2,Goals,Over/Under,Under 4.5,0.815,won,Live
+2026-12-08-Swansea-Bolton|3,2026-12-08-Swansea-Bolton,2026-12-08,England Championship,Swansea,Bolton,1-2,Pick 3,Goals,Multigoals,Multigoals 2-6,0.773,won,Live
+2026-12-08-West-Brom-Cardiff|0,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,1-1,Best,Result,1X2 / Double Chance,Home/Away,0.783,lost,Live
+2026-12-08-West-Brom-Cardiff|1,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,1-1,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.805,won,Live
+2026-12-08-West-Brom-Cardiff|2,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,1-1,Pick 2,Goals,Multigoals,Multigoals 1-5,0.844,won,Live
+2026-12-08-West-Brom-Cardiff|3,2026-12-08-West-Brom-Cardiff,2026-12-08,England Championship,West Brom,Cardiff,1-1,Pick 3,Goals,Over/Under,Over 1.5,0.842,won,Live
+2026-12-08-West-Ham-Middlesbrough|0,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,0-2,Best,Goals,Home Team Over/Under,Home Under 2.5,0.786,won,Live
+2026-12-08-West-Ham-Middlesbrough|1,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,0-2,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.682,lost,Live
+2026-12-08-West-Ham-Middlesbrough|2,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,0-2,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,won,Live
+2026-12-08-West-Ham-Middlesbrough|3,2026-12-08-West-Ham-Middlesbrough,2026-12-08,England Championship,West Ham,Middlesbrough,0-2,Pick 3,Goals,Over/Under,Under 4.5,0.825,won,Live
+2026-12-08-Wrexham-Charlton|0,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,2-0,Best,Goals,Home Team Over/Under,Home Under 2.5,0.77,won,Live
+2026-12-08-Wrexham-Charlton|1,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,2-0,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.8,won,Live
+2026-12-08-Wrexham-Charlton|2,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,2-0,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.808,won,Live
+2026-12-08-Wrexham-Charlton|3,2026-12-08-Wrexham-Charlton,2026-12-08,England Championship,Wrexham,Charlton,2-0,Pick 3,Goals,Multigoals,Multigoals 1-4,0.799,won,Live
 2026-12-07-Panetolikos-Atromitos|0,2026-12-07-Panetolikos-Atromitos,2026-12-07,Greece Super League,Panetolikos,Atromitos,2-1,Best,Goals,Over/Under,Under 3.5,0.77,won,Live
 2026-12-07-Panetolikos-Atromitos|1,2026-12-07-Panetolikos-Atromitos,2026-12-07,Greece Super League,Panetolikos,Atromitos,2-1,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.724,lost,Live
 2026-12-07-Panetolikos-Atromitos|2,2026-12-07-Panetolikos-Atromitos,2026-12-07,Greece Super League,Panetolikos,Atromitos,2-1,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.836,won,Live
