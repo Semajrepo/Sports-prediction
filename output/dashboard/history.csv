@@ -1,4 +1,296 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-12-Beveren-Cercle-Brugge|0,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.783,pending,Live
+2026-12-12-Beveren-Cercle-Brugge|1,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.661,pending,Live
+2026-12-12-Beveren-Cercle-Brugge|2,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.836,pending,Live
+2026-12-12-Beveren-Cercle-Brugge|3,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Pick 3,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-12-Kortrijk-Lommel-SK|0,2026-12-12-Kortrijk-Lommel-SK,2026-12-12,Belgium Pro League,Kortrijk,Lommel SK,,Best,Goals,Multigoals,Multigoals 2-6,0.778,pending,Live
+2026-12-12-Kortrijk-Lommel-SK|1,2026-12-12-Kortrijk-Lommel-SK,2026-12-12,Belgium Pro League,Kortrijk,Lommel SK,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.691,pending,Live
+2026-12-12-Kortrijk-Lommel-SK|2,2026-12-12-Kortrijk-Lommel-SK,2026-12-12,Belgium Pro League,Kortrijk,Lommel SK,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.841,pending,Live
+2026-12-12-Kortrijk-Lommel-SK|3,2026-12-12-Kortrijk-Lommel-SK,2026-12-12,Belgium Pro League,Kortrijk,Lommel SK,,Pick 3,Goals,Over/Under,Over 1.5,0.813,pending,Live
+2026-12-12-RAAL-La-Louviere-Antwerp|0,2026-12-12-RAAL-La-Louviere-Antwerp,2026-12-12,Belgium Pro League,RAAL La Louviere,Antwerp,,Best,Goals,Multigoals,Multigoals 1-4,0.79,pending,Live
+2026-12-12-RAAL-La-Louviere-Antwerp|1,2026-12-12-RAAL-La-Louviere-Antwerp,2026-12-12,Belgium Pro League,RAAL La Louviere,Antwerp,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.678,pending,Live
+2026-12-12-RAAL-La-Louviere-Antwerp|2,2026-12-12-RAAL-La-Louviere-Antwerp,2026-12-12,Belgium Pro League,RAAL La Louviere,Antwerp,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2026-12-12-RAAL-La-Louviere-Antwerp|3,2026-12-12-RAAL-La-Louviere-Antwerp,2026-12-12,Belgium Pro League,RAAL La Louviere,Antwerp,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.79,pending,Live
+2026-12-12-Waregem-Standard|0,2026-12-12-Waregem-Standard,2026-12-12,Belgium Pro League,Waregem,Standard,,Best,Goals,Multigoals,Multigoals 1-4,0.77,pending,Live
+2026-12-12-Waregem-Standard|1,2026-12-12-Waregem-Standard,2026-12-12,Belgium Pro League,Waregem,Standard,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.631,pending,Live
+2026-12-12-Waregem-Standard|2,2026-12-12-Waregem-Standard,2026-12-12,Belgium Pro League,Waregem,Standard,,Pick 2,Goals,Over/Under,Under 4.5,0.832,pending,Live
+2026-12-12-Waregem-Standard|3,2026-12-12-Waregem-Standard,2026-12-12,Belgium Pro League,Waregem,Standard,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.821,pending,Live
+2026-12-12-Blackburn-Derby|0,2026-12-12-Blackburn-Derby,2026-12-12,England Championship,Blackburn,Derby,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.761,pending,Live
+2026-12-12-Blackburn-Derby|1,2026-12-12-Blackburn-Derby,2026-12-12,England Championship,Blackburn,Derby,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.699,pending,Live
+2026-12-12-Blackburn-Derby|2,2026-12-12-Blackburn-Derby,2026-12-12,England Championship,Blackburn,Derby,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2026-12-12-Blackburn-Derby|3,2026-12-12-Blackburn-Derby,2026-12-12,England Championship,Blackburn,Derby,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.796,pending,Live
+2026-12-12-Cardiff-Southampton|0,2026-12-12-Cardiff-Southampton,2026-12-12,England Championship,Cardiff,Southampton,,Best,Result,1X2 / Double Chance,Home/Away,0.771,pending,Live
+2026-12-12-Cardiff-Southampton|1,2026-12-12-Cardiff-Southampton,2026-12-12,England Championship,Cardiff,Southampton,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.663,pending,Live
+2026-12-12-Cardiff-Southampton|2,2026-12-12-Cardiff-Southampton,2026-12-12,England Championship,Cardiff,Southampton,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.814,pending,Live
+2026-12-12-Cardiff-Southampton|3,2026-12-12-Cardiff-Southampton,2026-12-12,England Championship,Cardiff,Southampton,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.812,pending,Live
+2026-12-12-Charlton-Swansea|0,2026-12-12-Charlton-Swansea,2026-12-12,England Championship,Charlton,Swansea,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.77,pending,Live
+2026-12-12-Charlton-Swansea|1,2026-12-12-Charlton-Swansea,2026-12-12,England Championship,Charlton,Swansea,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.701,pending,Live
+2026-12-12-Charlton-Swansea|2,2026-12-12-Charlton-Swansea,2026-12-12,England Championship,Charlton,Swansea,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.816,pending,Live
+2026-12-12-Charlton-Swansea|3,2026-12-12-Charlton-Swansea,2026-12-12,England Championship,Charlton,Swansea,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.792,pending,Live
+2026-12-12-Portsmouth-Birmingham|0,2026-12-12-Portsmouth-Birmingham,2026-12-12,England Championship,Portsmouth,Birmingham,,Best,Goals,Over/Under,Under 3.5,0.762,pending,Live
+2026-12-12-Portsmouth-Birmingham|1,2026-12-12-Portsmouth-Birmingham,2026-12-12,England Championship,Portsmouth,Birmingham,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.676,pending,Live
+2026-12-12-Portsmouth-Birmingham|2,2026-12-12-Portsmouth-Birmingham,2026-12-12,England Championship,Portsmouth,Birmingham,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.802,pending,Live
+2026-12-12-Portsmouth-Birmingham|3,2026-12-12-Portsmouth-Birmingham,2026-12-12,England Championship,Portsmouth,Birmingham,,Pick 3,Goals,Over/Under,Under 3.5,0.762,pending,Live
+2026-12-12-Preston-Middlesbrough|0,2026-12-12-Preston-Middlesbrough,2026-12-12,England Championship,Preston,Middlesbrough,,Best,Goals,Multigoals,Multigoals 2-6,0.788,pending,Live
+2026-12-12-Preston-Middlesbrough|1,2026-12-12-Preston-Middlesbrough,2026-12-12,England Championship,Preston,Middlesbrough,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.852,pending,Live
+2026-12-12-Preston-Middlesbrough|2,2026-12-12-Preston-Middlesbrough,2026-12-12,England Championship,Preston,Middlesbrough,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.85,pending,Live
+2026-12-12-Preston-Middlesbrough|3,2026-12-12-Preston-Middlesbrough,2026-12-12,England Championship,Preston,Middlesbrough,,Pick 3,Goals,Over/Under,Over 1.5,0.832,pending,Live
+2026-12-12-QPR-Watford|0,2026-12-12-QPR-Watford,2026-12-12,England Championship,QPR,Watford,,Best,Result,1X2 / Double Chance,Home/Away,0.781,pending,Live
+2026-12-12-QPR-Watford|1,2026-12-12-QPR-Watford,2026-12-12,England Championship,QPR,Watford,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.837,pending,Live
+2026-12-12-QPR-Watford|2,2026-12-12-QPR-Watford,2026-12-12,England Championship,QPR,Watford,,Pick 2,Goals,Over/Under,Under 4.5,0.819,pending,Live
+2026-12-12-QPR-Watford|3,2026-12-12-QPR-Watford,2026-12-12,England Championship,QPR,Watford,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.771,pending,Live
+2026-12-12-Sheffield-United-Burnley|0,2026-12-12-Sheffield-United-Burnley,2026-12-12,England Championship,Sheffield United,Burnley,,Best,Goals,Over/Under,Over 1.5,0.782,pending,Live
+2026-12-12-Sheffield-United-Burnley|1,2026-12-12-Sheffield-United-Burnley,2026-12-12,England Championship,Sheffield United,Burnley,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.763,pending,Live
+2026-12-12-Sheffield-United-Burnley|2,2026-12-12-Sheffield-United-Burnley,2026-12-12,England Championship,Sheffield United,Burnley,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-12-Sheffield-United-Burnley|3,2026-12-12-Sheffield-United-Burnley,2026-12-12,England Championship,Sheffield United,Burnley,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.823,pending,Live
+2026-12-12-Stoke-West-Brom|0,2026-12-12-Stoke-West-Brom,2026-12-12,England Championship,Stoke,West Brom,,Best,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2026-12-12-Stoke-West-Brom|1,2026-12-12-Stoke-West-Brom,2026-12-12,England Championship,Stoke,West Brom,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.663,pending,Live
+2026-12-12-Stoke-West-Brom|2,2026-12-12-Stoke-West-Brom,2026-12-12,England Championship,Stoke,West Brom,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.803,pending,Live
+2026-12-12-Stoke-West-Brom|3,2026-12-12-Stoke-West-Brom,2026-12-12,England Championship,Stoke,West Brom,,Pick 3,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2026-12-12-West-Ham-Bristol-City|0,2026-12-12-West-Ham-Bristol-City,2026-12-12,England Championship,West Ham,Bristol City,,Best,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2026-12-12-West-Ham-Bristol-City|1,2026-12-12-West-Ham-Bristol-City,2026-12-12,England Championship,West Ham,Bristol City,,Pick 1,Result,1X2 / Double Chance,Home,0.659,pending,Live
+2026-12-12-West-Ham-Bristol-City|2,2026-12-12-West-Ham-Bristol-City,2026-12-12,England Championship,West Ham,Bristol City,,Pick 2,Goals,Over/Under,Over 1.5,0.826,pending,Live
+2026-12-12-West-Ham-Bristol-City|3,2026-12-12-West-Ham-Bristol-City,2026-12-12,England Championship,West Ham,Bristol City,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2026-12-12-Wolves-Millwall|0,2026-12-12-Wolves-Millwall,2026-12-12,England Championship,Wolves,Millwall,,Best,Result,1X2 / Double Chance,Home/Away,0.788,pending,Live
+2026-12-12-Wolves-Millwall|1,2026-12-12-Wolves-Millwall,2026-12-12,England Championship,Wolves,Millwall,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.852,pending,Live
+2026-12-12-Wolves-Millwall|2,2026-12-12-Wolves-Millwall,2026-12-12,England Championship,Wolves,Millwall,,Pick 2,Goals,Over/Under,Under 4.5,0.815,pending,Live
+2026-12-12-Wolves-Millwall|3,2026-12-12-Wolves-Millwall,2026-12-12,England Championship,Wolves,Millwall,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.773,pending,Live
+2026-12-12-Bradford-AFC-Wimbledon|0,2026-12-12-Bradford-AFC-Wimbledon,2026-12-12,England League One,Bradford,AFC Wimbledon,,Best,Result,1X2 / Double Chance,Home/Away,0.786,pending,Live
+2026-12-12-Bradford-AFC-Wimbledon|1,2026-12-12-Bradford-AFC-Wimbledon,2026-12-12,England League One,Bradford,AFC Wimbledon,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.862,pending,Live
+2026-12-12-Bradford-AFC-Wimbledon|2,2026-12-12-Bradford-AFC-Wimbledon,2026-12-12,England League One,Bradford,AFC Wimbledon,,Pick 2,Goals,Over/Under,Under 4.5,0.838,pending,Live
+2026-12-12-Bradford-AFC-Wimbledon|3,2026-12-12-Bradford-AFC-Wimbledon,2026-12-12,England League One,Bradford,AFC Wimbledon,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.798,pending,Live
+2026-12-12-Burton-Reading|0,2026-12-12-Burton-Reading,2026-12-12,England League One,Burton,Reading,,Best,Goals,Multigoals,Multigoals 2-6,0.77,pending,Live
+2026-12-12-Burton-Reading|1,2026-12-12-Burton-Reading,2026-12-12,England League One,Burton,Reading,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.802,pending,Live
+2026-12-12-Burton-Reading|2,2026-12-12-Burton-Reading,2026-12-12,England League One,Burton,Reading,,Pick 2,Goals,Over/Under,Under 4.5,0.822,pending,Live
+2026-12-12-Burton-Reading|3,2026-12-12-Burton-Reading,2026-12-12,England League One,Burton,Reading,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.77,pending,Live
+2026-12-12-Doncaster-Bromley|0,2026-12-12-Doncaster-Bromley,2026-12-12,England League One,Doncaster,Bromley,,Best,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2026-12-12-Doncaster-Bromley|1,2026-12-12-Doncaster-Bromley,2026-12-12,England League One,Doncaster,Bromley,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.8,pending,Live
+2026-12-12-Doncaster-Bromley|2,2026-12-12-Doncaster-Bromley,2026-12-12,England League One,Doncaster,Bromley,,Pick 2,Goals,Over/Under,Over 1.5,0.816,pending,Live
+2026-12-12-Doncaster-Bromley|3,2026-12-12-Doncaster-Bromley,2026-12-12,England League One,Doncaster,Bromley,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2026-12-12-Huddersfield-Leyton-Orient|0,2026-12-12-Huddersfield-Leyton-Orient,2026-12-12,England League One,Huddersfield,Leyton Orient,,Best,Goals,Over/Under,Under 4.5,0.777,pending,Live
+2026-12-12-Huddersfield-Leyton-Orient|1,2026-12-12-Huddersfield-Leyton-Orient,2026-12-12,England League One,Huddersfield,Leyton Orient,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.844,pending,Live
+2026-12-12-Huddersfield-Leyton-Orient|2,2026-12-12-Huddersfield-Leyton-Orient,2026-12-12,England League One,Huddersfield,Leyton Orient,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.847,pending,Live
+2026-12-12-Huddersfield-Leyton-Orient|3,2026-12-12-Huddersfield-Leyton-Orient,2026-12-12,England League One,Huddersfield,Leyton Orient,,Pick 3,Goals,Over/Under,Over 1.5,0.837,pending,Live
+2026-12-12-Luton-Wigan|0,2026-12-12-Luton-Wigan,2026-12-12,England League One,Luton,Wigan,,Best,Goals,Multigoals,Multigoals 2-6,0.784,pending,Live
+2026-12-12-Luton-Wigan|1,2026-12-12-Luton-Wigan,2026-12-12,England League One,Luton,Wigan,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.846,pending,Live
+2026-12-12-Luton-Wigan|2,2026-12-12-Luton-Wigan,2026-12-12,England League One,Luton,Wigan,,Pick 2,Goals,Over/Under,Over 1.5,0.824,pending,Live
+2026-12-12-Luton-Wigan|3,2026-12-12-Luton-Wigan,2026-12-12,England League One,Luton,Wigan,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.784,pending,Live
+2026-12-12-Mansfield-Wycombe|0,2026-12-12-Mansfield-Wycombe,2026-12-12,England League One,Mansfield,Wycombe,,Best,Goals,Multigoals,Multigoals 2-6,0.774,pending,Live
+2026-12-12-Mansfield-Wycombe|1,2026-12-12-Mansfield-Wycombe,2026-12-12,England League One,Mansfield,Wycombe,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.659,pending,Live
+2026-12-12-Mansfield-Wycombe|2,2026-12-12-Mansfield-Wycombe,2026-12-12,England League One,Mansfield,Wycombe,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.826,pending,Live
+2026-12-12-Mansfield-Wycombe|3,2026-12-12-Mansfield-Wycombe,2026-12-12,England League One,Mansfield,Wycombe,,Pick 3,Goals,Over/Under,Under 4.5,0.815,pending,Live
+2026-12-12-Milton-Keynes-Dons-Cambridge|0,2026-12-12-Milton-Keynes-Dons-Cambridge,2026-12-12,England League One,Milton Keynes Dons,Cambridge,,Best,Goals,Over/Under,Over 1.5,0.782,pending,Live
+2026-12-12-Milton-Keynes-Dons-Cambridge|1,2026-12-12-Milton-Keynes-Dons-Cambridge,2026-12-12,England League One,Milton Keynes Dons,Cambridge,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.739,pending,Live
+2026-12-12-Milton-Keynes-Dons-Cambridge|2,2026-12-12-Milton-Keynes-Dons-Cambridge,2026-12-12,England League One,Milton Keynes Dons,Cambridge,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-12-Milton-Keynes-Dons-Cambridge|3,2026-12-12-Milton-Keynes-Dons-Cambridge,2026-12-12,England League One,Milton Keynes Dons,Cambridge,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.812,pending,Live
+2026-12-12-Notts-County-Plymouth|0,2026-12-12-Notts-County-Plymouth,2026-12-12,England League One,Notts County,Plymouth,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2026-12-12-Notts-County-Plymouth|1,2026-12-12-Notts-County-Plymouth,2026-12-12,England League One,Notts County,Plymouth,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.656,pending,Live
+2026-12-12-Notts-County-Plymouth|2,2026-12-12-Notts-County-Plymouth,2026-12-12,England League One,Notts County,Plymouth,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-12-Notts-County-Plymouth|3,2026-12-12-Notts-County-Plymouth,2026-12-12,England League One,Notts County,Plymouth,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
+2026-12-12-Oxford-Blackpool|0,2026-12-12-Oxford-Blackpool,2026-12-12,England League One,Oxford,Blackpool,,Best,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2026-12-12-Oxford-Blackpool|1,2026-12-12-Oxford-Blackpool,2026-12-12,England League One,Oxford,Blackpool,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.823,pending,Live
+2026-12-12-Oxford-Blackpool|2,2026-12-12-Oxford-Blackpool,2026-12-12,England League One,Oxford,Blackpool,,Pick 2,Goals,Over/Under,Over 1.5,0.827,pending,Live
+2026-12-12-Oxford-Blackpool|3,2026-12-12-Oxford-Blackpool,2026-12-12,England League One,Oxford,Blackpool,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2026-12-12-Peterboro-Barnsley|0,2026-12-12-Peterboro-Barnsley,2026-12-12,England League One,Peterboro,Barnsley,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.77,pending,Live
+2026-12-12-Peterboro-Barnsley|1,2026-12-12-Peterboro-Barnsley,2026-12-12,England League One,Peterboro,Barnsley,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.71,pending,Live
+2026-12-12-Peterboro-Barnsley|2,2026-12-12-Peterboro-Barnsley,2026-12-12,England League One,Peterboro,Barnsley,,Pick 2,Goals,Over/Under,Over 1.5,0.847,pending,Live
+2026-12-12-Peterboro-Barnsley|3,2026-12-12-Peterboro-Barnsley,2026-12-12,England League One,Peterboro,Barnsley,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.846,pending,Live
+2026-12-12-Stevenage-Stockport|0,2026-12-12-Stevenage-Stockport,2026-12-12,England League One,Stevenage,Stockport,,Best,Result,1X2 / Double Chance,Away/Draw,0.786,pending,Live
+2026-12-12-Stevenage-Stockport|1,2026-12-12-Stevenage-Stockport,2026-12-12,England League One,Stevenage,Stockport,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.786,pending,Live
+2026-12-12-Stevenage-Stockport|2,2026-12-12-Stevenage-Stockport,2026-12-12,England League One,Stevenage,Stockport,,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.815,pending,Live
+2026-12-12-Stevenage-Stockport|3,2026-12-12-Stevenage-Stockport,2026-12-12,England League One,Stevenage,Stockport,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.79,pending,Live
+2026-12-12-Barnet-Northampton|0,2026-12-12-Barnet-Northampton,2026-12-12,England League Two,Barnet,Northampton,,Best,Goals,Multigoals,Multigoals 1-4,0.786,pending,Live
+2026-12-12-Barnet-Northampton|1,2026-12-12-Barnet-Northampton,2026-12-12,England League Two,Barnet,Northampton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.802,pending,Live
+2026-12-12-Barnet-Northampton|2,2026-12-12-Barnet-Northampton,2026-12-12,England League Two,Barnet,Northampton,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.83,pending,Live
+2026-12-12-Barnet-Northampton|3,2026-12-12-Barnet-Northampton,2026-12-12,England League Two,Barnet,Northampton,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.786,pending,Live
+2026-12-12-Bristol-Rvs-Accrington|0,2026-12-12-Bristol-Rvs-Accrington,2026-12-12,England League Two,Bristol Rvs,Accrington,,Best,Goals,Multigoals,Multigoals 1-4,0.784,pending,Live
+2026-12-12-Bristol-Rvs-Accrington|1,2026-12-12-Bristol-Rvs-Accrington,2026-12-12,England League Two,Bristol Rvs,Accrington,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.751,pending,Live
+2026-12-12-Bristol-Rvs-Accrington|2,2026-12-12-Bristol-Rvs-Accrington,2026-12-12,England League Two,Bristol Rvs,Accrington,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.808,pending,Live
+2026-12-12-Bristol-Rvs-Accrington|3,2026-12-12-Bristol-Rvs-Accrington,2026-12-12,England League Two,Bristol Rvs,Accrington,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.784,pending,Live
+2026-12-12-Cheltenham-Crewe|0,2026-12-12-Cheltenham-Crewe,2026-12-12,England League Two,Cheltenham,Crewe,,Best,Goals,Over/Under,Over 1.5,0.783,pending,Live
+2026-12-12-Cheltenham-Crewe|1,2026-12-12-Cheltenham-Crewe,2026-12-12,England League Two,Cheltenham,Crewe,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.646,pending,Live
+2026-12-12-Cheltenham-Crewe|2,2026-12-12-Cheltenham-Crewe,2026-12-12,England League Two,Cheltenham,Crewe,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-12-Cheltenham-Crewe|3,2026-12-12-Cheltenham-Crewe,2026-12-12,England League Two,Cheltenham,Crewe,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.836,pending,Live
+2026-12-12-Chesterfield-Grimsby|0,2026-12-12-Chesterfield-Grimsby,2026-12-12,England League Two,Chesterfield,Grimsby,,Best,Goals,Multigoals,Multigoals 2-6,0.778,pending,Live
+2026-12-12-Chesterfield-Grimsby|1,2026-12-12-Chesterfield-Grimsby,2026-12-12,England League Two,Chesterfield,Grimsby,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.739,pending,Live
+2026-12-12-Chesterfield-Grimsby|2,2026-12-12-Chesterfield-Grimsby,2026-12-12,England League Two,Chesterfield,Grimsby,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.833,pending,Live
+2026-12-12-Chesterfield-Grimsby|3,2026-12-12-Chesterfield-Grimsby,2026-12-12,England League Two,Chesterfield,Grimsby,,Pick 3,Goals,Over/Under,Over 1.5,0.813,pending,Live
+2026-12-12-Crawley-Town-Newport-County|0,2026-12-12-Crawley-Town-Newport-County,2026-12-12,England League Two,Crawley Town,Newport County,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2026-12-12-Crawley-Town-Newport-County|1,2026-12-12-Crawley-Town-Newport-County,2026-12-12,England League Two,Crawley Town,Newport County,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.682,pending,Live
+2026-12-12-Crawley-Town-Newport-County|2,2026-12-12-Crawley-Town-Newport-County,2026-12-12,England League Two,Crawley Town,Newport County,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-12-Crawley-Town-Newport-County|3,2026-12-12-Crawley-Town-Newport-County,2026-12-12,England League Two,Crawley Town,Newport County,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.806,pending,Live
+2026-12-12-Exeter-Rochdale|0,2026-12-12-Exeter-Rochdale,2026-12-12,England League Two,Exeter,Rochdale,,Best,Result,1X2 / Double Chance,Home/Draw,0.748,pending,Live
+2026-12-12-Exeter-Rochdale|1,2026-12-12-Exeter-Rochdale,2026-12-12,England League Two,Exeter,Rochdale,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.748,pending,Live
+2026-12-12-Exeter-Rochdale|2,2026-12-12-Exeter-Rochdale,2026-12-12,England League Two,Exeter,Rochdale,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.793,pending,Live
+2026-12-12-Exeter-Rochdale|3,2026-12-12-Exeter-Rochdale,2026-12-12,England League Two,Exeter,Rochdale,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.792,pending,Live
+2026-12-12-Fleetwood-Town-Swindon|0,2026-12-12-Fleetwood-Town-Swindon,2026-12-12,England League Two,Fleetwood Town,Swindon,,Best,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2026-12-12-Fleetwood-Town-Swindon|1,2026-12-12-Fleetwood-Town-Swindon,2026-12-12,England League Two,Fleetwood Town,Swindon,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2026-12-12-Fleetwood-Town-Swindon|2,2026-12-12-Fleetwood-Town-Swindon,2026-12-12,England League Two,Fleetwood Town,Swindon,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.843,pending,Live
+2026-12-12-Fleetwood-Town-Swindon|3,2026-12-12-Fleetwood-Town-Swindon,2026-12-12,England League Two,Fleetwood Town,Swindon,,Pick 3,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-12-Oldham-Gillingham|0,2026-12-12-Oldham-Gillingham,2026-12-12,England League Two,Oldham,Gillingham,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.776,pending,Live
+2026-12-12-Oldham-Gillingham|1,2026-12-12-Oldham-Gillingham,2026-12-12,England League Two,Oldham,Gillingham,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.768,pending,Live
+2026-12-12-Oldham-Gillingham|2,2026-12-12-Oldham-Gillingham,2026-12-12,England League Two,Oldham,Gillingham,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.804,pending,Live
+2026-12-12-Oldham-Gillingham|3,2026-12-12-Oldham-Gillingham,2026-12-12,England League Two,Oldham,Gillingham,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.792,pending,Live
+2026-12-12-Rotherham-Walsall|0,2026-12-12-Rotherham-Walsall,2026-12-12,England League Two,Rotherham,Walsall,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.77,pending,Live
+2026-12-12-Rotherham-Walsall|1,2026-12-12-Rotherham-Walsall,2026-12-12,England League Two,Rotherham,Walsall,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.635,pending,Live
+2026-12-12-Rotherham-Walsall|2,2026-12-12-Rotherham-Walsall,2026-12-12,England League Two,Rotherham,Walsall,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-12-Rotherham-Walsall|3,2026-12-12-Rotherham-Walsall,2026-12-12,England League Two,Rotherham,Walsall,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.821,pending,Live
+2026-12-12-Salford-Colchester|0,2026-12-12-Salford-Colchester,2026-12-12,England League Two,Salford,Colchester,,Best,Goals,Multigoals,Multigoals 1-4,0.77,pending,Live
+2026-12-12-Salford-Colchester|1,2026-12-12-Salford-Colchester,2026-12-12,England League Two,Salford,Colchester,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.801,pending,Live
+2026-12-12-Salford-Colchester|2,2026-12-12-Salford-Colchester,2026-12-12,England League Two,Salford,Colchester,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.846,pending,Live
+2026-12-12-Salford-Colchester|3,2026-12-12-Salford-Colchester,2026-12-12,England League Two,Salford,Colchester,,Pick 3,Goals,Over/Under,Under 4.5,0.832,pending,Live
+2026-12-12-Shrewsbury-Port-Vale|0,2026-12-12-Shrewsbury-Port-Vale,2026-12-12,England League Two,Shrewsbury,Port Vale,,Best,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2026-12-12-Shrewsbury-Port-Vale|1,2026-12-12-Shrewsbury-Port-Vale,2026-12-12,England League Two,Shrewsbury,Port Vale,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.663,pending,Live
+2026-12-12-Shrewsbury-Port-Vale|2,2026-12-12-Shrewsbury-Port-Vale,2026-12-12,England League Two,Shrewsbury,Port Vale,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.803,pending,Live
+2026-12-12-Shrewsbury-Port-Vale|3,2026-12-12-Shrewsbury-Port-Vale,2026-12-12,England League Two,Shrewsbury,Port Vale,,Pick 3,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2026-12-12-Tranmere-York|0,2026-12-12-Tranmere-York,2026-12-12,England League Two,Tranmere,York,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.775,pending,Live
+2026-12-12-Tranmere-York|1,2026-12-12-Tranmere-York,2026-12-12,England League Two,Tranmere,York,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.634,pending,Live
+2026-12-12-Tranmere-York|2,2026-12-12-Tranmere-York,2026-12-12,England League Two,Tranmere,York,,Pick 2,Goals,Over/Under,Under 4.5,0.822,pending,Live
+2026-12-12-Tranmere-York|3,2026-12-12-Tranmere-York,2026-12-12,England League Two,Tranmere,York,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.816,pending,Live
+2026-12-12-Fulham-Brentford|0,2026-12-12-Fulham-Brentford,2026-12-12,England Premier League,Fulham,Brentford,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,pending,Live
+2026-12-12-Fulham-Brentford|1,2026-12-12-Fulham-Brentford,2026-12-12,England Premier League,Fulham,Brentford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.685,pending,Live
+2026-12-12-Fulham-Brentford|2,2026-12-12-Fulham-Brentford,2026-12-12,England Premier League,Fulham,Brentford,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.846,pending,Live
+2026-12-12-Fulham-Brentford|3,2026-12-12-Fulham-Brentford,2026-12-12,England Premier League,Fulham,Brentford,,Pick 3,Goals,Over/Under,Under 4.5,0.838,pending,Live
+2026-12-12-Ipswich-Newcastle|0,2026-12-12-Ipswich-Newcastle,2026-12-12,England Premier League,Ipswich,Newcastle,,Best,Cards,Away Team Cards,Away Cards Under 3.5,0.779,pending,Live
+2026-12-12-Ipswich-Newcastle|1,2026-12-12-Ipswich-Newcastle,2026-12-12,England Premier League,Ipswich,Newcastle,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.728,pending,Live
+2026-12-12-Ipswich-Newcastle|2,2026-12-12-Ipswich-Newcastle,2026-12-12,England Premier League,Ipswich,Newcastle,,Pick 2,Cards,Home Team Cards,Home Cards Under 3.5,0.849,pending,Live
+2026-12-12-Ipswich-Newcastle|3,2026-12-12-Ipswich-Newcastle,2026-12-12,England Premier League,Ipswich,Newcastle,,Pick 3,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-12-Liverpool-Leeds|0,2026-12-12-Liverpool-Leeds,2026-12-12,England Premier League,Liverpool,Leeds,,Best,Goals,Over/Under,Over 1.5,0.789,pending,Live
+2026-12-12-Liverpool-Leeds|1,2026-12-12-Liverpool-Leeds,2026-12-12,England Premier League,Liverpool,Leeds,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.761,pending,Live
+2026-12-12-Liverpool-Leeds|2,2026-12-12-Liverpool-Leeds,2026-12-12,England Premier League,Liverpool,Leeds,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.842,pending,Live
+2026-12-12-Liverpool-Leeds|3,2026-12-12-Liverpool-Leeds,2026-12-12,England Premier League,Liverpool,Leeds,,Pick 3,Goals,Over/Under,Under 4.5,0.835,pending,Live
+2026-12-12-Man-City-Chelsea|0,2026-12-12-Man-City-Chelsea,2026-12-12,England Premier League,Man City,Chelsea,,Best,Result,1X2 / Double Chance,Home/Away,0.789,pending,Live
+2026-12-12-Man-City-Chelsea|1,2026-12-12-Man-City-Chelsea,2026-12-12,England Premier League,Man City,Chelsea,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.803,pending,Live
+2026-12-12-Man-City-Chelsea|2,2026-12-12-Man-City-Chelsea,2026-12-12,England Premier League,Man City,Chelsea,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.832,pending,Live
+2026-12-12-Man-City-Chelsea|3,2026-12-12-Man-City-Chelsea,2026-12-12,England Premier League,Man City,Chelsea,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.832,pending,Live
+2026-12-12-Angers-Strasbourg|0,2026-12-12-Angers-Strasbourg,2026-12-12,France Ligue 1,Angers,Strasbourg,,Best,Corners,Total Corners,Corners Under 11.5,0.788,pending,Live
+2026-12-12-Angers-Strasbourg|1,2026-12-12-Angers-Strasbourg,2026-12-12,France Ligue 1,Angers,Strasbourg,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.745,pending,Live
+2026-12-12-Angers-Strasbourg|2,2026-12-12-Angers-Strasbourg,2026-12-12,France Ligue 1,Angers,Strasbourg,,Pick 2,Cards,Away Team Cards,Away Cards Over 0.5,0.844,pending,Live
+2026-12-12-Angers-Strasbourg|3,2026-12-12-Angers-Strasbourg,2026-12-12,France Ligue 1,Angers,Strasbourg,,Pick 3,Corners,Away Team Corners,Away Corners Under 6.5,0.832,pending,Live
+2026-12-12-Brest-Troyes|0,2026-12-12-Brest-Troyes,2026-12-12,France Ligue 1,Brest,Troyes,,Best,Result,1X2 / Double Chance,Home/Draw,0.785,pending,Live
+2026-12-12-Brest-Troyes|1,2026-12-12-Brest-Troyes,2026-12-12,France Ligue 1,Brest,Troyes,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.785,pending,Live
+2026-12-12-Brest-Troyes|2,2026-12-12-Brest-Troyes,2026-12-12,France Ligue 1,Brest,Troyes,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.826,pending,Live
+2026-12-12-Brest-Troyes|3,2026-12-12-Brest-Troyes,2026-12-12,France Ligue 1,Brest,Troyes,,Pick 3,Cards,Total Cards,Cards Under 5.5,0.807,pending,Live
+2026-12-12-Le-Havre-Le-Mans|0,2026-12-12-Le-Havre-Le-Mans,2026-12-12,France Ligue 1,Le Havre,Le Mans,,Best,Cards,Total Cards,Cards Over 2.5,0.79,pending,Live
+2026-12-12-Le-Havre-Le-Mans|1,2026-12-12-Le-Havre-Le-Mans,2026-12-12,France Ligue 1,Le Havre,Le Mans,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.659,pending,Live
+2026-12-12-Le-Havre-Le-Mans|2,2026-12-12-Le-Havre-Le-Mans,2026-12-12,France Ligue 1,Le Havre,Le Mans,,Pick 2,Corners,Away Team Corners,Away Corners Over 1.5,0.849,pending,Live
+2026-12-12-Le-Havre-Le-Mans|3,2026-12-12-Le-Havre-Le-Mans,2026-12-12,France Ligue 1,Le Havre,Le Mans,,Pick 3,Cards,Total Cards,Cards Under 6.5,0.838,pending,Live
+2026-12-12-Nice-Lens|0,2026-12-12-Nice-Lens,2026-12-12,France Ligue 1,Nice,Lens,,Best,Corners,Total Corners,Corners Under 12.5,0.788,pending,Live
+2026-12-12-Nice-Lens|1,2026-12-12-Nice-Lens,2026-12-12,France Ligue 1,Nice,Lens,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.661,pending,Live
+2026-12-12-Nice-Lens|2,2026-12-12-Nice-Lens,2026-12-12,France Ligue 1,Nice,Lens,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.846,pending,Live
+2026-12-12-Nice-Lens|3,2026-12-12-Nice-Lens,2026-12-12,France Ligue 1,Nice,Lens,,Pick 3,Corners,Away Team Corners,Away Corners Over 2.5,0.834,pending,Live
+2026-12-12-Paris-SG-Paris-FC|0,2026-12-12-Paris-SG-Paris-FC,2026-12-12,France Ligue 1,Paris SG,Paris FC,,Best,Corners,Away Team Corners,Away Corners Over 1.5,0.79,pending,Live
+2026-12-12-Paris-SG-Paris-FC|1,2026-12-12-Paris-SG-Paris-FC,2026-12-12,France Ligue 1,Paris SG,Paris FC,,Pick 1,Result,1X2 / Double Chance,Home,0.66,pending,Live
+2026-12-12-Paris-SG-Paris-FC|2,2026-12-12-Paris-SG-Paris-FC,2026-12-12,France Ligue 1,Paris SG,Paris FC,,Pick 2,Goals,Over/Under,Over 1.5,0.849,pending,Live
+2026-12-12-Paris-SG-Paris-FC|3,2026-12-12-Paris-SG-Paris-FC,2026-12-12,France Ligue 1,Paris SG,Paris FC,,Pick 3,Corners,Total Corners,Corners Under 12.5,0.844,pending,Live
+2026-12-12-Dortmund-Augsburg|0,2026-12-12-Dortmund-Augsburg,2026-12-12,Germany Bundesliga,Dortmund,Augsburg,,Best,Corners,Home Team Corners,Home Corners Over 3.5,0.784,pending,Live
+2026-12-12-Dortmund-Augsburg|1,2026-12-12-Dortmund-Augsburg,2026-12-12,Germany Bundesliga,Dortmund,Augsburg,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.817,pending,Live
+2026-12-12-Dortmund-Augsburg|2,2026-12-12-Dortmund-Augsburg,2026-12-12,Germany Bundesliga,Dortmund,Augsburg,,Pick 2,Corners,Away Team Corners,Away Corners Under 6.5,0.839,pending,Live
+2026-12-12-Dortmund-Augsburg|3,2026-12-12-Dortmund-Augsburg,2026-12-12,Germany Bundesliga,Dortmund,Augsburg,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.83,pending,Live
+2026-12-12-FC-Koln-RB-Leipzig|0,2026-12-12-FC-Koln-RB-Leipzig,2026-12-12,Germany Bundesliga,FC Koln,RB Leipzig,,Best,Corners,Total Corners,Corners Over 7.5,0.784,pending,Live
+2026-12-12-FC-Koln-RB-Leipzig|1,2026-12-12-FC-Koln-RB-Leipzig,2026-12-12,Germany Bundesliga,FC Koln,RB Leipzig,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.729,pending,Live
+2026-12-12-FC-Koln-RB-Leipzig|2,2026-12-12-FC-Koln-RB-Leipzig,2026-12-12,Germany Bundesliga,FC Koln,RB Leipzig,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.848,pending,Live
+2026-12-12-FC-Koln-RB-Leipzig|3,2026-12-12-FC-Koln-RB-Leipzig,2026-12-12,Germany Bundesliga,FC Koln,RB Leipzig,,Pick 3,Corners,Away Team Corners,Away Corners Over 2.5,0.839,pending,Live
+2026-12-12-M-gladbach-Ein-Frankfurt|0,2026-12-12-M-gladbach-Ein-Frankfurt,2026-12-12,Germany Bundesliga,M'gladbach,Ein Frankfurt,,Best,Corners,Total Corners,Corners Under 12.5,0.782,pending,Live
+2026-12-12-M-gladbach-Ein-Frankfurt|1,2026-12-12-M-gladbach-Ein-Frankfurt,2026-12-12,Germany Bundesliga,M'gladbach,Ein Frankfurt,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.669,pending,Live
+2026-12-12-M-gladbach-Ein-Frankfurt|2,2026-12-12-M-gladbach-Ein-Frankfurt,2026-12-12,Germany Bundesliga,M'gladbach,Ein Frankfurt,,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.849,pending,Live
+2026-12-12-M-gladbach-Ein-Frankfurt|3,2026-12-12-M-gladbach-Ein-Frankfurt,2026-12-12,Germany Bundesliga,M'gladbach,Ein Frankfurt,,Pick 3,Corners,Away Team Corners,Away Corners Over 2.5,0.848,pending,Live
+2026-12-12-Paderborn-Elversberg|0,2026-12-12-Paderborn-Elversberg,2026-12-12,Germany Bundesliga,Paderborn,Elversberg,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.783,pending,Live
+2026-12-12-Paderborn-Elversberg|1,2026-12-12-Paderborn-Elversberg,2026-12-12,Germany Bundesliga,Paderborn,Elversberg,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.66,pending,Live
+2026-12-12-Paderborn-Elversberg|2,2026-12-12-Paderborn-Elversberg,2026-12-12,Germany Bundesliga,Paderborn,Elversberg,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.845,pending,Live
+2026-12-12-Paderborn-Elversberg|3,2026-12-12-Paderborn-Elversberg,2026-12-12,Germany Bundesliga,Paderborn,Elversberg,,Pick 3,Goals,Over/Under,Over 1.5,0.84,pending,Live
+2026-12-12-Stuttgart-Union-Berlin|0,2026-12-12-Stuttgart-Union-Berlin,2026-12-12,Germany Bundesliga,Stuttgart,Union Berlin,,Best,Corners,Total Corners,Corners Over 7.5,0.783,pending,Live
+2026-12-12-Stuttgart-Union-Berlin|1,2026-12-12-Stuttgart-Union-Berlin,2026-12-12,Germany Bundesliga,Stuttgart,Union Berlin,,Pick 1,Result,1X2 / Double Chance,Home,0.679,pending,Live
+2026-12-12-Stuttgart-Union-Berlin|2,2026-12-12-Stuttgart-Union-Berlin,2026-12-12,Germany Bundesliga,Stuttgart,Union Berlin,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.838,pending,Live
+2026-12-12-Stuttgart-Union-Berlin|3,2026-12-12-Stuttgart-Union-Berlin,2026-12-12,Germany Bundesliga,Stuttgart,Union Berlin,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.817,pending,Live
+2026-12-12-Iraklis-Aris|0,2026-12-12-Iraklis-Aris,2026-12-12,Greece Super League,Iraklis,Aris,,Best,Goals,Over/Under,Under 3.5,0.779,pending,Live
+2026-12-12-Iraklis-Aris|1,2026-12-12-Iraklis-Aris,2026-12-12,Greece Super League,Iraklis,Aris,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.726,pending,Live
+2026-12-12-Iraklis-Aris|2,2026-12-12-Iraklis-Aris,2026-12-12,Greece Super League,Iraklis,Aris,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.841,pending,Live
+2026-12-12-Iraklis-Aris|3,2026-12-12-Iraklis-Aris,2026-12-12,Greece Super League,Iraklis,Aris,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.806,pending,Live
+2026-12-12-Kalamata-Panetolikos|0,2026-12-12-Kalamata-Panetolikos,2026-12-12,Greece Super League,Kalamata,Panetolikos,,Best,Result,1X2 / Double Chance,Home/Draw,0.764,pending,Live
+2026-12-12-Kalamata-Panetolikos|1,2026-12-12-Kalamata-Panetolikos,2026-12-12,Greece Super League,Kalamata,Panetolikos,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.764,pending,Live
+2026-12-12-Kalamata-Panetolikos|2,2026-12-12-Kalamata-Panetolikos,2026-12-12,Greece Super League,Kalamata,Panetolikos,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.797,pending,Live
+2026-12-12-Kalamata-Panetolikos|3,2026-12-12-Kalamata-Panetolikos,2026-12-12,Greece Super League,Kalamata,Panetolikos,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.792,pending,Live
+2026-12-12-Levadeiakos-Asteras-Tripolis|0,2026-12-12-Levadeiakos-Asteras-Tripolis,2026-12-12,Greece Super League,Levadeiakos,Asteras Tripolis,,Best,Goals,Away Team Over/Under,Away Under 1.5,0.761,pending,Live
+2026-12-12-Levadeiakos-Asteras-Tripolis|1,2026-12-12-Levadeiakos-Asteras-Tripolis,2026-12-12,Greece Super League,Levadeiakos,Asteras Tripolis,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.729,pending,Live
+2026-12-12-Levadeiakos-Asteras-Tripolis|2,2026-12-12-Levadeiakos-Asteras-Tripolis,2026-12-12,Greece Super League,Levadeiakos,Asteras Tripolis,,Pick 2,Goals,Over/Under,Under 3.5,0.827,pending,Live
+2026-12-12-Levadeiakos-Asteras-Tripolis|3,2026-12-12-Levadeiakos-Asteras-Tripolis,2026-12-12,Greece Super League,Levadeiakos,Asteras Tripolis,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.809,pending,Live
+2026-12-12-Cagliari-Venezia|0,2026-12-12-Cagliari-Venezia,2026-12-12,Italy Serie A,Cagliari,Venezia,,Best,Cards,Home Team Cards,Home Cards Under 2.5,0.769,pending,Live
+2026-12-12-Cagliari-Venezia|1,2026-12-12-Cagliari-Venezia,2026-12-12,Italy Serie A,Cagliari,Venezia,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.652,pending,Live
+2026-12-12-Cagliari-Venezia|2,2026-12-12-Cagliari-Venezia,2026-12-12,Italy Serie A,Cagliari,Venezia,,Pick 2,Corners,Total Corners,Corners Under 12.5,0.843,pending,Live
+2026-12-12-Cagliari-Venezia|3,2026-12-12-Cagliari-Venezia,2026-12-12,Italy Serie A,Cagliari,Venezia,,Pick 3,Cards,Total Cards,Cards Under 5.5,0.835,pending,Live
+2026-12-12-Como-Bologna|0,2026-12-12-Como-Bologna,2026-12-12,Italy Serie A,Como,Bologna,,Best,Corners,Away Team Corners,Away Corners Over 1.5,0.785,pending,Live
+2026-12-12-Como-Bologna|1,2026-12-12-Como-Bologna,2026-12-12,Italy Serie A,Como,Bologna,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.826,pending,Live
+2026-12-12-Como-Bologna|2,2026-12-12-Como-Bologna,2026-12-12,Italy Serie A,Como,Bologna,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.849,pending,Live
+2026-12-12-Como-Bologna|3,2026-12-12-Como-Bologna,2026-12-12,Italy Serie A,Como,Bologna,,Pick 3,Goals,Over/Under,Under 4.5,0.845,pending,Live
+2026-12-12-Lecce-Sassuolo|0,2026-12-12-Lecce-Sassuolo,2026-12-12,Italy Serie A,Lecce,Sassuolo,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2026-12-12-Lecce-Sassuolo|1,2026-12-12-Lecce-Sassuolo,2026-12-12,Italy Serie A,Lecce,Sassuolo,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.638,pending,Live
+2026-12-12-Lecce-Sassuolo|2,2026-12-12-Lecce-Sassuolo,2026-12-12,Italy Serie A,Lecce,Sassuolo,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-12-Lecce-Sassuolo|3,2026-12-12-Lecce-Sassuolo,2026-12-12,Italy Serie A,Lecce,Sassuolo,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.837,pending,Live
+2026-12-12-Heerenveen-Go-Ahead-Eagles|0,2026-12-12-Heerenveen-Go-Ahead-Eagles,2026-12-12,Netherlands Eredivisie,Heerenveen,Go Ahead Eagles,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
+2026-12-12-Heerenveen-Go-Ahead-Eagles|1,2026-12-12-Heerenveen-Go-Ahead-Eagles,2026-12-12,Netherlands Eredivisie,Heerenveen,Go Ahead Eagles,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.776,pending,Live
+2026-12-12-Heerenveen-Go-Ahead-Eagles|2,2026-12-12-Heerenveen-Go-Ahead-Eagles,2026-12-12,Netherlands Eredivisie,Heerenveen,Go Ahead Eagles,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.822,pending,Live
+2026-12-12-Heerenveen-Go-Ahead-Eagles|3,2026-12-12-Heerenveen-Go-Ahead-Eagles,2026-12-12,Netherlands Eredivisie,Heerenveen,Go Ahead Eagles,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
+2026-12-12-Utrecht-For-Sittard|0,2026-12-12-Utrecht-For-Sittard,2026-12-12,Netherlands Eredivisie,Utrecht,For Sittard,,Best,Goals,Over/Under,Under 4.5,0.788,pending,Live
+2026-12-12-Utrecht-For-Sittard|1,2026-12-12-Utrecht-For-Sittard,2026-12-12,Netherlands Eredivisie,Utrecht,For Sittard,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.786,pending,Live
+2026-12-12-Utrecht-For-Sittard|2,2026-12-12-Utrecht-For-Sittard,2026-12-12,Netherlands Eredivisie,Utrecht,For Sittard,,Pick 2,Goals,Over/Under,Over 1.5,0.829,pending,Live
+2026-12-12-Utrecht-For-Sittard|3,2026-12-12-Utrecht-For-Sittard,2026-12-12,Netherlands Eredivisie,Utrecht,For Sittard,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.787,pending,Live
+2026-12-12-Zwolle-Excelsior|0,2026-12-12-Zwolle-Excelsior,2026-12-12,Netherlands Eredivisie,Zwolle,Excelsior,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.783,pending,Live
+2026-12-12-Zwolle-Excelsior|1,2026-12-12-Zwolle-Excelsior,2026-12-12,Netherlands Eredivisie,Zwolle,Excelsior,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.666,pending,Live
+2026-12-12-Zwolle-Excelsior|2,2026-12-12-Zwolle-Excelsior,2026-12-12,Netherlands Eredivisie,Zwolle,Excelsior,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.841,pending,Live
+2026-12-12-Zwolle-Excelsior|3,2026-12-12-Zwolle-Excelsior,2026-12-12,Netherlands Eredivisie,Zwolle,Excelsior,,Pick 3,Goals,Over/Under,Under 4.5,0.832,pending,Live
+2026-12-12-Estoril-Santa-Clara|0,2026-12-12-Estoril-Santa-Clara,2026-12-12,Portugal Primeira Liga,Estoril,Santa Clara,,Best,Goals,Over/Under,Under 3.5,0.753,pending,Live
+2026-12-12-Estoril-Santa-Clara|1,2026-12-12-Estoril-Santa-Clara,2026-12-12,Portugal Primeira Liga,Estoril,Santa Clara,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.666,pending,Live
+2026-12-12-Estoril-Santa-Clara|2,2026-12-12-Estoril-Santa-Clara,2026-12-12,Portugal Primeira Liga,Estoril,Santa Clara,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.8,pending,Live
+2026-12-12-Estoril-Santa-Clara|3,2026-12-12-Estoril-Santa-Clara,2026-12-12,Portugal Primeira Liga,Estoril,Santa Clara,,Pick 3,Goals,Over/Under,Under 3.5,0.753,pending,Live
+2026-12-12-Gil-Vicente-Sp-Lisbon|0,2026-12-12-Gil-Vicente-Sp-Lisbon,2026-12-12,Portugal Primeira Liga,Gil Vicente,Sp Lisbon,,Best,Goals,Over/Under,Over 1.5,0.782,pending,Live
+2026-12-12-Gil-Vicente-Sp-Lisbon|1,2026-12-12-Gil-Vicente-Sp-Lisbon,2026-12-12,Portugal Primeira Liga,Gil Vicente,Sp Lisbon,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.8,pending,Live
+2026-12-12-Gil-Vicente-Sp-Lisbon|2,2026-12-12-Gil-Vicente-Sp-Lisbon,2026-12-12,Portugal Primeira Liga,Gil Vicente,Sp Lisbon,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-12-Gil-Vicente-Sp-Lisbon|3,2026-12-12-Gil-Vicente-Sp-Lisbon,2026-12-12,Portugal Primeira Liga,Gil Vicente,Sp Lisbon,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.84,pending,Live
+2026-12-12-Maritimo-Rio-Ave|0,2026-12-12-Maritimo-Rio-Ave,2026-12-12,Portugal Primeira Liga,Maritimo,Rio Ave,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.77,pending,Live
+2026-12-12-Maritimo-Rio-Ave|1,2026-12-12-Maritimo-Rio-Ave,2026-12-12,Portugal Primeira Liga,Maritimo,Rio Ave,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.727,pending,Live
+2026-12-12-Maritimo-Rio-Ave|2,2026-12-12-Maritimo-Rio-Ave,2026-12-12,Portugal Primeira Liga,Maritimo,Rio Ave,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.816,pending,Live
+2026-12-12-Maritimo-Rio-Ave|3,2026-12-12-Maritimo-Rio-Ave,2026-12-12,Portugal Primeira Liga,Maritimo,Rio Ave,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.798,pending,Live
+2026-12-12-Dundee-United-St-Mirren|0,2026-12-12-Dundee-United-St-Mirren,2026-12-12,Scotland Premiership,Dundee United,St Mirren,,Best,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2026-12-12-Dundee-United-St-Mirren|1,2026-12-12-Dundee-United-St-Mirren,2026-12-12,Scotland Premiership,Dundee United,St Mirren,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2026-12-12-Dundee-United-St-Mirren|2,2026-12-12-Dundee-United-St-Mirren,2026-12-12,Scotland Premiership,Dundee United,St Mirren,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.832,pending,Live
+2026-12-12-Dundee-United-St-Mirren|3,2026-12-12-Dundee-United-St-Mirren,2026-12-12,Scotland Premiership,Dundee United,St Mirren,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.78,pending,Live
+2026-12-12-Falkirk-Aberdeen|0,2026-12-12-Falkirk-Aberdeen,2026-12-12,Scotland Premiership,Falkirk,Aberdeen,,Best,Goals,Over/Under,Over 1.5,0.783,pending,Live
+2026-12-12-Falkirk-Aberdeen|1,2026-12-12-Falkirk-Aberdeen,2026-12-12,Scotland Premiership,Falkirk,Aberdeen,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.664,pending,Live
+2026-12-12-Falkirk-Aberdeen|2,2026-12-12-Falkirk-Aberdeen,2026-12-12,Scotland Premiership,Falkirk,Aberdeen,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
+2026-12-12-Falkirk-Aberdeen|3,2026-12-12-Falkirk-Aberdeen,2026-12-12,Scotland Premiership,Falkirk,Aberdeen,,Pick 3,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-12-Kilmarnock-Dundee|0,2026-12-12-Kilmarnock-Dundee,2026-12-12,Scotland Premiership,Kilmarnock,Dundee,,Best,Goals,Multigoals,Multigoals 2-6,0.776,pending,Live
+2026-12-12-Kilmarnock-Dundee|1,2026-12-12-Kilmarnock-Dundee,2026-12-12,Scotland Premiership,Kilmarnock,Dundee,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.736,pending,Live
+2026-12-12-Kilmarnock-Dundee|2,2026-12-12-Kilmarnock-Dundee,2026-12-12,Scotland Premiership,Kilmarnock,Dundee,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.83,pending,Live
+2026-12-12-Kilmarnock-Dundee|3,2026-12-12-Kilmarnock-Dundee,2026-12-12,Scotland Premiership,Kilmarnock,Dundee,,Pick 3,Goals,Over/Under,Under 4.5,0.812,pending,Live
+2026-12-12-Betis-Santander|0,2026-12-12-Betis-Santander,2026-12-12,Spain La Liga,Betis,Santander,,Best,Goals,Multigoals,Multigoals 1-5,0.781,pending,Live
+2026-12-12-Betis-Santander|1,2026-12-12-Betis-Santander,2026-12-12,Spain La Liga,Betis,Santander,,Pick 1,Result,1X2 / Double Chance,Home,0.662,pending,Live
+2026-12-12-Betis-Santander|2,2026-12-12-Betis-Santander,2026-12-12,Spain La Liga,Betis,Santander,,Pick 2,Cards,Total Cards,Cards Over 2.5,0.841,pending,Live
+2026-12-12-Betis-Santander|3,2026-12-12-Betis-Santander,2026-12-12,Spain La Liga,Betis,Santander,,Pick 3,Corners,Home Team Corners,Home Corners Over 5.5,0.823,pending,Live
+2026-12-12-Levante-Alaves|0,2026-12-12-Levante-Alaves,2026-12-12,Spain La Liga,Levante,Alaves,,Best,Cards,Total Cards,Cards Under 6.5,0.785,pending,Live
+2026-12-12-Levante-Alaves|1,2026-12-12-Levante-Alaves,2026-12-12,Spain La Liga,Levante,Alaves,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.638,pending,Live
+2026-12-12-Levante-Alaves|2,2026-12-12-Levante-Alaves,2026-12-12,Spain La Liga,Levante,Alaves,,Pick 2,Corners,Home Team Corners,Home Corners Over 2.5,0.838,pending,Live
+2026-12-12-Levante-Alaves|3,2026-12-12-Levante-Alaves,2026-12-12,Spain La Liga,Levante,Alaves,,Pick 3,Cards,Total Cards,Cards Over 2.5,0.837,pending,Live
+2026-12-12-Malaga-Barcelona|0,2026-12-12-Malaga-Barcelona,2026-12-12,Spain La Liga,Malaga,Barcelona,,Best,Goals,Over/Under,Over 2.5,0.782,pending,Live
+2026-12-12-Malaga-Barcelona|1,2026-12-12-Malaga-Barcelona,2026-12-12,Spain La Liga,Malaga,Barcelona,,Pick 1,Result,1X2 / Double Chance,Away,0.849,pending,Live
+2026-12-12-Malaga-Barcelona|2,2026-12-12-Malaga-Barcelona,2026-12-12,Spain La Liga,Malaga,Barcelona,,Pick 2,Goals,Away Team Over/Under,Away Over 1.5,0.847,pending,Live
+2026-12-12-Malaga-Barcelona|3,2026-12-12-Malaga-Barcelona,2026-12-12,Spain La Liga,Malaga,Barcelona,,Pick 3,Cards,Away Team Cards,Away Cards Under 3.5,0.842,pending,Live
+2026-12-12-Villarreal-Vallecano|0,2026-12-12-Villarreal-Vallecano,2026-12-12,Spain La Liga,Villarreal,Vallecano,,Best,Goals,Over/Under,Under 4.5,0.788,pending,Live
+2026-12-12-Villarreal-Vallecano|1,2026-12-12-Villarreal-Vallecano,2026-12-12,Spain La Liga,Villarreal,Vallecano,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.799,pending,Live
+2026-12-12-Villarreal-Vallecano|2,2026-12-12-Villarreal-Vallecano,2026-12-12,Spain La Liga,Villarreal,Vallecano,,Pick 2,Goals,Over/Under,Over 1.5,0.829,pending,Live
+2026-12-12-Villarreal-Vallecano|3,2026-12-12-Villarreal-Vallecano,2026-12-12,Spain La Liga,Villarreal,Vallecano,,Pick 3,Corners,Home Team Corners,Home Corners Over 3.5,0.814,pending,Live
+2026-12-12-Alanyaspor-Samsunspor|0,2026-12-12-Alanyaspor-Samsunspor,2026-12-12,Turkey Super Lig,Alanyaspor,Samsunspor,,Best,Goals,Multigoals,Multigoals 1-4,0.785,pending,Live
+2026-12-12-Alanyaspor-Samsunspor|1,2026-12-12-Alanyaspor-Samsunspor,2026-12-12,Turkey Super Lig,Alanyaspor,Samsunspor,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.671,pending,Live
+2026-12-12-Alanyaspor-Samsunspor|2,2026-12-12-Alanyaspor-Samsunspor,2026-12-12,Turkey Super Lig,Alanyaspor,Samsunspor,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.821,pending,Live
+2026-12-12-Alanyaspor-Samsunspor|3,2026-12-12-Alanyaspor-Samsunspor,2026-12-12,Turkey Super Lig,Alanyaspor,Samsunspor,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.785,pending,Live
+2026-12-12-Erzurumspor-Kasimpasa|0,2026-12-12-Erzurumspor-Kasimpasa,2026-12-12,Turkey Super Lig,Erzurumspor,Kasimpasa,,Best,Goals,Over/Under,Under 3.5,0.749,pending,Live
+2026-12-12-Erzurumspor-Kasimpasa|1,2026-12-12-Erzurumspor-Kasimpasa,2026-12-12,Turkey Super Lig,Erzurumspor,Kasimpasa,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.66,pending,Live
+2026-12-12-Erzurumspor-Kasimpasa|2,2026-12-12-Erzurumspor-Kasimpasa,2026-12-12,Turkey Super Lig,Erzurumspor,Kasimpasa,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.799,pending,Live
+2026-12-12-Erzurumspor-Kasimpasa|3,2026-12-12-Erzurumspor-Kasimpasa,2026-12-12,Turkey Super Lig,Erzurumspor,Kasimpasa,,Pick 3,Goals,Over/Under,Under 3.5,0.749,pending,Live
+2026-12-12-Eyupspor-Galatasaray|0,2026-12-12-Eyupspor-Galatasaray,2026-12-12,Turkey Super Lig,Eyupspor,Galatasaray,,Best,Goals,Away Team Over/Under,Away Over 1.5,0.787,pending,Live
+2026-12-12-Eyupspor-Galatasaray|1,2026-12-12-Eyupspor-Galatasaray,2026-12-12,Turkey Super Lig,Eyupspor,Galatasaray,,Pick 1,Result,1X2 / Double Chance,Away,0.816,pending,Live
+2026-12-12-Eyupspor-Galatasaray|2,2026-12-12-Eyupspor-Galatasaray,2026-12-12,Turkey Super Lig,Eyupspor,Galatasaray,,Pick 2,Goals,Home Team Over/Under,Home Under 1.5,0.841,pending,Live
+2026-12-12-Eyupspor-Galatasaray|3,2026-12-12-Eyupspor-Galatasaray,2026-12-12,Turkey Super Lig,Eyupspor,Galatasaray,,Pick 3,Goals,Double Chance & Over/Under,Away/Draw & Over 1.5,0.836,pending,Live
 2026-12-10-Leicester-Sheffield-Weds|0,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Best,Result,1X2 / Double Chance,Home/Draw,0.78,pending,Live
 2026-12-10-Leicester-Sheffield-Weds|1,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.78,pending,Live
 2026-12-10-Leicester-Sheffield-Weds|2,2026-12-10-Leicester-Sheffield-Weds,2026-12-10,England League One,Leicester,Sheffield Weds,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.847,pending,Live
