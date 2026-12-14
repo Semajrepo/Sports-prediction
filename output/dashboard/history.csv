@@ -1,4 +1,168 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-13-Anderlecht-Charleroi|0,2026-12-13-Anderlecht-Charleroi,2026-12-13,Belgium Pro League,Anderlecht,Charleroi,,Best,Goals,Multigoals,Multigoals 1-4,0.768,pending,Live
+2026-12-13-Anderlecht-Charleroi|1,2026-12-13-Anderlecht-Charleroi,2026-12-13,Belgium Pro League,Anderlecht,Charleroi,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.767,pending,Live
+2026-12-13-Anderlecht-Charleroi|2,2026-12-13-Anderlecht-Charleroi,2026-12-13,Belgium Pro League,Anderlecht,Charleroi,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.833,pending,Live
+2026-12-13-Anderlecht-Charleroi|3,2026-12-13-Anderlecht-Charleroi,2026-12-13,Belgium Pro League,Anderlecht,Charleroi,,Pick 3,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-13-Club-Brugge-Westerlo|0,2026-12-13-Club-Brugge-Westerlo,2026-12-13,Belgium Pro League,Club Brugge,Westerlo,,Best,Goals,Over/Under,Over 2.5,0.784,pending,Live
+2026-12-13-Club-Brugge-Westerlo|1,2026-12-13-Club-Brugge-Westerlo,2026-12-13,Belgium Pro League,Club Brugge,Westerlo,,Pick 1,Result,1X2 / Double Chance,Home,0.777,pending,Live
+2026-12-13-Club-Brugge-Westerlo|2,2026-12-13-Club-Brugge-Westerlo,2026-12-13,Belgium Pro League,Club Brugge,Westerlo,,Pick 2,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.845,pending,Live
+2026-12-13-Club-Brugge-Westerlo|3,2026-12-13-Club-Brugge-Westerlo,2026-12-13,Belgium Pro League,Club Brugge,Westerlo,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.843,pending,Live
+2026-12-13-Gent-St-Truiden|0,2026-12-13-Gent-St-Truiden,2026-12-13,Belgium Pro League,Gent,St Truiden,,Best,Goals,Multigoals,Multigoals 1-4,0.77,pending,Live
+2026-12-13-Gent-St-Truiden|1,2026-12-13-Gent-St-Truiden,2026-12-13,Belgium Pro League,Gent,St Truiden,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.683,pending,Live
+2026-12-13-Gent-St-Truiden|2,2026-12-13-Gent-St-Truiden,2026-12-13,Belgium Pro League,Gent,St Truiden,,Pick 2,Goals,Over/Under,Under 4.5,0.832,pending,Live
+2026-12-13-Gent-St-Truiden|3,2026-12-13-Gent-St-Truiden,2026-12-13,Belgium Pro League,Gent,St Truiden,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.792,pending,Live
+2026-12-13-Mechelen-St-Gilloise|0,2026-12-13-Mechelen-St-Gilloise,2026-12-13,Belgium Pro League,Mechelen,St. Gilloise,,Best,Goals,Multigoals,Multigoals 2-6,0.777,pending,Live
+2026-12-13-Mechelen-St-Gilloise|1,2026-12-13-Mechelen-St-Gilloise,2026-12-13,Belgium Pro League,Mechelen,St. Gilloise,,Pick 1,Result,1X2 / Double Chance,Away,0.657,pending,Live
+2026-12-13-Mechelen-St-Gilloise|2,2026-12-13-Mechelen-St-Gilloise,2026-12-13,Belgium Pro League,Mechelen,St. Gilloise,,Pick 2,Goals,Over/Under,Over 1.5,0.812,pending,Live
+2026-12-13-Mechelen-St-Gilloise|3,2026-12-13-Mechelen-St-Gilloise,2026-12-13,Belgium Pro League,Mechelen,St. Gilloise,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.777,pending,Live
+2026-12-13-Lincoln-Norwich|0,2026-12-13-Lincoln-Norwich,2026-12-13,England Championship,Lincoln,Norwich,,Best,Goals,Over/Under,Over 1.5,0.783,pending,Live
+2026-12-13-Lincoln-Norwich|1,2026-12-13-Lincoln-Norwich,2026-12-13,England Championship,Lincoln,Norwich,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.723,pending,Live
+2026-12-13-Lincoln-Norwich|2,2026-12-13-Lincoln-Norwich,2026-12-13,England Championship,Lincoln,Norwich,,Pick 2,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-13-Lincoln-Norwich|3,2026-12-13-Lincoln-Norwich,2026-12-13,England Championship,Lincoln,Norwich,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.804,pending,Live
+2026-12-13-Arsenal-Bournemouth|0,2026-12-13-Arsenal-Bournemouth,2026-12-13,England Premier League,Arsenal,Bournemouth,,Best,Cards,Home Team Cards,Home Cards Under 2.5,0.784,pending,Live
+2026-12-13-Arsenal-Bournemouth|1,2026-12-13-Arsenal-Bournemouth,2026-12-13,England Premier League,Arsenal,Bournemouth,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.826,pending,Live
+2026-12-13-Arsenal-Bournemouth|2,2026-12-13-Arsenal-Bournemouth,2026-12-13,England Premier League,Arsenal,Bournemouth,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.849,pending,Live
+2026-12-13-Arsenal-Bournemouth|3,2026-12-13-Arsenal-Bournemouth,2026-12-13,England Premier League,Arsenal,Bournemouth,,Pick 3,Goals,Over/Under,Under 4.5,0.845,pending,Live
+2026-12-13-Brighton-Everton|0,2026-12-13-Brighton-Everton,2026-12-13,England Premier League,Brighton,Everton,,Best,Corners,Total Corners,Corners Under 12.5,0.775,pending,Live
+2026-12-13-Brighton-Everton|1,2026-12-13-Brighton-Everton,2026-12-13,England Premier League,Brighton,Everton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.794,pending,Live
+2026-12-13-Brighton-Everton|2,2026-12-13-Brighton-Everton,2026-12-13,England Premier League,Brighton,Everton,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.843,pending,Live
+2026-12-13-Brighton-Everton|3,2026-12-13-Brighton-Everton,2026-12-13,England Premier League,Brighton,Everton,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.836,pending,Live
+2026-12-13-Coventry-Aston-Villa|0,2026-12-13-Coventry-Aston-Villa,2026-12-13,England Premier League,Coventry,Aston Villa,,Best,Cards,Home Team Cards,Home Cards Under 2.5,0.782,pending,Live
+2026-12-13-Coventry-Aston-Villa|1,2026-12-13-Coventry-Aston-Villa,2026-12-13,England Premier League,Coventry,Aston Villa,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.733,pending,Live
+2026-12-13-Coventry-Aston-Villa|2,2026-12-13-Coventry-Aston-Villa,2026-12-13,England Premier League,Coventry,Aston Villa,,Pick 2,Cards,Total Cards,Cards Under 5.5,0.831,pending,Live
+2026-12-13-Coventry-Aston-Villa|3,2026-12-13-Coventry-Aston-Villa,2026-12-13,England Premier League,Coventry,Aston Villa,,Pick 3,Corners,Away Team Corners,Away Corners Over 2.5,0.827,pending,Live
+2026-12-13-Crystal-Palace-Man-United|0,2026-12-13-Crystal-Palace-Man-United,2026-12-13,England Premier League,Crystal Palace,Man United,,Best,Goals,Over/Under,Under 4.5,0.781,pending,Live
+2026-12-13-Crystal-Palace-Man-United|1,2026-12-13-Crystal-Palace-Man-United,2026-12-13,England Premier League,Crystal Palace,Man United,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.694,pending,Live
+2026-12-13-Crystal-Palace-Man-United|2,2026-12-13-Crystal-Palace-Man-United,2026-12-13,England Premier League,Crystal Palace,Man United,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.848,pending,Live
+2026-12-13-Crystal-Palace-Man-United|3,2026-12-13-Crystal-Palace-Man-United,2026-12-13,England Premier League,Crystal Palace,Man United,,Pick 3,Goals,Over/Under,Over 1.5,0.835,pending,Live
+2026-12-13-Sunderland-Nott-m-Forest|0,2026-12-13-Sunderland-Nott-m-Forest,2026-12-13,England Premier League,Sunderland,Nott'm Forest,,Best,Cards,Total Cards,Cards Under 5.5,0.783,pending,Live
+2026-12-13-Sunderland-Nott-m-Forest|1,2026-12-13-Sunderland-Nott-m-Forest,2026-12-13,England Premier League,Sunderland,Nott'm Forest,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.741,pending,Live
+2026-12-13-Sunderland-Nott-m-Forest|2,2026-12-13-Sunderland-Nott-m-Forest,2026-12-13,England Premier League,Sunderland,Nott'm Forest,,Pick 2,Corners,Home Team Corners,Home Corners Under 6.5,0.835,pending,Live
+2026-12-13-Sunderland-Nott-m-Forest|3,2026-12-13-Sunderland-Nott-m-Forest,2026-12-13,England Premier League,Sunderland,Nott'm Forest,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.809,pending,Live
+2026-12-13-Lorient-Lille|0,2026-12-13-Lorient-Lille,2026-12-13,France Ligue 1,Lorient,Lille,,Best,Corners,Away Team Corners,Away Corners Under 6.5,0.772,pending,Live
+2026-12-13-Lorient-Lille|1,2026-12-13-Lorient-Lille,2026-12-13,France Ligue 1,Lorient,Lille,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.683,pending,Live
+2026-12-13-Lorient-Lille|2,2026-12-13-Lorient-Lille,2026-12-13,France Ligue 1,Lorient,Lille,,Pick 2,Corners,Total Corners,Corners Under 12.5,0.845,pending,Live
+2026-12-13-Lorient-Lille|3,2026-12-13-Lorient-Lille,2026-12-13,France Ligue 1,Lorient,Lille,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.823,pending,Live
+2026-12-13-Lyon-Marseille|0,2026-12-13-Lyon-Marseille,2026-12-13,France Ligue 1,Lyon,Marseille,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.781,pending,Live
+2026-12-13-Lyon-Marseille|1,2026-12-13-Lyon-Marseille,2026-12-13,France Ligue 1,Lyon,Marseille,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.695,pending,Live
+2026-12-13-Lyon-Marseille|2,2026-12-13-Lyon-Marseille,2026-12-13,France Ligue 1,Lyon,Marseille,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.837,pending,Live
+2026-12-13-Lyon-Marseille|3,2026-12-13-Lyon-Marseille,2026-12-13,France Ligue 1,Lyon,Marseille,,Pick 3,Corners,Home Team Corners,Home Corners Under 7.5,0.835,pending,Live
+2026-12-13-Rennes-Monaco|0,2026-12-13-Rennes-Monaco,2026-12-13,France Ligue 1,Rennes,Monaco,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.786,pending,Live
+2026-12-13-Rennes-Monaco|1,2026-12-13-Rennes-Monaco,2026-12-13,France Ligue 1,Rennes,Monaco,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.657,pending,Live
+2026-12-13-Rennes-Monaco|2,2026-12-13-Rennes-Monaco,2026-12-13,France Ligue 1,Rennes,Monaco,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.846,pending,Live
+2026-12-13-Rennes-Monaco|3,2026-12-13-Rennes-Monaco,2026-12-13,France Ligue 1,Rennes,Monaco,,Pick 3,Corners,Away Team Corners,Away Corners Under 6.5,0.839,pending,Live
+2026-12-13-Hoffenheim-Bayern-Munich|0,2026-12-13-Hoffenheim-Bayern-Munich,2026-12-13,Germany Bundesliga,Hoffenheim,Bayern Munich,,Best,Corners,Total Corners,Corners Under 12.5,0.78,pending,Live
+2026-12-13-Hoffenheim-Bayern-Munich|1,2026-12-13-Hoffenheim-Bayern-Munich,2026-12-13,Germany Bundesliga,Hoffenheim,Bayern Munich,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.752,pending,Live
+2026-12-13-Hoffenheim-Bayern-Munich|2,2026-12-13-Hoffenheim-Bayern-Munich,2026-12-13,Germany Bundesliga,Hoffenheim,Bayern Munich,,Pick 2,Corners,Away Team Corners,Away Corners Over 2.5,0.841,pending,Live
+2026-12-13-Hoffenheim-Bayern-Munich|3,2026-12-13-Hoffenheim-Bayern-Munich,2026-12-13,Germany Bundesliga,Hoffenheim,Bayern Munich,,Pick 3,Cards,Away Team Cards,Away Cards Over 0.5,0.831,pending,Live
+2026-12-13-Mainz-Freiburg|0,2026-12-13-Mainz-Freiburg,2026-12-13,Germany Bundesliga,Mainz,Freiburg,,Best,Goals,Over/Under,Over 1.5,0.789,pending,Live
+2026-12-13-Mainz-Freiburg|1,2026-12-13-Mainz-Freiburg,2026-12-13,Germany Bundesliga,Mainz,Freiburg,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.662,pending,Live
+2026-12-13-Mainz-Freiburg|2,2026-12-13-Mainz-Freiburg,2026-12-13,Germany Bundesliga,Mainz,Freiburg,,Pick 2,Cards,Home Team Cards,Home Cards Under 3.5,0.847,pending,Live
+2026-12-13-Mainz-Freiburg|3,2026-12-13-Mainz-Freiburg,2026-12-13,Germany Bundesliga,Mainz,Freiburg,,Pick 3,Corners,Away Team Corners,Away Corners Over 1.5,0.843,pending,Live
+2026-12-13-Werder-Bremen-Leverkusen|0,2026-12-13-Werder-Bremen-Leverkusen,2026-12-13,Germany Bundesliga,Werder Bremen,Leverkusen,,Best,Corners,Total Corners,Corners Under 12.5,0.789,pending,Live
+2026-12-13-Werder-Bremen-Leverkusen|1,2026-12-13-Werder-Bremen-Leverkusen,2026-12-13,Germany Bundesliga,Werder Bremen,Leverkusen,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.738,pending,Live
+2026-12-13-Werder-Bremen-Leverkusen|2,2026-12-13-Werder-Bremen-Leverkusen,2026-12-13,Germany Bundesliga,Werder Bremen,Leverkusen,,Pick 2,Corners,Home Team Corners,Home Corners Under 6.5,0.821,pending,Live
+2026-12-13-Werder-Bremen-Leverkusen|3,2026-12-13-Werder-Bremen-Leverkusen,2026-12-13,Germany Bundesliga,Werder Bremen,Leverkusen,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.816,pending,Live
+2026-12-13-AEK-Volos-NFC|0,2026-12-13-AEK-Volos-NFC,2026-12-13,Greece Super League,AEK,Volos NFC,,Best,Goals,Home Team Over/Under,Home Over 1.5,0.781,pending,Live
+2026-12-13-AEK-Volos-NFC|1,2026-12-13-AEK-Volos-NFC,2026-12-13,Greece Super League,AEK,Volos NFC,,Pick 1,Result,1X2 / Double Chance,Home,0.823,pending,Live
+2026-12-13-AEK-Volos-NFC|2,2026-12-13-AEK-Volos-NFC,2026-12-13,Greece Super League,AEK,Volos NFC,,Pick 2,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.831,pending,Live
+2026-12-13-AEK-Volos-NFC|3,2026-12-13-AEK-Volos-NFC,2026-12-13,Greece Super League,AEK,Volos NFC,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.822,pending,Live
+2026-12-13-Atromitos-Olympiakos|0,2026-12-13-Atromitos-Olympiakos,2026-12-13,Greece Super League,Atromitos,Olympiakos,,Best,Result,1X2 / Double Chance,Home/Away,0.788,pending,Live
+2026-12-13-Atromitos-Olympiakos|1,2026-12-13-Atromitos-Olympiakos,2026-12-13,Greece Super League,Atromitos,Olympiakos,,Pick 1,Result,1X2 / Double Chance,Away,0.668,pending,Live
+2026-12-13-Atromitos-Olympiakos|2,2026-12-13-Atromitos-Olympiakos,2026-12-13,Greece Super League,Atromitos,Olympiakos,,Pick 2,Goals,Home Team Over/Under,Home Under 1.5,0.834,pending,Live
+2026-12-13-Atromitos-Olympiakos|3,2026-12-13-Atromitos-Olympiakos,2026-12-13,Greece Super League,Atromitos,Olympiakos,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.787,pending,Live
+2026-12-13-PAOK-Panathinaikos|0,2026-12-13-PAOK-Panathinaikos,2026-12-13,Greece Super League,PAOK,Panathinaikos,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2026-12-13-PAOK-Panathinaikos|1,2026-12-13-PAOK-Panathinaikos,2026-12-13,Greece Super League,PAOK,Panathinaikos,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.665,pending,Live
+2026-12-13-PAOK-Panathinaikos|2,2026-12-13-PAOK-Panathinaikos,2026-12-13,Greece Super League,PAOK,Panathinaikos,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-13-PAOK-Panathinaikos|3,2026-12-13-PAOK-Panathinaikos,2026-12-13,Greece Super League,PAOK,Panathinaikos,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.816,pending,Live
+2026-12-13-Inter-Torino|0,2026-12-13-Inter-Torino,2026-12-13,Italy Serie A,Inter,Torino,,Best,Corners,Away Team Corners,Away Corners Over 1.5,0.775,pending,Live
+2026-12-13-Inter-Torino|1,2026-12-13-Inter-Torino,2026-12-13,Italy Serie A,Inter,Torino,,Pick 1,Result,1X2 / Double Chance,Home,0.762,pending,Live
+2026-12-13-Inter-Torino|2,2026-12-13-Inter-Torino,2026-12-13,Italy Serie A,Inter,Torino,,Pick 2,Cards,Home Team Cards,Home Cards Under 2.5,0.849,pending,Live
+2026-12-13-Inter-Torino|3,2026-12-13-Inter-Torino,2026-12-13,Italy Serie A,Inter,Torino,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.821,pending,Live
+2026-12-13-Lazio-Roma|0,2026-12-13-Lazio-Roma,2026-12-13,Italy Serie A,Lazio,Roma,,Best,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2026-12-13-Lazio-Roma|1,2026-12-13-Lazio-Roma,2026-12-13,Italy Serie A,Lazio,Roma,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.719,pending,Live
+2026-12-13-Lazio-Roma|2,2026-12-13-Lazio-Roma,2026-12-13,Italy Serie A,Lazio,Roma,,Pick 2,Corners,Total Corners,Corners Under 12.5,0.833,pending,Live
+2026-12-13-Lazio-Roma|3,2026-12-13-Lazio-Roma,2026-12-13,Italy Serie A,Lazio,Roma,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.826,pending,Live
+2026-12-13-Napoli-Milan|0,2026-12-13-Napoli-Milan,2026-12-13,Italy Serie A,Napoli,Milan,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.783,pending,Live
+2026-12-13-Napoli-Milan|1,2026-12-13-Napoli-Milan,2026-12-13,Italy Serie A,Napoli,Milan,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.691,pending,Live
+2026-12-13-Napoli-Milan|2,2026-12-13-Napoli-Milan,2026-12-13,Italy Serie A,Napoli,Milan,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-13-Napoli-Milan|3,2026-12-13-Napoli-Milan,2026-12-13,Italy Serie A,Napoli,Milan,,Pick 3,Corners,Total Corners,Corners Under 12.5,0.844,pending,Live
+2026-12-13-Parma-Fiorentina|0,2026-12-13-Parma-Fiorentina,2026-12-13,Italy Serie A,Parma,Fiorentina,,Best,Corners,Home Team Corners,Home Corners Under 5.5,0.777,pending,Live
+2026-12-13-Parma-Fiorentina|1,2026-12-13-Parma-Fiorentina,2026-12-13,Italy Serie A,Parma,Fiorentina,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.828,pending,Live
+2026-12-13-Parma-Fiorentina|2,2026-12-13-Parma-Fiorentina,2026-12-13,Italy Serie A,Parma,Fiorentina,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.85,pending,Live
+2026-12-13-Parma-Fiorentina|3,2026-12-13-Parma-Fiorentina,2026-12-13,Italy Serie A,Parma,Fiorentina,,Pick 3,Corners,Total Corners,Corners Under 12.5,0.834,pending,Live
+2026-12-13-AZ-Alkmaar-Nijmegen|0,2026-12-13-AZ-Alkmaar-Nijmegen,2026-12-13,Netherlands Eredivisie,AZ Alkmaar,Nijmegen,,Best,Result,1X2 / Double Chance,Home/Draw,0.788,pending,Live
+2026-12-13-AZ-Alkmaar-Nijmegen|1,2026-12-13-AZ-Alkmaar-Nijmegen,2026-12-13,Netherlands Eredivisie,AZ Alkmaar,Nijmegen,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.788,pending,Live
+2026-12-13-AZ-Alkmaar-Nijmegen|2,2026-12-13-AZ-Alkmaar-Nijmegen,2026-12-13,Netherlands Eredivisie,AZ Alkmaar,Nijmegen,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.812,pending,Live
+2026-12-13-AZ-Alkmaar-Nijmegen|3,2026-12-13-AZ-Alkmaar-Nijmegen,2026-12-13,Netherlands Eredivisie,AZ Alkmaar,Nijmegen,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.799,pending,Live
+2026-12-13-Ajax-Cambuur|0,2026-12-13-Ajax-Cambuur,2026-12-13,Netherlands Eredivisie,Ajax,Cambuur,,Best,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.788,pending,Live
+2026-12-13-Ajax-Cambuur|1,2026-12-13-Ajax-Cambuur,2026-12-13,Netherlands Eredivisie,Ajax,Cambuur,,Pick 1,Result,1X2 / Double Chance,Home,0.694,pending,Live
+2026-12-13-Ajax-Cambuur|2,2026-12-13-Ajax-Cambuur,2026-12-13,Netherlands Eredivisie,Ajax,Cambuur,,Pick 2,Goals,1st Half Over/Under,1st Half Over 0.5,0.825,pending,Live
+2026-12-13-Ajax-Cambuur|3,2026-12-13-Ajax-Cambuur,2026-12-13,Netherlands Eredivisie,Ajax,Cambuur,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.804,pending,Live
+2026-12-13-Groningen-Feyenoord|0,2026-12-13-Groningen-Feyenoord,2026-12-13,Netherlands Eredivisie,Groningen,Feyenoord,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.784,pending,Live
+2026-12-13-Groningen-Feyenoord|1,2026-12-13-Groningen-Feyenoord,2026-12-13,Netherlands Eredivisie,Groningen,Feyenoord,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.71,pending,Live
+2026-12-13-Groningen-Feyenoord|2,2026-12-13-Groningen-Feyenoord,2026-12-13,Netherlands Eredivisie,Groningen,Feyenoord,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.828,pending,Live
+2026-12-13-Groningen-Feyenoord|3,2026-12-13-Groningen-Feyenoord,2026-12-13,Netherlands Eredivisie,Groningen,Feyenoord,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.811,pending,Live
+2026-12-13-PSV-Eindhoven-Telstar|0,2026-12-13-PSV-Eindhoven-Telstar,2026-12-13,Netherlands Eredivisie,PSV Eindhoven,Telstar,,Best,Goals,Multigoals,Multigoals 2-6,0.789,pending,Live
+2026-12-13-PSV-Eindhoven-Telstar|1,2026-12-13-PSV-Eindhoven-Telstar,2026-12-13,Netherlands Eredivisie,PSV Eindhoven,Telstar,,Pick 1,Result,1X2 / Double Chance,Home,0.84,pending,Live
+2026-12-13-PSV-Eindhoven-Telstar|2,2026-12-13-PSV-Eindhoven-Telstar,2026-12-13,Netherlands Eredivisie,PSV Eindhoven,Telstar,,Pick 2,Goals,1st Half Over/Under,1st Half Over 0.5,0.85,pending,Live
+2026-12-13-PSV-Eindhoven-Telstar|3,2026-12-13-PSV-Eindhoven-Telstar,2026-12-13,Netherlands Eredivisie,PSV Eindhoven,Telstar,,Pick 3,Goals,Multigoals,Multigoals 1-6,0.845,pending,Live
+2026-12-13-Willem-II-Den-Haag|0,2026-12-13-Willem-II-Den-Haag,2026-12-13,Netherlands Eredivisie,Willem II,Den Haag,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,pending,Live
+2026-12-13-Willem-II-Den-Haag|1,2026-12-13-Willem-II-Den-Haag,2026-12-13,Netherlands Eredivisie,Willem II,Den Haag,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.655,pending,Live
+2026-12-13-Willem-II-Den-Haag|2,2026-12-13-Willem-II-Den-Haag,2026-12-13,Netherlands Eredivisie,Willem II,Den Haag,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2026-12-13-Willem-II-Den-Haag|3,2026-12-13-Willem-II-Den-Haag,2026-12-13,Netherlands Eredivisie,Willem II,Den Haag,,Pick 3,Goals,Over/Under,Under 4.5,0.819,pending,Live
+2026-12-13-Casa-Pia-Nacional|0,2026-12-13-Casa-Pia-Nacional,2026-12-13,Portugal Primeira Liga,Casa Pia,Nacional,,Best,Goals,Over/Under,Under 3.5,0.779,pending,Live
+2026-12-13-Casa-Pia-Nacional|1,2026-12-13-Casa-Pia-Nacional,2026-12-13,Portugal Primeira Liga,Casa Pia,Nacional,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.707,pending,Live
+2026-12-13-Casa-Pia-Nacional|2,2026-12-13-Casa-Pia-Nacional,2026-12-13,Portugal Primeira Liga,Casa Pia,Nacional,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.806,pending,Live
+2026-12-13-Casa-Pia-Nacional|3,2026-12-13-Casa-Pia-Nacional,2026-12-13,Portugal Primeira Liga,Casa Pia,Nacional,,Pick 3,Goals,Over/Under,Under 3.5,0.779,pending,Live
+2026-12-13-Guimaraes-Alverca|0,2026-12-13-Guimaraes-Alverca,2026-12-13,Portugal Primeira Liga,Guimaraes,Alverca,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.788,pending,Live
+2026-12-13-Guimaraes-Alverca|1,2026-12-13-Guimaraes-Alverca,2026-12-13,Portugal Primeira Liga,Guimaraes,Alverca,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.75,pending,Live
+2026-12-13-Guimaraes-Alverca|2,2026-12-13-Guimaraes-Alverca,2026-12-13,Portugal Primeira Liga,Guimaraes,Alverca,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.796,pending,Live
+2026-12-13-Guimaraes-Alverca|3,2026-12-13-Guimaraes-Alverca,2026-12-13,Portugal Primeira Liga,Guimaraes,Alverca,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.796,pending,Live
+2026-12-13-Moreirense-Famalicao|0,2026-12-13-Moreirense-Famalicao,2026-12-13,Portugal Primeira Liga,Moreirense,Famalicao,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.73,pending,Live
+2026-12-13-Moreirense-Famalicao|1,2026-12-13-Moreirense-Famalicao,2026-12-13,Portugal Primeira Liga,Moreirense,Famalicao,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.715,pending,Live
+2026-12-13-Moreirense-Famalicao|2,2026-12-13-Moreirense-Famalicao,2026-12-13,Portugal Primeira Liga,Moreirense,Famalicao,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.807,pending,Live
+2026-12-13-Moreirense-Famalicao|3,2026-12-13-Moreirense-Famalicao,2026-12-13,Portugal Primeira Liga,Moreirense,Famalicao,,Pick 3,Goals,Over/Under,Under 3.5,0.791,pending,Live
+2026-12-13-Porto-Estrela|0,2026-12-13-Porto-Estrela,2026-12-13,Portugal Primeira Liga,Porto,Estrela,,Best,Goals,Over/Under,Under 4.5,0.774,pending,Live
+2026-12-13-Porto-Estrela|1,2026-12-13-Porto-Estrela,2026-12-13,Portugal Primeira Liga,Porto,Estrela,,Pick 1,Result,1X2 / Double Chance,Home,0.814,pending,Live
+2026-12-13-Porto-Estrela|2,2026-12-13-Porto-Estrela,2026-12-13,Portugal Primeira Liga,Porto,Estrela,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.847,pending,Live
+2026-12-13-Porto-Estrela|3,2026-12-13-Porto-Estrela,2026-12-13,Portugal Primeira Liga,Porto,Estrela,,Pick 3,Goals,Over/Under,Over 1.5,0.838,pending,Live
+2026-12-13-Hearts-Motherwell|0,2026-12-13-Hearts-Motherwell,2026-12-13,Scotland Premiership,Hearts,Motherwell,,Best,Goals,Multigoals,Multigoals 2-6,0.79,pending,Live
+2026-12-13-Hearts-Motherwell|1,2026-12-13-Hearts-Motherwell,2026-12-13,Scotland Premiership,Hearts,Motherwell,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.824,pending,Live
+2026-12-13-Hearts-Motherwell|2,2026-12-13-Hearts-Motherwell,2026-12-13,Scotland Premiership,Hearts,Motherwell,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.848,pending,Live
+2026-12-13-Hearts-Motherwell|3,2026-12-13-Hearts-Motherwell,2026-12-13,Scotland Premiership,Hearts,Motherwell,,Pick 3,Goals,Over/Under,Over 1.5,0.834,pending,Live
+2026-12-13-Ath-Madrid-Valencia|0,2026-12-13-Ath-Madrid-Valencia,2026-12-13,Spain La Liga,Ath Madrid,Valencia,,Best,Goals,Multigoals,Multigoals 2-6,0.77,pending,Live
+2026-12-13-Ath-Madrid-Valencia|1,2026-12-13-Ath-Madrid-Valencia,2026-12-13,Spain La Liga,Ath Madrid,Valencia,,Pick 1,Result,1X2 / Double Chance,Home,0.714,pending,Live
+2026-12-13-Ath-Madrid-Valencia|2,2026-12-13-Ath-Madrid-Valencia,2026-12-13,Spain La Liga,Ath Madrid,Valencia,,Pick 2,Corners,Home Team Corners,Home Corners Over 3.5,0.846,pending,Live
+2026-12-13-Ath-Madrid-Valencia|3,2026-12-13-Ath-Madrid-Valencia,2026-12-13,Spain La Liga,Ath Madrid,Valencia,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.834,pending,Live
+2026-12-13-La-Coruna-Ath-Bilbao|0,2026-12-13-La-Coruna-Ath-Bilbao,2026-12-13,Spain La Liga,La Coruna,Ath Bilbao,,Best,Corners,Total Corners,Corners Over 7.5,0.787,pending,Live
+2026-12-13-La-Coruna-Ath-Bilbao|1,2026-12-13-La-Coruna-Ath-Bilbao,2026-12-13,Spain La Liga,La Coruna,Ath Bilbao,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.711,pending,Live
+2026-12-13-La-Coruna-Ath-Bilbao|2,2026-12-13-La-Coruna-Ath-Bilbao,2026-12-13,Spain La Liga,La Coruna,Ath Bilbao,,Pick 2,Cards,Total Cards,Cards Under 6.5,0.821,pending,Live
+2026-12-13-La-Coruna-Ath-Bilbao|3,2026-12-13-La-Coruna-Ath-Bilbao,2026-12-13,Spain La Liga,La Coruna,Ath Bilbao,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.816,pending,Live
+2026-12-13-Real-Madrid-Osasuna|0,2026-12-13-Real-Madrid-Osasuna,2026-12-13,Spain La Liga,Real Madrid,Osasuna,,Best,Goals,Multigoals,Multigoals 1-5,0.785,pending,Live
+2026-12-13-Real-Madrid-Osasuna|1,2026-12-13-Real-Madrid-Osasuna,2026-12-13,Spain La Liga,Real Madrid,Osasuna,,Pick 1,Result,1X2 / Double Chance,Home,0.835,pending,Live
+2026-12-13-Real-Madrid-Osasuna|2,2026-12-13-Real-Madrid-Osasuna,2026-12-13,Spain La Liga,Real Madrid,Osasuna,,Pick 2,Cards,Total Cards,Cards Over 2.5,0.839,pending,Live
+2026-12-13-Real-Madrid-Osasuna|3,2026-12-13-Real-Madrid-Osasuna,2026-12-13,Spain La Liga,Real Madrid,Osasuna,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.834,pending,Live
+2026-12-13-Sociedad-Getafe|0,2026-12-13-Sociedad-Getafe,2026-12-13,Spain La Liga,Sociedad,Getafe,,Best,Cards,Home Team Cards,Home Cards Under 3.5,0.785,pending,Live
+2026-12-13-Sociedad-Getafe|1,2026-12-13-Sociedad-Getafe,2026-12-13,Spain La Liga,Sociedad,Getafe,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.839,pending,Live
+2026-12-13-Sociedad-Getafe|2,2026-12-13-Sociedad-Getafe,2026-12-13,Spain La Liga,Sociedad,Getafe,,Pick 2,Corners,Away Team Corners,Away Corners Over 1.5,0.846,pending,Live
+2026-12-13-Sociedad-Getafe|3,2026-12-13-Sociedad-Getafe,2026-12-13,Spain La Liga,Sociedad,Getafe,,Pick 3,Goals,Over/Under,Under 4.5,0.845,pending,Live
+2026-12-13-Fenerbahce-Trabzonspor|0,2026-12-13-Fenerbahce-Trabzonspor,2026-12-13,Turkey Super Lig,Fenerbahce,Trabzonspor,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.78,pending,Live
+2026-12-13-Fenerbahce-Trabzonspor|1,2026-12-13-Fenerbahce-Trabzonspor,2026-12-13,Turkey Super Lig,Fenerbahce,Trabzonspor,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.755,pending,Live
+2026-12-13-Fenerbahce-Trabzonspor|2,2026-12-13-Fenerbahce-Trabzonspor,2026-12-13,Turkey Super Lig,Fenerbahce,Trabzonspor,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
+2026-12-13-Fenerbahce-Trabzonspor|3,2026-12-13-Fenerbahce-Trabzonspor,2026-12-13,Turkey Super Lig,Fenerbahce,Trabzonspor,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.832,pending,Live
+2026-12-13-Goztep-Konyaspor|0,2026-12-13-Goztep-Konyaspor,2026-12-13,Turkey Super Lig,Goztep,Konyaspor,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.786,pending,Live
+2026-12-13-Goztep-Konyaspor|1,2026-12-13-Goztep-Konyaspor,2026-12-13,Turkey Super Lig,Goztep,Konyaspor,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.752,pending,Live
+2026-12-13-Goztep-Konyaspor|2,2026-12-13-Goztep-Konyaspor,2026-12-13,Turkey Super Lig,Goztep,Konyaspor,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.796,pending,Live
+2026-12-13-Goztep-Konyaspor|3,2026-12-13-Goztep-Konyaspor,2026-12-13,Turkey Super Lig,Goztep,Konyaspor,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.792,pending,Live
+2026-12-13-Kocaelispor-Genclerbirligi|0,2026-12-13-Kocaelispor-Genclerbirligi,2026-12-13,Turkey Super Lig,Kocaelispor,Genclerbirligi,,Best,Result,1X2 / Double Chance,Home/Draw,0.783,pending,Live
+2026-12-13-Kocaelispor-Genclerbirligi|1,2026-12-13-Kocaelispor-Genclerbirligi,2026-12-13,Turkey Super Lig,Kocaelispor,Genclerbirligi,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.783,pending,Live
+2026-12-13-Kocaelispor-Genclerbirligi|2,2026-12-13-Kocaelispor-Genclerbirligi,2026-12-13,Turkey Super Lig,Kocaelispor,Genclerbirligi,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.812,pending,Live
+2026-12-13-Kocaelispor-Genclerbirligi|3,2026-12-13-Kocaelispor-Genclerbirligi,2026-12-13,Turkey Super Lig,Kocaelispor,Genclerbirligi,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.792,pending,Live
+2026-12-13-Rizespor-Buyuksehyr|0,2026-12-13-Rizespor-Buyuksehyr,2026-12-13,Turkey Super Lig,Rizespor,Buyuksehyr,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,pending,Live
+2026-12-13-Rizespor-Buyuksehyr|1,2026-12-13-Rizespor-Buyuksehyr,2026-12-13,Turkey Super Lig,Rizespor,Buyuksehyr,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.673,pending,Live
+2026-12-13-Rizespor-Buyuksehyr|2,2026-12-13-Rizespor-Buyuksehyr,2026-12-13,Turkey Super Lig,Rizespor,Buyuksehyr,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.836,pending,Live
+2026-12-13-Rizespor-Buyuksehyr|3,2026-12-13-Rizespor-Buyuksehyr,2026-12-13,Turkey Super Lig,Rizespor,Buyuksehyr,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.835,pending,Live
 2026-12-12-Beveren-Cercle-Brugge|0,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.783,pending,Live
 2026-12-12-Beveren-Cercle-Brugge|1,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.661,pending,Live
 2026-12-12-Beveren-Cercle-Brugge|2,2026-12-12-Beveren-Cercle-Brugge,2026-12-12,Belgium Pro League,Beveren,Cercle Brugge,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.836,pending,Live
