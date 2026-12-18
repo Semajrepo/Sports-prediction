@@ -1,4 +1,8 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-17-Crewe-Salford|0,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Best,Goals,Away Team Over/Under,Away Under 2.5,0.786,pending,Live
+2026-12-17-Crewe-Salford|1,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.687,pending,Live
+2026-12-17-Crewe-Salford|2,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-17-Crewe-Salford|3,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.796,pending,Live
 2026-12-16-Atromitos-AEK|0,2026-12-16-Atromitos-AEK,2026-12-16,Greece Super League,Atromitos,AEK,0-3,Best,Result,1X2 / Double Chance,Home/Away,0.78,won,Live
 2026-12-16-Atromitos-AEK|1,2026-12-16-Atromitos-AEK,2026-12-16,Greece Super League,Atromitos,AEK,0-3,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.843,won,Live
 2026-12-16-Atromitos-AEK|2,2026-12-16-Atromitos-AEK,2026-12-16,Greece Super League,Atromitos,AEK,0-3,Pick 2,Goals,Over/Under,Under 4.5,0.829,won,Live
