@@ -1,4 +1,40 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-18-Antwerp-Oud-Heverlee-Leuven|0,2026-12-18-Antwerp-Oud-Heverlee-Leuven,2026-12-18,Belgium Pro League,Antwerp,Oud-Heverlee Leuven,,Best,Goals,Over/Under,Over 1.5,0.789,pending,Live
+2026-12-18-Antwerp-Oud-Heverlee-Leuven|1,2026-12-18-Antwerp-Oud-Heverlee-Leuven,2026-12-18,Belgium Pro League,Antwerp,Oud-Heverlee Leuven,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.636,pending,Live
+2026-12-18-Antwerp-Oud-Heverlee-Leuven|2,2026-12-18-Antwerp-Oud-Heverlee-Leuven,2026-12-18,Belgium Pro League,Antwerp,Oud-Heverlee Leuven,,Pick 2,Goals,Over/Under,Under 4.5,0.835,pending,Live
+2026-12-18-Antwerp-Oud-Heverlee-Leuven|3,2026-12-18-Antwerp-Oud-Heverlee-Leuven,2026-12-18,Belgium Pro League,Antwerp,Oud-Heverlee Leuven,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.826,pending,Live
+2026-12-18-West-Brom-Sheffield-United|0,2026-12-18-West-Brom-Sheffield-United,2026-12-18,England Championship,West Brom,Sheffield United,,Best,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2026-12-18-West-Brom-Sheffield-United|1,2026-12-18-West-Brom-Sheffield-United,2026-12-18,England Championship,West Brom,Sheffield United,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.727,pending,Live
+2026-12-18-West-Brom-Sheffield-United|2,2026-12-18-West-Brom-Sheffield-United,2026-12-18,England Championship,West Brom,Sheffield United,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.831,pending,Live
+2026-12-18-West-Brom-Sheffield-United|3,2026-12-18-West-Brom-Sheffield-United,2026-12-18,England Championship,West Brom,Sheffield United,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.803,pending,Live
+2026-12-18-Cambridge-Stevenage|0,2026-12-18-Cambridge-Stevenage,2026-12-18,England League One,Cambridge,Stevenage,,Best,Goals,Over/Under,Under 3.5,0.775,pending,Live
+2026-12-18-Cambridge-Stevenage|1,2026-12-18-Cambridge-Stevenage,2026-12-18,England League One,Cambridge,Stevenage,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.729,pending,Live
+2026-12-18-Cambridge-Stevenage|2,2026-12-18-Cambridge-Stevenage,2026-12-18,England League One,Cambridge,Stevenage,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.836,pending,Live
+2026-12-18-Cambridge-Stevenage|3,2026-12-18-Cambridge-Stevenage,2026-12-18,England League One,Cambridge,Stevenage,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.805,pending,Live
+2026-12-18-Bayern-Munich-Werder-Bremen|0,2026-12-18-Bayern-Munich-Werder-Bremen,2026-12-18,Germany Bundesliga,Bayern Munich,Werder Bremen,,Best,Goals,Multigoals,Multigoals 1-5,0.771,pending,Live
+2026-12-18-Bayern-Munich-Werder-Bremen|1,2026-12-18-Bayern-Munich-Werder-Bremen,2026-12-18,Germany Bundesliga,Bayern Munich,Werder Bremen,,Pick 1,Result,1X2 / Double Chance,Home,0.712,pending,Live
+2026-12-18-Bayern-Munich-Werder-Bremen|2,2026-12-18-Bayern-Munich-Werder-Bremen,2026-12-18,Germany Bundesliga,Bayern Munich,Werder Bremen,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.843,pending,Live
+2026-12-18-Bayern-Munich-Werder-Bremen|3,2026-12-18-Bayern-Munich-Werder-Bremen,2026-12-18,Germany Bundesliga,Bayern Munich,Werder Bremen,,Pick 3,Corners,Away Team Corners,Away Corners Under 5.5,0.828,pending,Live
+2026-12-18-Frosinone-Lazio|0,2026-12-18-Frosinone-Lazio,2026-12-18,Italy Serie A,Frosinone,Lazio,,Best,Result,1X2 / Double Chance,Home/Away,0.772,pending,Live
+2026-12-18-Frosinone-Lazio|1,2026-12-18-Frosinone-Lazio,2026-12-18,Italy Serie A,Frosinone,Lazio,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.695,pending,Live
+2026-12-18-Frosinone-Lazio|2,2026-12-18-Frosinone-Lazio,2026-12-18,Italy Serie A,Frosinone,Lazio,,Pick 2,Cards,Total Cards,Cards Under 6.5,0.832,pending,Live
+2026-12-18-Frosinone-Lazio|3,2026-12-18-Frosinone-Lazio,2026-12-18,Italy Serie A,Frosinone,Lazio,,Pick 3,Corners,Total Corners,Corners Over 7.5,0.825,pending,Live
+2026-12-18-Lecce-Inter|0,2026-12-18-Lecce-Inter,2026-12-18,Italy Serie A,Lecce,Inter,,Best,Goals,Double Chance & Over/Under,Away/Draw & Over 1.5,0.78,pending,Live
+2026-12-18-Lecce-Inter|1,2026-12-18-Lecce-Inter,2026-12-18,Italy Serie A,Lecce,Inter,,Pick 1,Result,1X2 / Double Chance,Away,0.734,pending,Live
+2026-12-18-Lecce-Inter|2,2026-12-18-Lecce-Inter,2026-12-18,Italy Serie A,Lecce,Inter,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.835,pending,Live
+2026-12-18-Lecce-Inter|3,2026-12-18-Lecce-Inter,2026-12-18,Italy Serie A,Lecce,Inter,,Pick 3,Cards,Total Cards,Cards Over 1.5,0.831,pending,Live
+2026-12-18-Telstar-Willem-II|0,2026-12-18-Telstar-Willem-II,2026-12-18,Netherlands Eredivisie,Telstar,Willem II,,Best,Goals,Multigoals,Multigoals 2-6,0.767,pending,Live
+2026-12-18-Telstar-Willem-II|1,2026-12-18-Telstar-Willem-II,2026-12-18,Netherlands Eredivisie,Telstar,Willem II,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.806,pending,Live
+2026-12-18-Telstar-Willem-II|2,2026-12-18-Telstar-Willem-II,2026-12-18,Netherlands Eredivisie,Telstar,Willem II,,Pick 2,Goals,Over/Under,Under 4.5,0.825,pending,Live
+2026-12-18-Telstar-Willem-II|3,2026-12-18-Telstar-Willem-II,2026-12-18,Netherlands Eredivisie,Telstar,Willem II,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.767,pending,Live
+2026-12-18-Amedspor-Goztep|0,2026-12-18-Amedspor-Goztep,2026-12-18,Turkey Super Lig,Amedspor,Goztep,,Best,Goals,Multigoals,Multigoals 1-4,0.783,pending,Live
+2026-12-18-Amedspor-Goztep|1,2026-12-18-Amedspor-Goztep,2026-12-18,Turkey Super Lig,Amedspor,Goztep,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.666,pending,Live
+2026-12-18-Amedspor-Goztep|2,2026-12-18-Amedspor-Goztep,2026-12-18,Turkey Super Lig,Amedspor,Goztep,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.821,pending,Live
+2026-12-18-Amedspor-Goztep|3,2026-12-18-Amedspor-Goztep,2026-12-18,Turkey Super Lig,Amedspor,Goztep,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.783,pending,Live
+2026-12-18-Kasimpasa-Fenerbahce|0,2026-12-18-Kasimpasa-Fenerbahce,2026-12-18,Turkey Super Lig,Kasimpasa,Fenerbahce,,Best,Goals,Over/Under,Under 4.5,0.773,pending,Live
+2026-12-18-Kasimpasa-Fenerbahce|1,2026-12-18-Kasimpasa-Fenerbahce,2026-12-18,Turkey Super Lig,Kasimpasa,Fenerbahce,,Pick 1,Result,1X2 / Double Chance,Away,0.661,pending,Live
+2026-12-18-Kasimpasa-Fenerbahce|2,2026-12-18-Kasimpasa-Fenerbahce,2026-12-18,Turkey Super Lig,Kasimpasa,Fenerbahce,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.846,pending,Live
+2026-12-18-Kasimpasa-Fenerbahce|3,2026-12-18-Kasimpasa-Fenerbahce,2026-12-18,Turkey Super Lig,Kasimpasa,Fenerbahce,,Pick 3,Goals,Over/Under,Over 1.5,0.839,pending,Live
 2026-12-17-Crewe-Salford|0,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Best,Goals,Away Team Over/Under,Away Under 2.5,0.786,pending,Live
 2026-12-17-Crewe-Salford|1,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.687,pending,Live
 2026-12-17-Crewe-Salford|2,2026-12-17-Crewe-Salford,2026-12-17,England League Two,Crewe,Salford,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
