@@ -1,4 +1,16 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-22-Mansfield-Leyton-Orient|0,2026-12-22-Mansfield-Leyton-Orient,2026-12-22,England League One,Mansfield,Leyton Orient,,Best,Goals,Multigoals,Multigoals 2-6,0.774,pending,Live
+2026-12-22-Mansfield-Leyton-Orient|1,2026-12-22-Mansfield-Leyton-Orient,2026-12-22,England League One,Mansfield,Leyton Orient,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.717,pending,Live
+2026-12-22-Mansfield-Leyton-Orient|2,2026-12-22-Mansfield-Leyton-Orient,2026-12-22,England League One,Mansfield,Leyton Orient,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.819,pending,Live
+2026-12-22-Mansfield-Leyton-Orient|3,2026-12-22-Mansfield-Leyton-Orient,2026-12-22,England League One,Mansfield,Leyton Orient,,Pick 3,Goals,Over/Under,Under 4.5,0.815,pending,Live
+2026-12-22-Sp-Braga-Academico-Viseu|0,2026-12-22-Sp-Braga-Academico-Viseu,2026-12-22,Portugal Primeira Liga,Sp Braga,Academico Viseu,,Best,Goals,Away Team Over/Under,Away Under 1.5,0.776,pending,Live
+2026-12-22-Sp-Braga-Academico-Viseu|1,2026-12-22-Sp-Braga-Academico-Viseu,2026-12-22,Portugal Primeira Liga,Sp Braga,Academico Viseu,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.858,pending,Live
+2026-12-22-Sp-Braga-Academico-Viseu|2,2026-12-22-Sp-Braga-Academico-Viseu,2026-12-22,Portugal Primeira Liga,Sp Braga,Academico Viseu,,Pick 2,Goals,Over/Under,Under 4.5,0.815,pending,Live
+2026-12-22-Sp-Braga-Academico-Viseu|3,2026-12-22-Sp-Braga-Academico-Viseu,2026-12-22,Portugal Primeira Liga,Sp Braga,Academico Viseu,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.776,pending,Live
+2026-12-22-Sp-Lisbon-Estoril|0,2026-12-22-Sp-Lisbon-Estoril,2026-12-22,Portugal Primeira Liga,Sp Lisbon,Estoril,,Best,Goals,Home Team Over/Under,Home Over 1.5,0.774,pending,Live
+2026-12-22-Sp-Lisbon-Estoril|1,2026-12-22-Sp-Lisbon-Estoril,2026-12-22,Portugal Primeira Liga,Sp Lisbon,Estoril,,Pick 1,Result,1X2 / Double Chance,Home,0.794,pending,Live
+2026-12-22-Sp-Lisbon-Estoril|2,2026-12-22-Sp-Lisbon-Estoril,2026-12-22,Portugal Primeira Liga,Sp Lisbon,Estoril,,Pick 2,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.825,pending,Live
+2026-12-22-Sp-Lisbon-Estoril|3,2026-12-22-Sp-Lisbon-Estoril,2026-12-22,Portugal Primeira Liga,Sp Lisbon,Estoril,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.82,pending,Live
 2026-12-21-Chelsea-Aston-Villa|0,2026-12-21-Chelsea-Aston-Villa,2026-12-21,England Premier League,Chelsea,Aston Villa,0-2,Best,Goals,Multigoals,Multigoals 2-6,0.786,won,Live
 2026-12-21-Chelsea-Aston-Villa|1,2026-12-21-Chelsea-Aston-Villa,2026-12-21,England Premier League,Chelsea,Aston Villa,0-2,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.724,lost,Live
 2026-12-21-Chelsea-Aston-Villa|2,2026-12-21-Chelsea-Aston-Villa,2026-12-21,England Premier League,Chelsea,Aston Villa,0-2,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.836,lost,Live
