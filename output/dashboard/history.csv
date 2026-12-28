@@ -1,4 +1,40 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-27-Anderlecht-St-Truiden|0,2026-12-27-Anderlecht-St-Truiden,2026-12-27,Belgium Pro League,Anderlecht,St Truiden,,Best,Goals,Multigoals,Multigoals 2-6,0.789,pending,Live
+2026-12-27-Anderlecht-St-Truiden|1,2026-12-27-Anderlecht-St-Truiden,2026-12-27,Belgium Pro League,Anderlecht,St Truiden,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.745,pending,Live
+2026-12-27-Anderlecht-St-Truiden|2,2026-12-27-Anderlecht-St-Truiden,2026-12-27,Belgium Pro League,Anderlecht,St Truiden,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.849,pending,Live
+2026-12-27-Anderlecht-St-Truiden|3,2026-12-27-Anderlecht-St-Truiden,2026-12-27,Belgium Pro League,Anderlecht,St Truiden,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.849,pending,Live
+2026-12-27-Genk-Lommel-SK|0,2026-12-27-Genk-Lommel-SK,2026-12-27,Belgium Pro League,Genk,Lommel SK,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
+2026-12-27-Genk-Lommel-SK|1,2026-12-27-Genk-Lommel-SK,2026-12-27,Belgium Pro League,Genk,Lommel SK,,Pick 1,Result,1X2 / Double Chance,Home,0.684,pending,Live
+2026-12-27-Genk-Lommel-SK|2,2026-12-27-Genk-Lommel-SK,2026-12-27,Belgium Pro League,Genk,Lommel SK,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.823,pending,Live
+2026-12-27-Genk-Lommel-SK|3,2026-12-27-Genk-Lommel-SK,2026-12-27,Belgium Pro League,Genk,Lommel SK,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.789,pending,Live
+2026-12-27-Gent-Antwerp|0,2026-12-27-Gent-Antwerp,2026-12-27,Belgium Pro League,Gent,Antwerp,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2026-12-27-Gent-Antwerp|1,2026-12-27-Gent-Antwerp,2026-12-27,Belgium Pro League,Gent,Antwerp,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.795,pending,Live
+2026-12-27-Gent-Antwerp|2,2026-12-27-Gent-Antwerp,2026-12-27,Belgium Pro League,Gent,Antwerp,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2026-12-27-Gent-Antwerp|3,2026-12-27-Gent-Antwerp,2026-12-27,Belgium Pro League,Gent,Antwerp,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.833,pending,Live
+2026-12-27-Mechelen-Waregem|0,2026-12-27-Mechelen-Waregem,2026-12-27,Belgium Pro League,Mechelen,Waregem,,Best,Goals,Over/Under,Over 1.5,0.786,pending,Live
+2026-12-27-Mechelen-Waregem|1,2026-12-27-Mechelen-Waregem,2026-12-27,Belgium Pro League,Mechelen,Waregem,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.667,pending,Live
+2026-12-27-Mechelen-Waregem|2,2026-12-27-Mechelen-Waregem,2026-12-27,Belgium Pro League,Mechelen,Waregem,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.845,pending,Live
+2026-12-27-Mechelen-Waregem|3,2026-12-27-Mechelen-Waregem,2026-12-27,Belgium Pro League,Mechelen,Waregem,,Pick 3,Goals,Over/Under,Under 4.5,0.838,pending,Live
+2026-12-27-Coventry-Chelsea|0,2026-12-27-Coventry-Chelsea,2026-12-27,England Premier League,Coventry,Chelsea,,Best,Goals,Multigoals,Multigoals 2-6,0.79,pending,Live
+2026-12-27-Coventry-Chelsea|1,2026-12-27-Coventry-Chelsea,2026-12-27,England Premier League,Coventry,Chelsea,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.798,pending,Live
+2026-12-27-Coventry-Chelsea|2,2026-12-27-Coventry-Chelsea,2026-12-27,England Premier League,Coventry,Chelsea,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.848,pending,Live
+2026-12-27-Coventry-Chelsea|3,2026-12-27-Coventry-Chelsea,2026-12-27,England Premier League,Coventry,Chelsea,,Pick 3,Corners,Home Team Corners,Home Corners Under 6.5,0.848,pending,Live
+2026-12-27-Crystal-Palace-Arsenal|0,2026-12-27-Crystal-Palace-Arsenal,2026-12-27,England Premier League,Crystal Palace,Arsenal,,Best,Goals,Multigoals,Multigoals 2-6,0.783,pending,Live
+2026-12-27-Crystal-Palace-Arsenal|1,2026-12-27-Crystal-Palace-Arsenal,2026-12-27,England Premier League,Crystal Palace,Arsenal,,Pick 1,Result,1X2 / Double Chance,Away,0.664,pending,Live
+2026-12-27-Crystal-Palace-Arsenal|2,2026-12-27-Crystal-Palace-Arsenal,2026-12-27,England Premier League,Crystal Palace,Arsenal,,Pick 2,Goals,Over/Under,Over 1.5,0.823,pending,Live
+2026-12-27-Crystal-Palace-Arsenal|3,2026-12-27-Crystal-Palace-Arsenal,2026-12-27,England Premier League,Crystal Palace,Arsenal,,Pick 3,Corners,Away Team Corners,Away Corners Over 3.5,0.8,pending,Live
+2026-12-27-Man-United-Nott-m-Forest|0,2026-12-27-Man-United-Nott-m-Forest,2026-12-27,England Premier League,Man United,Nott'm Forest,,Best,Corners,Total Corners,Corners Under 12.5,0.778,pending,Live
+2026-12-27-Man-United-Nott-m-Forest|1,2026-12-27-Man-United-Nott-m-Forest,2026-12-27,England Premier League,Man United,Nott'm Forest,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.72,pending,Live
+2026-12-27-Man-United-Nott-m-Forest|2,2026-12-27-Man-United-Nott-m-Forest,2026-12-27,England Premier League,Man United,Nott'm Forest,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.846,pending,Live
+2026-12-27-Man-United-Nott-m-Forest|3,2026-12-27-Man-United-Nott-m-Forest,2026-12-27,England Premier League,Man United,Nott'm Forest,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.823,pending,Live
+2026-12-27-Santa-Clara-Estrela|0,2026-12-27-Santa-Clara-Estrela,2026-12-27,Portugal Primeira Liga,Santa Clara,Estrela,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.779,pending,Live
+2026-12-27-Santa-Clara-Estrela|1,2026-12-27-Santa-Clara-Estrela,2026-12-27,Portugal Primeira Liga,Santa Clara,Estrela,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.744,pending,Live
+2026-12-27-Santa-Clara-Estrela|2,2026-12-27-Santa-Clara-Estrela,2026-12-27,Portugal Primeira Liga,Santa Clara,Estrela,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.806,pending,Live
+2026-12-27-Santa-Clara-Estrela|3,2026-12-27-Santa-Clara-Estrela,2026-12-27,Portugal Primeira Liga,Santa Clara,Estrela,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.798,pending,Live
+2026-12-27-Hearts-Hibernian|0,2026-12-27-Hearts-Hibernian,2026-12-27,Scotland Premiership,Hearts,Hibernian,,Best,Goals,Multigoals,Multigoals 2-6,0.782,pending,Live
+2026-12-27-Hearts-Hibernian|1,2026-12-27-Hearts-Hibernian,2026-12-27,Scotland Premiership,Hearts,Hibernian,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.819,pending,Live
+2026-12-27-Hearts-Hibernian|2,2026-12-27-Hearts-Hibernian,2026-12-27,Scotland Premiership,Hearts,Hibernian,,Pick 2,Goals,Over/Under,Over 1.5,0.821,pending,Live
+2026-12-27-Hearts-Hibernian|3,2026-12-27-Hearts-Hibernian,2026-12-27,Scotland Premiership,Hearts,Hibernian,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.782,pending,Live
 2026-12-26-Club-Brugge-Charleroi|0,2026-12-26-Club-Brugge-Charleroi,2026-12-26,Belgium Pro League,Club Brugge,Charleroi,,Best,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.756,pending,Live
 2026-12-26-Club-Brugge-Charleroi|1,2026-12-26-Club-Brugge-Charleroi,2026-12-26,Belgium Pro League,Club Brugge,Charleroi,,Pick 1,Result,1X2 / Double Chance,Home,0.671,pending,Live
 2026-12-26-Club-Brugge-Charleroi|2,2026-12-26-Club-Brugge-Charleroi,2026-12-26,Belgium Pro League,Club Brugge,Charleroi,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.817,pending,Live
