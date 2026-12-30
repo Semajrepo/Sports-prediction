@@ -1,4 +1,60 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2026-12-30-Aston-Villa-Liverpool|0,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,,Best,Corners,Total Corners,Corners Over 7.5,0.785,pending,Live
+2026-12-30-Aston-Villa-Liverpool|1,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.624,pending,Live
+2026-12-30-Aston-Villa-Liverpool|2,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,,Pick 2,Corners,Home Team Corners,Home Corners Over 2.5,0.845,pending,Live
+2026-12-30-Aston-Villa-Liverpool|3,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,,Pick 3,Cards,Home Team Cards,Home Cards Over 0.5,0.841,pending,Live
+2026-12-30-Coventry-Brentford|0,2026-12-30-Coventry-Brentford,2026-12-30,England Premier League,Coventry,Brentford,,Best,Corners,Home Team Corners,Home Corners Over 2.5,0.783,pending,Live
+2026-12-30-Coventry-Brentford|1,2026-12-30-Coventry-Brentford,2026-12-30,England Premier League,Coventry,Brentford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.775,pending,Live
+2026-12-30-Coventry-Brentford|2,2026-12-30-Coventry-Brentford,2026-12-30,England Premier League,Coventry,Brentford,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.839,pending,Live
+2026-12-30-Coventry-Brentford|3,2026-12-30-Coventry-Brentford,2026-12-30,England Premier League,Coventry,Brentford,,Pick 3,Goals,Over/Under,Over 1.5,0.819,pending,Live
+2026-12-30-Crystal-Palace-Bournemouth|0,2026-12-30-Crystal-Palace-Bournemouth,2026-12-30,England Premier League,Crystal Palace,Bournemouth,,Best,Cards,Total Cards,Cards Under 5.5,0.79,pending,Live
+2026-12-30-Crystal-Palace-Bournemouth|1,2026-12-30-Crystal-Palace-Bournemouth,2026-12-30,England Premier League,Crystal Palace,Bournemouth,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.725,pending,Live
+2026-12-30-Crystal-Palace-Bournemouth|2,2026-12-30-Crystal-Palace-Bournemouth,2026-12-30,England Premier League,Crystal Palace,Bournemouth,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.832,pending,Live
+2026-12-30-Crystal-Palace-Bournemouth|3,2026-12-30-Crystal-Palace-Bournemouth,2026-12-30,England Premier League,Crystal Palace,Bournemouth,,Pick 3,Corners,Home Team Corners,Home Corners Under 6.5,0.829,pending,Live
+2026-12-30-Fulham-Arsenal|0,2026-12-30-Fulham-Arsenal,2026-12-30,England Premier League,Fulham,Arsenal,,Best,Goals,Over/Under,Over 1.5,0.782,pending,Live
+2026-12-30-Fulham-Arsenal|1,2026-12-30-Fulham-Arsenal,2026-12-30,England Premier League,Fulham,Arsenal,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.854,pending,Live
+2026-12-30-Fulham-Arsenal|2,2026-12-30-Fulham-Arsenal,2026-12-30,England Premier League,Fulham,Arsenal,,Pick 2,Cards,Home Team Cards,Home Cards Over 0.5,0.845,pending,Live
+2026-12-30-Fulham-Arsenal|3,2026-12-30-Fulham-Arsenal,2026-12-30,England Premier League,Fulham,Arsenal,,Pick 3,Goals,Over/Under,Under 4.5,0.841,pending,Live
+2026-12-30-Ipswich-Chelsea|0,2026-12-30-Ipswich-Chelsea,2026-12-30,England Premier League,Ipswich,Chelsea,,Best,Cards,Total Cards,Cards Under 6.5,0.787,pending,Live
+2026-12-30-Ipswich-Chelsea|1,2026-12-30-Ipswich-Chelsea,2026-12-30,England Premier League,Ipswich,Chelsea,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.812,pending,Live
+2026-12-30-Ipswich-Chelsea|2,2026-12-30-Ipswich-Chelsea,2026-12-30,England Premier League,Ipswich,Chelsea,,Pick 2,Cards,Total Cards,Cards Over 2.5,0.836,pending,Live
+2026-12-30-Ipswich-Chelsea|3,2026-12-30-Ipswich-Chelsea,2026-12-30,England Premier League,Ipswich,Chelsea,,Pick 3,Goals,Over/Under,Over 1.5,0.813,pending,Live
+2026-12-30-Man-United-Sunderland|0,2026-12-30-Man-United-Sunderland,2026-12-30,England Premier League,Man United,Sunderland,,Best,Result,1X2 / Double Chance,Home/Away,0.776,pending,Live
+2026-12-30-Man-United-Sunderland|1,2026-12-30-Man-United-Sunderland,2026-12-30,England Premier League,Man United,Sunderland,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.829,pending,Live
+2026-12-30-Man-United-Sunderland|2,2026-12-30-Man-United-Sunderland,2026-12-30,England Premier League,Man United,Sunderland,,Pick 2,Corners,Away Team Corners,Away Corners Over 1.5,0.832,pending,Live
+2026-12-30-Man-United-Sunderland|3,2026-12-30-Man-United-Sunderland,2026-12-30,England Premier League,Man United,Sunderland,,Pick 3,Cards,Total Cards,Cards Under 6.5,0.831,pending,Live
+2026-12-30-Newcastle-Nott-m-Forest|0,2026-12-30-Newcastle-Nott-m-Forest,2026-12-30,England Premier League,Newcastle,Nott'm Forest,,Best,Corners,Home Team Corners,Home Corners Over 3.5,0.785,pending,Live
+2026-12-30-Newcastle-Nott-m-Forest|1,2026-12-30-Newcastle-Nott-m-Forest,2026-12-30,England Premier League,Newcastle,Nott'm Forest,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.718,pending,Live
+2026-12-30-Newcastle-Nott-m-Forest|2,2026-12-30-Newcastle-Nott-m-Forest,2026-12-30,England Premier League,Newcastle,Nott'm Forest,,Pick 2,Corners,Away Team Corners,Away Corners Under 6.5,0.833,pending,Live
+2026-12-30-Newcastle-Nott-m-Forest|3,2026-12-30-Newcastle-Nott-m-Forest,2026-12-30,England Premier League,Newcastle,Nott'm Forest,,Pick 3,Cards,Total Cards,Cards Under 6.5,0.828,pending,Live
+2026-12-30-Estoril-Alverca|0,2026-12-30-Estoril-Alverca,2026-12-30,Portugal Primeira Liga,Estoril,Alverca,,Best,Goals,Multigoals,Multigoals 1-4,0.785,pending,Live
+2026-12-30-Estoril-Alverca|1,2026-12-30-Estoril-Alverca,2026-12-30,Portugal Primeira Liga,Estoril,Alverca,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.644,pending,Live
+2026-12-30-Estoril-Alverca|2,2026-12-30-Estoril-Alverca,2026-12-30,Portugal Primeira Liga,Estoril,Alverca,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
+2026-12-30-Estoril-Alverca|3,2026-12-30-Estoril-Alverca,2026-12-30,Portugal Primeira Liga,Estoril,Alverca,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.836,pending,Live
+2026-12-30-Aberdeen-Motherwell|0,2026-12-30-Aberdeen-Motherwell,2026-12-30,Scotland Premiership,Aberdeen,Motherwell,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.786,pending,Live
+2026-12-30-Aberdeen-Motherwell|1,2026-12-30-Aberdeen-Motherwell,2026-12-30,Scotland Premiership,Aberdeen,Motherwell,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.687,pending,Live
+2026-12-30-Aberdeen-Motherwell|2,2026-12-30-Aberdeen-Motherwell,2026-12-30,Scotland Premiership,Aberdeen,Motherwell,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2026-12-30-Aberdeen-Motherwell|3,2026-12-30-Aberdeen-Motherwell,2026-12-30,Scotland Premiership,Aberdeen,Motherwell,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.796,pending,Live
+2026-12-30-Dundee-United-Celtic|0,2026-12-30-Dundee-United-Celtic,2026-12-30,Scotland Premiership,Dundee United,Celtic,,Best,Goals,Double Chance & Over/Under,Away/Draw & Over 1.5,0.727,pending,Live
+2026-12-30-Dundee-United-Celtic|1,2026-12-30-Dundee-United-Celtic,2026-12-30,Scotland Premiership,Dundee United,Celtic,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.819,pending,Live
+2026-12-30-Dundee-United-Celtic|2,2026-12-30-Dundee-United-Celtic,2026-12-30,Scotland Premiership,Dundee United,Celtic,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.812,pending,Live
+2026-12-30-Dundee-United-Celtic|3,2026-12-30-Dundee-United-Celtic,2026-12-30,Scotland Premiership,Dundee United,Celtic,,Pick 3,Goals,1st Half Over/Under,1st Half Over 0.5,0.799,pending,Live
+2026-12-30-Hibernian-St-Mirren|0,2026-12-30-Hibernian-St-Mirren,2026-12-30,Scotland Premiership,Hibernian,St Mirren,,Best,Goals,Multigoals,Multigoals 2-6,0.767,pending,Live
+2026-12-30-Hibernian-St-Mirren|1,2026-12-30-Hibernian-St-Mirren,2026-12-30,Scotland Premiership,Hibernian,St Mirren,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.792,pending,Live
+2026-12-30-Hibernian-St-Mirren|2,2026-12-30-Hibernian-St-Mirren,2026-12-30,Scotland Premiership,Hibernian,St Mirren,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.846,pending,Live
+2026-12-30-Hibernian-St-Mirren|3,2026-12-30-Hibernian-St-Mirren,2026-12-30,Scotland Premiership,Hibernian,St Mirren,,Pick 3,Goals,Over/Under,Under 4.5,0.825,pending,Live
+2026-12-30-Kilmarnock-Falkirk|0,2026-12-30-Kilmarnock-Falkirk,2026-12-30,Scotland Premiership,Kilmarnock,Falkirk,,Best,Goals,Multigoals,Multigoals 2-6,0.772,pending,Live
+2026-12-30-Kilmarnock-Falkirk|1,2026-12-30-Kilmarnock-Falkirk,2026-12-30,Scotland Premiership,Kilmarnock,Falkirk,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.697,pending,Live
+2026-12-30-Kilmarnock-Falkirk|2,2026-12-30-Kilmarnock-Falkirk,2026-12-30,Scotland Premiership,Kilmarnock,Falkirk,,Pick 2,Goals,Over/Under,Under 4.5,0.819,pending,Live
+2026-12-30-Kilmarnock-Falkirk|3,2026-12-30-Kilmarnock-Falkirk,2026-12-30,Scotland Premiership,Kilmarnock,Falkirk,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.808,pending,Live
+2026-12-30-Rangers-Dundee|0,2026-12-30-Rangers-Dundee,2026-12-30,Scotland Premiership,Rangers,Dundee,,Best,Goals,Over/Under,Over 2.5,0.718,pending,Live
+2026-12-30-Rangers-Dundee|1,2026-12-30-Rangers-Dundee,2026-12-30,Scotland Premiership,Rangers,Dundee,,Pick 1,Result,1X2 / Double Chance,Home,0.822,pending,Live
+2026-12-30-Rangers-Dundee|2,2026-12-30-Rangers-Dundee,2026-12-30,Scotland Premiership,Rangers,Dundee,,Pick 2,Goals,Double Chance & Over/Under,Home/Draw & Over 1.5,0.845,pending,Live
+2026-12-30-Rangers-Dundee|3,2026-12-30-Rangers-Dundee,2026-12-30,Scotland Premiership,Rangers,Dundee,,Pick 3,Goals,Away Team Over/Under,Away Under 1.5,0.834,pending,Live
+2026-12-30-St-Johnstone-Hearts|0,2026-12-30-St-Johnstone-Hearts,2026-12-30,Scotland Premiership,St Johnstone,Hearts,,Best,Result,1X2 / Double Chance,Home/Away,0.783,pending,Live
+2026-12-30-St-Johnstone-Hearts|1,2026-12-30-St-Johnstone-Hearts,2026-12-30,Scotland Premiership,St Johnstone,Hearts,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.809,pending,Live
+2026-12-30-St-Johnstone-Hearts|2,2026-12-30-St-Johnstone-Hearts,2026-12-30,Scotland Premiership,St Johnstone,Hearts,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.845,pending,Live
+2026-12-30-St-Johnstone-Hearts|3,2026-12-30-St-Johnstone-Hearts,2026-12-30,Scotland Premiership,St Johnstone,Hearts,,Pick 3,Goals,Over/Under,Over 1.5,0.84,pending,Live
 2026-12-29-Birmingham-Cardiff|0,2026-12-29-Birmingham-Cardiff,2026-12-29,England Championship,Birmingham,Cardiff,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.783,pending,Live
 2026-12-29-Birmingham-Cardiff|1,2026-12-29-Birmingham-Cardiff,2026-12-29,England Championship,Birmingham,Cardiff,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.725,pending,Live
 2026-12-29-Birmingham-Cardiff|2,2026-12-29-Birmingham-Cardiff,2026-12-29,England Championship,Birmingham,Cardiff,,Pick 2,Goals,Multigoals,Multigoals 1-5,0.807,pending,Live
