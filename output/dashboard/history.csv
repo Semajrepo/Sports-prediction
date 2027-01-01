@@ -1,4 +1,132 @@
 pick_id,match_id,date,competition,home,away,result,slot,family,market,pick,prob,outcome,source
+2027-01-01-Birmingham-Portsmouth|0,2027-01-01-Birmingham-Portsmouth,2027-01-01,England Championship,Birmingham,Portsmouth,,Best,Goals,Home Team Over/Under,Home Under 2.5,0.77,pending,Live
+2027-01-01-Birmingham-Portsmouth|1,2027-01-01-Birmingham-Portsmouth,2027-01-01,England Championship,Birmingham,Portsmouth,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.795,pending,Live
+2027-01-01-Birmingham-Portsmouth|2,2027-01-01-Birmingham-Portsmouth,2027-01-01,England Championship,Birmingham,Portsmouth,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.808,pending,Live
+2027-01-01-Birmingham-Portsmouth|3,2027-01-01-Birmingham-Portsmouth,2027-01-01,England Championship,Birmingham,Portsmouth,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.797,pending,Live
+2027-01-01-Bristol-City-West-Ham|0,2027-01-01-Bristol-City-West-Ham,2027-01-01,England Championship,Bristol City,West Ham,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2027-01-01-Bristol-City-West-Ham|1,2027-01-01-Bristol-City-West-Ham,2027-01-01,England Championship,Bristol City,West Ham,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.809,pending,Live
+2027-01-01-Bristol-City-West-Ham|2,2027-01-01-Bristol-City-West-Ham,2027-01-01,England Championship,Bristol City,West Ham,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2027-01-01-Bristol-City-West-Ham|3,2027-01-01-Bristol-City-West-Ham,2027-01-01,England Championship,Bristol City,West Ham,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.84,pending,Live
+2027-01-01-Burnley-Sheffield-United|0,2027-01-01-Burnley-Sheffield-United,2027-01-01,England Championship,Burnley,Sheffield United,,Best,Goals,Multigoals,Multigoals 1-4,0.787,pending,Live
+2027-01-01-Burnley-Sheffield-United|1,2027-01-01-Burnley-Sheffield-United,2027-01-01,England Championship,Burnley,Sheffield United,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.694,pending,Live
+2027-01-01-Burnley-Sheffield-United|2,2027-01-01-Burnley-Sheffield-United,2027-01-01,England Championship,Burnley,Sheffield United,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.811,pending,Live
+2027-01-01-Burnley-Sheffield-United|3,2027-01-01-Burnley-Sheffield-United,2027-01-01,England Championship,Burnley,Sheffield United,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.787,pending,Live
+2027-01-01-Derby-Blackburn|0,2027-01-01-Derby-Blackburn,2027-01-01,England Championship,Derby,Blackburn,,Best,Goals,Multigoals,Multigoals 1-4,0.79,pending,Live
+2027-01-01-Derby-Blackburn|1,2027-01-01-Derby-Blackburn,2027-01-01,England Championship,Derby,Blackburn,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.678,pending,Live
+2027-01-01-Derby-Blackburn|2,2027-01-01-Derby-Blackburn,2027-01-01,England Championship,Derby,Blackburn,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2027-01-01-Derby-Blackburn|3,2027-01-01-Derby-Blackburn,2027-01-01,England Championship,Derby,Blackburn,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.79,pending,Live
+2027-01-01-Middlesbrough-Preston|0,2027-01-01-Middlesbrough-Preston,2027-01-01,England Championship,Middlesbrough,Preston,,Best,Goals,1st Half Over/Under,1st Half Over 0.5,0.768,pending,Live
+2027-01-01-Middlesbrough-Preston|1,2027-01-01-Middlesbrough-Preston,2027-01-01,England Championship,Middlesbrough,Preston,,Pick 1,Result,1X2 / Double Chance,Home,0.725,pending,Live
+2027-01-01-Middlesbrough-Preston|2,2027-01-01-Middlesbrough-Preston,2027-01-01,England Championship,Middlesbrough,Preston,,Pick 2,Goals,Over/Under,Over 1.5,0.844,pending,Live
+2027-01-01-Middlesbrough-Preston|3,2027-01-01-Middlesbrough-Preston,2027-01-01,England Championship,Middlesbrough,Preston,,Pick 3,Goals,Multigoals,Multigoals 1-5,0.843,pending,Live
+2027-01-01-Millwall-Wolves|0,2027-01-01-Millwall-Wolves,2027-01-01,England Championship,Millwall,Wolves,,Best,Goals,Multigoals,Multigoals 1-4,0.785,pending,Live
+2027-01-01-Millwall-Wolves|1,2027-01-01-Millwall-Wolves,2027-01-01,England Championship,Millwall,Wolves,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.723,pending,Live
+2027-01-01-Millwall-Wolves|2,2027-01-01-Millwall-Wolves,2027-01-01,England Championship,Millwall,Wolves,,Pick 2,Goals,Away Team Over/Under,Away Over 0.5,0.792,pending,Live
+2027-01-01-Millwall-Wolves|3,2027-01-01-Millwall-Wolves,2027-01-01,England Championship,Millwall,Wolves,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.785,pending,Live
+2027-01-01-Norwich-Lincoln|0,2027-01-01-Norwich-Lincoln,2027-01-01,England Championship,Norwich,Lincoln,,Best,Goals,Over/Under,Over 1.5,0.788,pending,Live
+2027-01-01-Norwich-Lincoln|1,2027-01-01-Norwich-Lincoln,2027-01-01,England Championship,Norwich,Lincoln,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.812,pending,Live
+2027-01-01-Norwich-Lincoln|2,2027-01-01-Norwich-Lincoln,2027-01-01,England Championship,Norwich,Lincoln,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.849,pending,Live
+2027-01-01-Norwich-Lincoln|3,2027-01-01-Norwich-Lincoln,2027-01-01,England Championship,Norwich,Lincoln,,Pick 3,Goals,Over/Under,Under 4.5,0.835,pending,Live
+2027-01-01-Southampton-Cardiff|0,2027-01-01-Southampton-Cardiff,2027-01-01,England Championship,Southampton,Cardiff,,Best,Result,1X2 / Double Chance,Home/Away,0.781,pending,Live
+2027-01-01-Southampton-Cardiff|1,2027-01-01-Southampton-Cardiff,2027-01-01,England Championship,Southampton,Cardiff,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.708,pending,Live
+2027-01-01-Southampton-Cardiff|2,2027-01-01-Southampton-Cardiff,2027-01-01,England Championship,Southampton,Cardiff,,Pick 2,Goals,1st Half Over/Under,1st Half Over 0.5,0.809,pending,Live
+2027-01-01-Southampton-Cardiff|3,2027-01-01-Southampton-Cardiff,2027-01-01,England Championship,Southampton,Cardiff,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.807,pending,Live
+2027-01-01-Swansea-Charlton|0,2027-01-01-Swansea-Charlton,2027-01-01,England Championship,Swansea,Charlton,,Best,Result,1X2 / Double Chance,Home/Away,0.778,pending,Live
+2027-01-01-Swansea-Charlton|1,2027-01-01-Swansea-Charlton,2027-01-01,England Championship,Swansea,Charlton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.831,pending,Live
+2027-01-01-Swansea-Charlton|2,2027-01-01-Swansea-Charlton,2027-01-01,England Championship,Swansea,Charlton,,Pick 2,Goals,Over/Under,Under 4.5,0.819,pending,Live
+2027-01-01-Swansea-Charlton|3,2027-01-01-Swansea-Charlton,2027-01-01,England Championship,Swansea,Charlton,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.771,pending,Live
+2027-01-01-Watford-QPR|0,2027-01-01-Watford-QPR,2027-01-01,England Championship,Watford,QPR,,Best,Goals,Multigoals,Multigoals 1-4,0.782,pending,Live
+2027-01-01-Watford-QPR|1,2027-01-01-Watford-QPR,2027-01-01,England Championship,Watford,QPR,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.67,pending,Live
+2027-01-01-Watford-QPR|2,2027-01-01-Watford-QPR,2027-01-01,England Championship,Watford,QPR,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.816,pending,Live
+2027-01-01-Watford-QPR|3,2027-01-01-Watford-QPR,2027-01-01,England Championship,Watford,QPR,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.782,pending,Live
+2027-01-01-West-Brom-Stoke|0,2027-01-01-West-Brom-Stoke,2027-01-01,England Championship,West Brom,Stoke,,Best,Goals,Over/Under,Under 3.5,0.758,pending,Live
+2027-01-01-West-Brom-Stoke|1,2027-01-01-West-Brom-Stoke,2027-01-01,England Championship,West Brom,Stoke,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.708,pending,Live
+2027-01-01-West-Brom-Stoke|2,2027-01-01-West-Brom-Stoke,2027-01-01,England Championship,West Brom,Stoke,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.836,pending,Live
+2027-01-01-West-Brom-Stoke|3,2027-01-01-West-Brom-Stoke,2027-01-01,England Championship,West Brom,Stoke,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.801,pending,Live
+2027-01-01-Wrexham-Bolton|0,2027-01-01-Wrexham-Bolton,2027-01-01,England Championship,Wrexham,Bolton,,Best,Result,1X2 / Double Chance,Home/Draw,0.758,pending,Live
+2027-01-01-Wrexham-Bolton|1,2027-01-01-Wrexham-Bolton,2027-01-01,England Championship,Wrexham,Bolton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.758,pending,Live
+2027-01-01-Wrexham-Bolton|2,2027-01-01-Wrexham-Bolton,2027-01-01,England Championship,Wrexham,Bolton,,Pick 2,Goals,Multigoals,Multigoals 1-4,0.796,pending,Live
+2027-01-01-Wrexham-Bolton|3,2027-01-01-Wrexham-Bolton,2027-01-01,England Championship,Wrexham,Bolton,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.792,pending,Live
+2027-01-01-AFC-Wimbledon-Peterboro|0,2027-01-01-AFC-Wimbledon-Peterboro,2027-01-01,England League One,AFC Wimbledon,Peterboro,,Best,Goals,Multigoals,Multigoals 1-4,0.768,pending,Live
+2027-01-01-AFC-Wimbledon-Peterboro|1,2027-01-01-AFC-Wimbledon-Peterboro,2027-01-01,England League One,AFC Wimbledon,Peterboro,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.678,pending,Live
+2027-01-01-AFC-Wimbledon-Peterboro|2,2027-01-01-AFC-Wimbledon-Peterboro,2027-01-01,England League One,AFC Wimbledon,Peterboro,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.845,pending,Live
+2027-01-01-AFC-Wimbledon-Peterboro|3,2027-01-01-AFC-Wimbledon-Peterboro,2027-01-01,England League One,AFC Wimbledon,Peterboro,,Pick 3,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2027-01-01-Barnsley-Notts-County|0,2027-01-01-Barnsley-Notts-County,2027-01-01,England League One,Barnsley,Notts County,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.77,pending,Live
+2027-01-01-Barnsley-Notts-County|1,2027-01-01-Barnsley-Notts-County,2027-01-01,England League One,Barnsley,Notts County,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.635,pending,Live
+2027-01-01-Barnsley-Notts-County|2,2027-01-01-Barnsley-Notts-County,2027-01-01,England League One,Barnsley,Notts County,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2027-01-01-Barnsley-Notts-County|3,2027-01-01-Barnsley-Notts-County,2027-01-01,England League One,Barnsley,Notts County,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.821,pending,Live
+2027-01-01-Blackpool-Doncaster|0,2027-01-01-Blackpool-Doncaster,2027-01-01,England League One,Blackpool,Doncaster,,Best,Goals,Away Team Over/Under,Away Over 0.5,0.788,pending,Live
+2027-01-01-Blackpool-Doncaster|1,2027-01-01-Blackpool-Doncaster,2027-01-01,England League One,Blackpool,Doncaster,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.675,pending,Live
+2027-01-01-Blackpool-Doncaster|2,2027-01-01-Blackpool-Doncaster,2027-01-01,England League One,Blackpool,Doncaster,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.845,pending,Live
+2027-01-01-Blackpool-Doncaster|3,2027-01-01-Blackpool-Doncaster,2027-01-01,England League One,Blackpool,Doncaster,,Pick 3,Goals,Over/Under,Under 4.5,0.832,pending,Live
+2027-01-01-Bromley-Stevenage|0,2027-01-01-Bromley-Stevenage,2027-01-01,England League One,Bromley,Stevenage,,Best,Goals,Over/Under,Under 3.5,0.753,pending,Live
+2027-01-01-Bromley-Stevenage|1,2027-01-01-Bromley-Stevenage,2027-01-01,England League One,Bromley,Stevenage,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.693,pending,Live
+2027-01-01-Bromley-Stevenage|2,2027-01-01-Bromley-Stevenage,2027-01-01,England League One,Bromley,Stevenage,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.841,pending,Live
+2027-01-01-Bromley-Stevenage|3,2027-01-01-Bromley-Stevenage,2027-01-01,England League One,Bromley,Stevenage,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.8,pending,Live
+2027-01-01-Leyton-Orient-Oxford|0,2027-01-01-Leyton-Orient-Oxford,2027-01-01,England League One,Leyton Orient,Oxford,,Best,Goals,Over/Under,Over 1.5,0.789,pending,Live
+2027-01-01-Leyton-Orient-Oxford|1,2027-01-01-Leyton-Orient-Oxford,2027-01-01,England League One,Leyton Orient,Oxford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.645,pending,Live
+2027-01-01-Leyton-Orient-Oxford|2,2027-01-01-Leyton-Orient-Oxford,2027-01-01,England League One,Leyton Orient,Oxford,,Pick 2,Goals,Over/Under,Under 4.5,0.835,pending,Live
+2027-01-01-Leyton-Orient-Oxford|3,2027-01-01-Leyton-Orient-Oxford,2027-01-01,England League One,Leyton Orient,Oxford,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.831,pending,Live
+2027-01-01-Reading-Milton-Keynes-Dons|0,2027-01-01-Reading-Milton-Keynes-Dons,2027-01-01,England League One,Reading,Milton Keynes Dons,,Best,Goals,Multigoals,Multigoals 2-6,0.77,pending,Live
+2027-01-01-Reading-Milton-Keynes-Dons|1,2027-01-01-Reading-Milton-Keynes-Dons,2027-01-01,England League One,Reading,Milton Keynes Dons,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.758,pending,Live
+2027-01-01-Reading-Milton-Keynes-Dons|2,2027-01-01-Reading-Milton-Keynes-Dons,2027-01-01,England League One,Reading,Milton Keynes Dons,,Pick 2,Goals,Home Team Over/Under,Home Over 0.5,0.833,pending,Live
+2027-01-01-Reading-Milton-Keynes-Dons|3,2027-01-01-Reading-Milton-Keynes-Dons,2027-01-01,England League One,Reading,Milton Keynes Dons,,Pick 3,Goals,Over/Under,Under 4.5,0.822,pending,Live
+2027-01-01-Sheffield-Weds-Huddersfield|0,2027-01-01-Sheffield-Weds-Huddersfield,2027-01-01,England League One,Sheffield Weds,Huddersfield,,Best,Goals,Away Team Over/Under,Away Under 2.5,0.776,pending,Live
+2027-01-01-Sheffield-Weds-Huddersfield|1,2027-01-01-Sheffield-Weds-Huddersfield,2027-01-01,England League One,Sheffield Weds,Huddersfield,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.704,pending,Live
+2027-01-01-Sheffield-Weds-Huddersfield|2,2027-01-01-Sheffield-Weds-Huddersfield,2027-01-01,England League One,Sheffield Weds,Huddersfield,,Pick 2,Goals,Over/Under,Under 4.5,0.829,pending,Live
+2027-01-01-Sheffield-Weds-Huddersfield|3,2027-01-01-Sheffield-Weds-Huddersfield,2027-01-01,England League One,Sheffield Weds,Huddersfield,,Pick 3,Goals,Away Team Over/Under,Away Over 0.5,0.804,pending,Live
+2027-01-01-Wigan-Bradford|0,2027-01-01-Wigan-Bradford,2027-01-01,England League One,Wigan,Bradford,,Best,Goals,Over/Under,Under 3.5,0.766,pending,Live
+2027-01-01-Wigan-Bradford|1,2027-01-01-Wigan-Bradford,2027-01-01,England League One,Wigan,Bradford,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.7,pending,Live
+2027-01-01-Wigan-Bradford|2,2027-01-01-Wigan-Bradford,2027-01-01,England League One,Wigan,Bradford,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.845,pending,Live
+2027-01-01-Wigan-Bradford|3,2027-01-01-Wigan-Bradford,2027-01-01,England League One,Wigan,Bradford,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.803,pending,Live
+2027-01-01-Wycombe-Leicester|0,2027-01-01-Wycombe-Leicester,2027-01-01,England League One,Wycombe,Leicester,,Best,Goals,Multigoals,Multigoals 2-6,0.783,pending,Live
+2027-01-01-Wycombe-Leicester|1,2027-01-01-Wycombe-Leicester,2027-01-01,England League One,Wycombe,Leicester,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.677,pending,Live
+2027-01-01-Wycombe-Leicester|2,2027-01-01-Wycombe-Leicester,2027-01-01,England League One,Wycombe,Leicester,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.826,pending,Live
+2027-01-01-Wycombe-Leicester|3,2027-01-01-Wycombe-Leicester,2027-01-01,England League One,Wycombe,Leicester,,Pick 3,Goals,Over/Under,Over 1.5,0.822,pending,Live
+2027-01-01-Accrington-Shrewsbury|0,2027-01-01-Accrington-Shrewsbury,2027-01-01,England League Two,Accrington,Shrewsbury,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.775,pending,Live
+2027-01-01-Accrington-Shrewsbury|1,2027-01-01-Accrington-Shrewsbury,2027-01-01,England League Two,Accrington,Shrewsbury,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.735,pending,Live
+2027-01-01-Accrington-Shrewsbury|2,2027-01-01-Accrington-Shrewsbury,2027-01-01,England League Two,Accrington,Shrewsbury,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.811,pending,Live
+2027-01-01-Accrington-Shrewsbury|3,2027-01-01-Accrington-Shrewsbury,2027-01-01,England League Two,Accrington,Shrewsbury,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.798,pending,Live
+2027-01-01-Colchester-Rotherham|0,2027-01-01-Colchester-Rotherham,2027-01-01,England League Two,Colchester,Rotherham,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.746,pending,Live
+2027-01-01-Colchester-Rotherham|1,2027-01-01-Colchester-Rotherham,2027-01-01,England League Two,Colchester,Rotherham,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.682,pending,Live
+2027-01-01-Colchester-Rotherham|2,2027-01-01-Colchester-Rotherham,2027-01-01,England League Two,Colchester,Rotherham,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.841,pending,Live
+2027-01-01-Colchester-Rotherham|3,2027-01-01-Colchester-Rotherham,2027-01-01,England League Two,Colchester,Rotherham,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.798,pending,Live
+2027-01-01-Crewe-Oldham|0,2027-01-01-Crewe-Oldham,2027-01-01,England League Two,Crewe,Oldham,,Best,Goals,Multigoals,Multigoals 1-4,0.78,pending,Live
+2027-01-01-Crewe-Oldham|1,2027-01-01-Crewe-Oldham,2027-01-01,England League Two,Crewe,Oldham,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.665,pending,Live
+2027-01-01-Crewe-Oldham|2,2027-01-01-Crewe-Oldham,2027-01-01,England League Two,Crewe,Oldham,,Pick 2,Goals,Over/Under,Under 4.5,0.848,pending,Live
+2027-01-01-Crewe-Oldham|3,2027-01-01-Crewe-Oldham,2027-01-01,England League Two,Crewe,Oldham,,Pick 3,Goals,Home Team Over/Under,Home Under 2.5,0.816,pending,Live
+2027-01-01-Grimsby-Tranmere|0,2027-01-01-Grimsby-Tranmere,2027-01-01,England League Two,Grimsby,Tranmere,,Best,Goals,Multigoals,Multigoals 2-6,0.784,pending,Live
+2027-01-01-Grimsby-Tranmere|1,2027-01-01-Grimsby-Tranmere,2027-01-01,England League Two,Grimsby,Tranmere,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.773,pending,Live
+2027-01-01-Grimsby-Tranmere|2,2027-01-01-Grimsby-Tranmere,2027-01-01,England League Two,Grimsby,Tranmere,,Pick 2,Goals,Over/Under,Over 1.5,0.824,pending,Live
+2027-01-01-Grimsby-Tranmere|3,2027-01-01-Grimsby-Tranmere,2027-01-01,England League Two,Grimsby,Tranmere,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.784,pending,Live
+2027-01-01-Newport-County-Barnet|0,2027-01-01-Newport-County-Barnet,2027-01-01,England League Two,Newport County,Barnet,,Best,Goals,Multigoals,Multigoals 1-4,0.787,pending,Live
+2027-01-01-Newport-County-Barnet|1,2027-01-01-Newport-County-Barnet,2027-01-01,England League Two,Newport County,Barnet,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.668,pending,Live
+2027-01-01-Newport-County-Barnet|2,2027-01-01-Newport-County-Barnet,2027-01-01,England League Two,Newport County,Barnet,,Pick 2,Goals,Away Team Over/Under,Away Under 2.5,0.826,pending,Live
+2027-01-01-Newport-County-Barnet|3,2027-01-01-Newport-County-Barnet,2027-01-01,England League Two,Newport County,Barnet,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.787,pending,Live
+2027-01-01-Port-Vale-Fleetwood-Town|0,2027-01-01-Port-Vale-Fleetwood-Town,2027-01-01,England League Two,Port Vale,Fleetwood Town,,Best,Goals,Home Team Over/Under,Home Over 0.5,0.765,pending,Live
+2027-01-01-Port-Vale-Fleetwood-Town|1,2027-01-01-Port-Vale-Fleetwood-Town,2027-01-01,England League Two,Port Vale,Fleetwood Town,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.734,pending,Live
+2027-01-01-Port-Vale-Fleetwood-Town|2,2027-01-01-Port-Vale-Fleetwood-Town,2027-01-01,England League Two,Port Vale,Fleetwood Town,,Pick 2,Goals,Home Team Over/Under,Home Under 2.5,0.821,pending,Live
+2027-01-01-Port-Vale-Fleetwood-Town|3,2027-01-01-Port-Vale-Fleetwood-Town,2027-01-01,England League Two,Port Vale,Fleetwood Town,,Pick 3,Goals,Multigoals,Multigoals 1-4,0.802,pending,Live
+2027-01-01-Rochdale-Chesterfield|0,2027-01-01-Rochdale-Chesterfield,2027-01-01,England League Two,Rochdale,Chesterfield,,Best,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2027-01-01-Rochdale-Chesterfield|1,2027-01-01-Rochdale-Chesterfield,2027-01-01,England League Two,Rochdale,Chesterfield,,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.814,pending,Live
+2027-01-01-Rochdale-Chesterfield|2,2027-01-01-Rochdale-Chesterfield,2027-01-01,England League Two,Rochdale,Chesterfield,,Pick 2,Goals,Over/Under,Over 1.5,0.816,pending,Live
+2027-01-01-Rochdale-Chesterfield|3,2027-01-01-Rochdale-Chesterfield,2027-01-01,England League Two,Rochdale,Chesterfield,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.779,pending,Live
+2027-01-01-Swindon-Crawley-Town|0,2027-01-01-Swindon-Crawley-Town,2027-01-01,England League Two,Swindon,Crawley Town,,Best,Goals,Over/Under,Over 1.5,0.779,pending,Live
+2027-01-01-Swindon-Crawley-Town|1,2027-01-01-Swindon-Crawley-Town,2027-01-01,England League Two,Swindon,Crawley Town,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.736,pending,Live
+2027-01-01-Swindon-Crawley-Town|2,2027-01-01-Swindon-Crawley-Town,2027-01-01,England League Two,Swindon,Crawley Town,,Pick 2,Goals,Over/Under,Under 4.5,0.845,pending,Live
+2027-01-01-Swindon-Crawley-Town|3,2027-01-01-Swindon-Crawley-Town,2027-01-01,England League Two,Swindon,Crawley Town,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.808,pending,Live
+2027-01-01-Walsall-Cheltenham|0,2027-01-01-Walsall-Cheltenham,2027-01-01,England League Two,Walsall,Cheltenham,,Best,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2027-01-01-Walsall-Cheltenham|1,2027-01-01-Walsall-Cheltenham,2027-01-01,England League Two,Walsall,Cheltenham,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.823,pending,Live
+2027-01-01-Walsall-Cheltenham|2,2027-01-01-Walsall-Cheltenham,2027-01-01,England League Two,Walsall,Cheltenham,,Pick 2,Goals,Over/Under,Over 1.5,0.827,pending,Live
+2027-01-01-Walsall-Cheltenham|3,2027-01-01-Walsall-Cheltenham,2027-01-01,England League Two,Walsall,Cheltenham,,Pick 3,Goals,Multigoals,Multigoals 2-6,0.785,pending,Live
+2027-01-01-York-Salford|0,2027-01-01-York-Salford,2027-01-01,England League Two,York,Salford,,Best,Goals,Multigoals,Multigoals 2-6,0.786,pending,Live
+2027-01-01-York-Salford|1,2027-01-01-York-Salford,2027-01-01,England League Two,York,Salford,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.684,pending,Live
+2027-01-01-York-Salford|2,2027-01-01-York-Salford,2027-01-01,England League Two,York,Salford,,Pick 2,Goals,Over/Under,Over 1.5,0.827,pending,Live
+2027-01-01-York-Salford|3,2027-01-01-York-Salford,2027-01-01,England League Two,York,Salford,,Pick 3,Goals,Away Team Over/Under,Away Under 2.5,0.826,pending,Live
+2027-01-01-Leeds-Everton|0,2027-01-01-Leeds-Everton,2027-01-01,England Premier League,Leeds,Everton,,Best,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2027-01-01-Leeds-Everton|1,2027-01-01-Leeds-Everton,2027-01-01,England Premier League,Leeds,Everton,,Pick 1,Result,1X2 / Double Chance,Home/Draw,0.789,pending,Live
+2027-01-01-Leeds-Everton|2,2027-01-01-Leeds-Everton,2027-01-01,England Premier League,Leeds,Everton,,Pick 2,Cards,Away Team Cards,Away Cards Under 3.5,0.838,pending,Live
+2027-01-01-Leeds-Everton|3,2027-01-01-Leeds-Everton,2027-01-01,England Premier League,Leeds,Everton,,Pick 3,Goals,Home Team Over/Under,Home Over 0.5,0.8,pending,Live
 2026-12-30-Aston-Villa-Liverpool|0,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,2-5,Best,Corners,Total Corners,Corners Over 7.5,0.785,won,Live
 2026-12-30-Aston-Villa-Liverpool|1,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,2-5,Pick 1,Result,1X2 / Double Chance,Away/Draw,0.624,won,Live
 2026-12-30-Aston-Villa-Liverpool|2,2026-12-30-Aston-Villa-Liverpool,2026-12-30,England Premier League,Aston Villa,Liverpool,2-5,Pick 2,Corners,Home Team Corners,Home Corners Over 2.5,0.845,won,Live
